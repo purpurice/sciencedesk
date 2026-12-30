@@ -1,0 +1,225 @@
+{
+ "date": "2026-12-29",
+ "by": "an AI (Claude)",
+ "fields": {
+  "condensed matter": [
+   {
+    "title": "Naturally canalized sound and heat in a van der Waals metal",
+    "url": "https://arxiv.org/abs/2612.41479",
+    "journal": "arXiv",
+    "date": "2026-12-29",
+    "new": "Images sound pulses that stay in a narrow beam for tens of micrometers in an unpatterned crystal, MoOCl2. The bonding of the crystal does the steering; earlier approaches needed nanostructures and worked only in narrow frequency bands."
+   },
+   {
+    "title": "Eliminating the Nuclear Spin Bath in Si/SiGe Quantum Well Heterostructures",
+    "url": "https://arxiv.org/abs/2612.41634",
+    "journal": "arXiv",
+    "date": "2026-12-29",
+    "new": "The barriers around the silicon well are now isotopically purified too, not just the well. No nuclear spins were detected where the electron sits, which could remove a major cause of decoherence for spin qubits."
+   }
+  ],
+  "quantum and atoms": [
+   {
+    "title": "Drift and cross-device transfer of a quantum feature map on two 156-qubit processors",
+    "url": "https://arxiv.org/abs/2612.41727",
+    "journal": "arXiv",
+    "date": "2026-12-29",
+    "new": "A blunt test on two real 156-qubit processors: a simple classifier did better on the raw pixels than on the quantum measurements. It also shows what is lost when a trained model moves to a second processor."
+   },
+   {
+    "title": "Destruction of Dynamic Localization by Local Monitoring",
+    "url": "https://arxiv.org/abs/2612.41761",
+    "journal": "arXiv",
+    "date": "2026-12-29",
+    "new": "Theory: watching a single site is enough to undo dynamic localization, but the particle then spreads more slowly than any power of time, or even the logarithm."
+   }
+  ],
+  "optics and photonics": [
+   {
+    "title": "Ultralow-loss near-visible and near-infrared lithium tantalate photonics for broadband electro-optic comb generation",
+    "url": "https://arxiv.org/abs/2612.41624",
+    "journal": "arXiv",
+    "date": "2026-12-29",
+    "new": "The authors report the first integrated resonant electro-optic combs centered near 780 and 1060 nm, made in lithium tantalate."
+   },
+   {
+    "title": "Single-Cycle Zeptosecond X-Ray Pulse Trains from Free-Electron-Laser Microbunches",
+    "url": "https://arxiv.org/abs/2612.42005",
+    "journal": "arXiv",
+    "date": "2026-12-29",
+    "new": "A proposal, with simulations only: let each electron microbunch emit its own flash, so existing X-ray lasers with a short add-on would give single-cycle pulses of 656 zeptoseconds."
+   }
+  ],
+  "materials and applied physics": [
+   {
+    "title": "Why Better Forces Can Mean Worse Structures in Fine-Tuned Interatomic Potentials",
+    "url": "https://arxiv.org/abs/2612.42744",
+    "journal": "arXiv",
+    "date": "2026-12-29",
+    "new": "Explains a trap in machine-learned force fields: in one tuned model, soft vibrations held under 2% of the squared force error but over 90% of the squared displacement. None of three remedies tried was reliable."
+   }
+  ],
+  "astronomy and space": [
+   {
+    "title": "Sgr S1: Evidence for the First Symbiotic Binary in the Sagittarius Dwarf Spheroidal Galaxy",
+    "url": "https://arxiv.org/abs/2612.42071",
+    "journal": "arXiv",
+    "date": "2026-12-29",
+    "new": "Reports evidence for what would be the first symbiotic binary, a giant star feeding a hot companion, in the Sagittarius dwarf galaxy. The spectra still lack an unambiguous high-ionization line."
+   },
+   {
+    "title": "Self-terminating Solar Flares",
+    "url": "https://arxiv.org/abs/2612.41576",
+    "journal": "arXiv",
+    "date": "2026-12-29",
+    "new": "A review that puts forward an idea: some solar flares may stop themselves, when the hot plasma they lift reaches the place where electrons are accelerated."
+   }
+  ],
+  "particles and nuclei": [
+   {
+    "title": "Experimental search for sub-peV dark photons via underground SQUID magnetometers",
+    "url": "https://arxiv.org/abs/2612.44824",
+    "journal": "arXiv",
+    "date": "2026-12-29",
+    "new": "Uses magnetometers in two underground laboratories, with the Earth itself as the antenna, to search for dark photons. The new limits are 4 to 5 orders of magnitude tighter than earlier terrestrial ones between 0.2 and 1.1 peV."
+   },
+   {
+    "title": "A molecular X(3872) cannot be enhanced in Pb--Pb collisions",
+    "url": "https://arxiv.org/abs/2612.44970",
+    "journal": "arXiv",
+    "date": "2026-12-29",
+    "new": "Argues, under general assumptions, that a loosely bound molecule cannot explain the hint that lead collisions enhance the X(3872). Names a measurement that would decide it."
+   }
+  ],
+  "gravity and cosmology": [
+   {
+    "title": "A Global Spin Threshold for the Collisional Penrose Process in Kerr Spacetime",
+    "url": "https://arxiv.org/abs/2612.41968",
+    "journal": "arXiv",
+    "date": "2026-12-29",
+    "new": "Proves an exact threshold: neutral particles from far away that move freely between collisions, each conserving energy and momentum, can take energy out of a rotating black hole only if its spin is above 1/√2 of the maximum."
+   }
+  ],
+  "statistical and nonlinear physics": [
+   {
+    "title": "Diverging Fluctuations without Critical Slowing Down in Self-Exciting Systems",
+    "url": "https://arxiv.org/abs/2612.43581",
+    "journal": "arXiv",
+    "date": "2026-12-29",
+    "new": "Shows a class of models whose fluctuations diverge without the slowing down that normally announces a tipping point, so large fluctuations alone need not mean a system is near instability."
+   },
+   {
+    "title": "Slow Modes Need Not Slow a Near-Carnot Engine",
+    "url": "https://arxiv.org/abs/2612.43627",
+    "journal": "arXiv",
+    "date": "2026-12-29",
+    "new": "Theory: an engine made of many coupled parts can approach the best possible efficiency without waiting for its slowest parts, because their share cancels over a cycle."
+   }
+  ],
+  "fluids and plasma": [
+   {
+    "title": "Countering Gravity with Electrostatic Potential in Marangoni Instability of Thin Films: From Pillaring to Pinch-Off",
+    "url": "https://arxiv.org/abs/2612.42137",
+    "journal": "arXiv",
+    "date": "2026-12-29",
+    "new": "It was known that a steady electric field can offset gravity at the onset of a film instability. This calculates what happens afterwards in a heated film, and how much of microgravity behavior it can imitate on the ground."
+   },
+   {
+    "title": "An oxygen brake on flame spread in an idealized two-dimensional pine-needle fuel bed",
+    "url": "https://arxiv.org/abs/2612.43903",
+    "journal": "arXiv",
+    "date": "2026-12-29",
+    "new": "In a two-dimensional model, gas released in a needle bed burning with a flame keeps the air out and slows the fire. Without a flame, the expanding gas instead speeds the spread by 28%."
+   }
+  ],
+  "biophysics and biology": [
+   {
+    "title": "A competition–protection balance explains the evolution of resistance within simple microbial communities",
+    "url": "https://doi.org/10.1073/pnas.2618042124",
+    "journal": "Proceedings of the National Academy of Sciences",
+    "date": "2026-12-28",
+    "new": "Adds an overlooked route to antibiotic resistance: a neighbor that breaks down the drug can lower the dose just enough for resistant variants to arise."
+   },
+   {
+    "title": "A structural window into the guard cell CO 2 sensor of plants",
+    "url": "https://doi.org/10.1073/pnas.2633582124",
+    "journal": "Proceedings of the National Academy of Sciences",
+    "date": "2026-12-28",
+    "new": "A high-resolution structure shows how plant pores sense carbon dioxide: bicarbonate sits in the enzyme's ATP pocket and holds it switched off."
+   }
+  ],
+  "chemistry": [
+   {
+    "title": "One-Carbon Deletion of Primary Alcohols by Ce/Co-Catalyzed Dehydroxymethylative Olefination",
+    "url": "https://doi.org/10.1021/jacs.6c19893",
+    "journal": "Journal of the American Chemical Society",
+    "date": "2026-12-28",
+    "new": "Turns primary alcohols directly into alkenes that are one carbon shorter, and demonstrates it on natural products and steroids."
+   },
+   {
+    "title": "Unveiling the electrostatic screening length in aqueous electrolytes: Beyond experimental limitations",
+    "url": "https://doi.org/10.1063/5.0362290",
+    "journal": "The Journal of Chemical Physics",
+    "date": "2026-12-28",
+    "new": "Revisits conflicting measurements of how far charge is felt in salt water, and separates real departures from Debye's law from artifacts of the method."
+   }
+  ],
+  "electrical engineering": [
+   {
+    "title": "Record-high-speed on–off keying communication in quantum-dot light-emitting diodes through communication-layer optimization",
+    "url": "https://doi.org/10.1063/5.0361175",
+    "journal": "Applied Physics Letters",
+    "date": "2026-12-28",
+    "new": "The authors report the first use of digital equalization for on-off signaling with a quantum-dot LED: an estimated 47 Mb/s, before error-correction overhead, from a device with only 2 MHz of bandwidth."
+   }
+  ],
+  "computer science and AI": [
+   {
+    "title": "What Does Straight-Through SGD Converge To? Rounded Activations and Quantized Weights",
+    "url": "https://arxiv.org/abs/2612.41547",
+    "journal": "arXiv",
+    "date": "2026-12-29",
+    "new": "Asks where the usual trick for training few-bit networks ends up, which standard theory does not say, and gives conditions under which it does reach zero training loss."
+   },
+   {
+    "title": "Accent Bias in Automatic Speech Recognition for South and Southeast Asian English Speakers",
+    "url": "https://arxiv.org/abs/2612.41478",
+    "journal": "arXiv",
+    "date": "2026-12-29",
+    "new": "Compares four speech recognizers on 326 speakers from many first languages. One average for all non-native speakers hides gaps of 7 to 21 percentage points between countries."
+   }
+  ],
+  "mathematics": [
+   {
+    "title": "The maximum crossing number can decrease under edge addition",
+    "url": "https://arxiv.org/abs/2612.41548",
+    "journal": "arXiv",
+    "date": "2026-12-29",
+    "new": "Settles a question from 1991: adding an edge to a graph can lower its maximum crossing number."
+   },
+   {
+    "title": "A density strengthening of the girth Ramsey theorem",
+    "url": "https://arxiv.org/abs/2612.41549",
+    "journal": "arXiv",
+    "date": "2026-12-29",
+    "new": "A short proof of a stronger, density version of the girth Ramsey theorem of Reiher and Rödl."
+   }
+  ],
+  "earth and climate": [
+   {
+    "title": "The CloudSat radar showed rising tropical high clouds 2006–2019",
+    "url": "https://doi.org/10.1073/pnas.2608073123",
+    "journal": "Proceedings of the National Academy of Sciences",
+    "date": "2026-12-28",
+    "new": "Measures the inside of tropical storm clouds, not just their tops, with 13 years of radar data: the cloud mass has risen by about 46 ± 29 m per decade."
+   },
+   {
+    "title": "Pushing the Envelope: Rossby Wave Packets Slow Down and Amplify During the Onset of Most Severe U.S. Heatwaves",
+    "url": "https://doi.org/10.1029/2026gl126384",
+    "journal": "Geophysical Research Letters",
+    "date": "2026-12-28",
+    "new": "Finds in weather records what theory had suggested: about 60% of U.S. heatwaves begin as wave packets in the jet stream slow down and grow."
+   }
+  ]
+ }
+}

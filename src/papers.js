@@ -50,6 +50,8 @@ function openPapers(){
  const section=(title,note,items,f,first)=>{if(!items.length)return;const s=document.createElement('section');s.className='sec';s.innerHTML=`<h3 class="ph">${esc(title)}</h3>${note?`<p class="src">${note}</p>`:''}`;s.append(paperList(items,f,first));host.append(s)};
  const pickNote=PICKS?`${esc(paperDay(PICKS.date))}. Chosen for what is new in them, and "What's new" written, by ${esc(PICKS.by||'an AI')} from the abstracts. That is a judgement, so read the paper before you rely on it.`:'';
  const best=f=>(PAPERS.fields[f]?.best||[]).map(([i,why])=>({p:PAPERS.papers[i],why}));
+ // A paper can belong to several fields: show it once in a list.
+ const once=(f,shown=new Set())=>names.flatMap(n=>{const x=f(n).find(x=>!shown.has(x.p.u));if(!x)return[];shown.add(x.p.u);return[{...x,why:n}]});
  if(field){
   const F=PAPERS.fields[field],all=rankToday(field),near=(NEAR[field]||[]).filter(n=>PAPERS.fields[n]);
   section(`Picked for you to read: ${field}`,pickNote,picks(field),field,3);
@@ -61,8 +63,8 @@ function openPapers(){
   const S=F.sources,got=S.filter(x=>x.new),none=S.filter(x=>!x.new&&!x.failed),bad=S.filter(x=>x.failed);
   add(`<details class="whyd"><summary>${S.length} sources checked${bad.length?`, ${bad.length} could not be read`:''}</summary><p class="src">New: ${got.map(x=>`${esc(x.name)} ${Number(x.new)} (${esc(x.newest)})`).join(', ')||'nothing'}.${none.length?`<br>Nothing new: ${esc(none.map(x=>x.name).join(', '))}.`:''}${bad.length?`<br>Could not be read: ${esc(bad.map(x=>x.name).join(', '))}.`:''}<br>Journal papers come from the open index OpenAlex and can arrive a day or more late.</p></details>`);
  }else{
-  section('Picked to read',pickNote,names.flatMap(n=>picks(n).slice(0,1).map(x=>({...x,why:n}))),'',6);
-  section('New today, one from each field',`Looked up on ${esc(paperDay(PAPERS.date))}. Choose your field above to see all of its new papers.`,names.flatMap(n=>rankToday(n).slice(0,1).map(x=>({...x,why:n}))),'',6);
-  section('Interesting, from the last two months','In order of journal and citations.',names.flatMap(n=>best(n).slice(0,1).map(x=>({...x,why:n}))),'',4);
+  section('Picked to read',pickNote,once(picks),'',6);
+  section('New today, one from each field',`Looked up on ${esc(paperDay(PAPERS.date))}. Choose your field above to see all of its new papers.`,once(rankToday,new Set(names.flatMap(n=>picks(n).slice(0,1).map(x=>x.p.u)))),'',6);
+  section('Interesting, from the last two months','In order of journal and citations.',once(best),'',4);
  }
 }
