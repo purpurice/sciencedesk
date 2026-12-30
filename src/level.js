@@ -302,6 +302,7 @@ function renderMine(){
  const host=$('desk-mine'),asked=profile().share!==undefined,n=Object.values(records).filter(v=>v.kind==='bank').length;
  host.innerHTML=(SHARING&&!asked&&n>=3?`<div class="askshare"><p><b>Help make the questions better?</b> Share which questions you got right or wrong, so everyone can compare. No name, no account, none of your written answers.${testing()}</p><div class="btns"><button class="solid" data-share="1">Yes, share</button><button data-share="0">No thanks</button></div></div>`:'')+
   (DESK.topics?'<p class="pnote">Written for you by your own AI. It can be wrong, so check what matters to you.</p>':`<p><button type="button" class="linkb" data-feedback="">Send feedback</button>${DESK.repo?` · <a href="${esc(DESK.repo)}" target="_blank" rel="noopener">Suggest or edit on GitHub</a>`:''}</p><p class="pnote">Written by AI and checked by AI against the linked sources. If something looks wrong, please say so.${COUNTED?' Visits are counted anonymously, without cookies.':''}</p>`);
+ if(DESK.updates&&!$('desk-what').dataset.on){$('desk-what').dataset.on=1;$('desk-what').append(` Updated ${DESK.updates}.`)}
  if(DESK.topics)$('desk-what').textContent='Your own science desk: a short lesson with animations, then quizzes at your level.';
 }
 function setupMine(){$('desk-mine').addEventListener('click',e=>{const b=e.target.closest('[data-share]');if(b){setShare(b.dataset.share==='1');renderMine()}});renderMine();countVisit()}

@@ -168,11 +168,11 @@ def build(out="index.html", mine=False, online=True):
     extra = {k: load(*f) if os.path.exists(path(*f)) else None for k, f in (
         ("papers", ("src", "papers.json")), ("picks", ("mine", "picks.json") if mine else ("picks.json",)))}
     desk = {**extra, "answers": site.get("answers", ""), "repo": site.get("repo", ""),
-            "visits": site.get("visits", ""), "web": site.get("web", ""), "figs": {}, "totals": totals}
+            "visits": site.get("visits", ""), "web": site.get("web", ""), "updates": site.get("updates", ""), "figs": {}, "totals": totals}
     if mine:
         for d in days:
             check_consent(d)
-        desk.update(topics=topics, repo="", answers="", visits="", web="", start=private_start(topics))
+        desk.update(topics=topics, repo="", answers="", visits="", web="", updates="", start=private_start(topics))
     for f in sorted(set(re.findall(r"figs/[\w.-]+", json.dumps(days)))):  # one file that also works when downloaded
         with open(path(f), "rb") as h:
             ext = f.rsplit(".", 1)[1]

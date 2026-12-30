@@ -2,7 +2,7 @@
 
 **Open it: https://purpurice.github.io/sciencedesk/**
 
-A new physics page every day: a short lesson with animations and a quiz on it, easy, medium and hard questions, and new papers from arXiv and about 100 journals, with your field first. It runs in any browser. No account and no AI needed. Your progress stays in your browser. Visits to the website are counted anonymously, without cookies: the day, country or state, type of browser and the page that led there. A desk of your own counts nothing.
+A new physics page every day: a short lesson with animations and a quiz on it, easy, medium and hard questions, and new papers from arXiv and about 100 journals, with your field first. Updated every evening, usually by 8 PM US Central time. It runs in any browser. No account and no AI needed. Your progress stays in your browser. Visits to the website are counted anonymously, without cookies: the day, country or state, type of browser and the page that led there. A desk of your own counts nothing.
 
 ## Your own desk, about your own work
 
