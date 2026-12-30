@@ -1,0 +1,1489 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Science desk</title>
+<meta name="claude:search" content="A daily physics page. Each day has a short lesson with moving pictures and a quiz on it, then easy, medium or hard questions, estimates, words and new papers. Practice questions cover six topics and adjust to the reader. No account needed. Like a science newspaper crossed with a quiz app.">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e1117);--ink:light-dark(#10131a,#e8eaf0);--mute:light-dark(#5a6070,#9aa1b2);--line:light-dark(#e3e5ea,#262b36);--ac:light-dark(#2340ff,#7d8dff);--hero:light-dark(#2340ff,#1a2a99);--heroink:#fff;--card:light-dark(#f5f6f9,#161a23)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:600;line-height:1.1;margin:0}
+a{color:var(--ac)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding:18px 0}
+header b{font-family:Newsreader,serif;font-size:22px}
+select{font:16px Inter,sans-serif;padding:8px 10px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:44px}
+.hero{background:var(--hero);color:var(--heroink)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;padding-block:36px 40px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.kick{font-size:14px;opacity:.85;margin-bottom:10px}
+.hero h1{font-size:clamp(26px,3.6vw,42px);line-height:1.12}
+.scales{margin-top:16px;font-size:14px;opacity:.85}
+textarea{width:100%;min-height:190px;font:16px/1.5 Inter,sans-serif;padding:12px;border-radius:10px;border:0;background:rgba(255,255,255,.95);color:#10131a}
+textarea:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid #ffd400;outline-offset:2px}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+button{font:500 15px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:22px;border:1.5px solid #fff;background:transparent;color:#fff;cursor:pointer}
+button.solid{background:#fff;color:var(--hero)}
+.reveal{margin-top:14px;background:rgba(255,255,255,.12);border-radius:10px;padding:12px 14px;font-size:15px}
+.saved{font-size:13px;opacity:.8;margin-top:6px}
+section.ans{padding-block:28px;border-bottom:1px solid var(--line)}
+.ans ol{padding-left:22px;columns:2 360px;column-gap:36px}.ans li{break-inside:avoid;margin-bottom:10px}
+.ans li b{display:block}
+.fieldbox{background:var(--card);border-radius:12px;padding:16px 18px;margin-top:14px}
+.take{font-family:Newsreader,serif;font-size:clamp(20px,2.2vw,26px);line-height:1.3;padding:28px 0;border-bottom:1px solid var(--line)}
+.take span{color:var(--ac)}
+.sec{padding:28px 0;border-bottom:1px solid var(--line)}
+.sec h2{font-size:28px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:18px}
+.item{padding:16px 0;border-top:2px solid var(--ink)}
+.item h3{font-size:20px;margin:6px 0}
+.item h3 a{color:inherit;text-decoration:none}.item h3 a:hover{text-decoration:underline}
+.src{font-size:13px;color:var(--mute)}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:2px 9px;border-radius:10px}
+.t-useful{background:var(--ac);color:#fff}.t-big{background:var(--ink);color:var(--bg)}.t-cool{border:1px solid var(--line);color:var(--mute)}
+.why{margin-top:6px;font-size:15px}.why b{color:var(--ac)}
+.plan{display:flex;flex-wrap:wrap;gap:6px;padding:14px 0 18px}.plan div{flex:var(--m) 1 120px;background:var(--card);border-radius:8px;padding:8px 10px;font-size:14px}.plan b{display:block;font-size:18px;font-family:Newsreader,serif}
+.qf{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:14px}.qf .qc{background:var(--card);border-radius:12px;padding:14px 16px}.go{display:block;margin-top:6px;font-size:14px;font-weight:600}.rl{display:grid;gap:14px;padding-left:1.2em}.qf summary{cursor:pointer;list-style:none;color:var(--ac);font-weight:600;margin-top:8px;min-height:32px}.qf .tp{font-size:13px;color:var(--mute);font-weight:600}
+.paper ol{padding-left:22px}
+.words{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:24px}@media(max-width:860px){.words{grid-template-columns:minmax(0,1fr)}}
+.wl{display:grid;gap:10px}.wl details{border-top:1px solid var(--line);padding:10px 0}.wl summary{cursor:pointer;font-family:Newsreader,serif;font-size:20px;font-weight:600;min-height:32px}
+.fc{background:var(--hero);color:#fff;border-radius:16px;padding:22px;min-height:260px;display:flex;flex-direction:column;gap:10px}
+.fc .term{font-family:Newsreader,serif;font-size:clamp(26px,3vw,36px);line-height:1.1}
+.fc .back{font-size:15px;background:rgba(255,255,255,.12);border-radius:10px;padding:12px}
+.look{display:flex;gap:8px;margin-top:14px}.look input{flex:1;font:16px Inter,sans-serif;padding:10px 12px;border-radius:22px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:44px}
+.look button,.pop button,#defp button{border-color:var(--ac);color:var(--ac)}.look button.solid,#defp button.solid{background:var(--ac);color:#fff}
+.pop{position:absolute;z-index:20;display:none}.pop button{background:var(--bg);box-shadow:0 4px 18px rgba(0,0,0,.18)}
+#defp{position:fixed;z-index:30;right:16px;bottom:16px;width:min(420px,calc(100vw - 32px));max-height:70vh;overflow:auto;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:14px;box-shadow:0 10px 40px rgba(0,0,0,.25);padding:16px 18px;display:none}
+#defp h3{font-size:24px}#defp .src{margin-top:4px}
+.grade button{border-color:var(--ac);color:var(--ac);min-height:40px}.grade button.on{background:var(--ac);color:#fff}
+.iv{display:grid;gap:14px}.ivc{background:var(--card);border-radius:12px;padding:16px 18px}.ivc .tp{font-size:13px;color:var(--mute)}.ivc h3{font-size:21px;margin:.3em 0 .5em}.ivc textarea{min-height:110px;border:1px solid #c9ccd3}.ivc ul{margin:.4em 0 .2em;padding-left:20px}
+.plan button{flex:var(--m) 1 120px;background:var(--card);border:2px solid transparent;border-radius:8px;padding:8px 10px;font:14px Inter,sans-serif;text-align:left;color:inherit;cursor:pointer;min-height:56px}.plan button b{display:block;font-size:18px;font-family:Newsreader,serif}.plan button:hover{border-color:var(--mute)}.plan button.on{border-color:var(--ac);background:#fff;box-shadow:0 1px 6px rgba(0,0,0,.08)}.plan button.done{opacity:.6}.plan button.done b::after{content:" ✓";color:var(--ac)}.pbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:0 0 14px;font-size:14px;color:var(--mute)}.pbar button{min-height:36px;border-color:var(--ac);color:var(--ac)}.pbar button.solid{background:var(--ac);color:#fff}
+.hb{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.hb button{border-color:var(--ac);color:var(--ac);min-height:44px}.hb button.solid{background:var(--ac);color:#fff}
+.drw{position:fixed;z-index:40;top:0;right:0;height:100%;width:min(460px,100vw);background:var(--bg);color:var(--ink);border-left:1px solid var(--line);box-shadow:-10px 0 40px rgba(0,0,0,.2);padding:18px 20px;overflow:auto;display:none;box-sizing:border-box}
+.drw h2{margin:0 0 6px;font-size:24px}.drw .x{float:right;border-color:var(--line);color:var(--ink)}.drw textarea{width:100%;min-height:120px;box-sizing:border-box;font:16px Inter,sans-serif;border:1px solid var(--line);border-radius:10px;padding:10px;background:var(--bg);color:var(--ink)}
+.drw .btns button{border-color:var(--ac);color:var(--ac)}.drw .btns button.solid{background:var(--ac);color:#fff}.drw ul{padding-left:18px}.drw li{margin:.35em 0}.pl a{font-weight:600}.pl .src{font-size:13px}
+.askb{border:0;background:none;padding:0;min-height:0;font:inherit;color:var(--ac);text-decoration:underline;cursor:pointer}
+.readb{border:0;background:var(--ac);color:#fff;border-radius:6px;padding:2px 10px;min-height:0;font:inherit;cursor:pointer}
+#reader{position:fixed;inset:0;z-index:50;background:var(--bg);display:none;flex-direction:column}
+#reader .rbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:10px 16px;border-bottom:1px solid var(--line)}
+#reader .rbar b{flex:1 1 240px;font:600 16px Newsreader,serif;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#reader .rbar button{min-height:40px;border-color:var(--ac);color:var(--ac)}#reader .rbar button.solid{background:var(--ac);color:#fff}
+#rscroll{flex:1;overflow:auto;padding:0 16px}#rhost{max-width:760px;margin:0 auto;padding:20px 0 80px}
+#rmsg{font-size:14px;color:var(--ac);min-width:0}
+.ph{font-size:24px;margin:0 0 6px}.pnew{margin:.5em 0;font-size:15px}.pform label:not(.ck){display:block;margin:0 0 12px}.pform select,.pform input[name=words]{display:block;width:100%;max-width:520px;font:16px Inter,sans-serif;padding:10px;margin-top:4px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}#desk-papers button{border-color:var(--ac);color:var(--ac);margin-top:12px}#desk-papers button.solid{background:var(--ac);color:#fff}.pcard{overflow-wrap:anywhere}.abs{margin:.5em 0 0;font-size:15px;line-height:1.55}.whyd{margin-top:8px}.whyd summary{cursor:pointer;color:var(--ac);font-weight:600;font-size:14px;min-height:28px}
+.tl{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.tl div{flex:1 1 150px;background:var(--card);border-radius:10px;padding:8px 12px;font-size:14px}.tl b{display:block;font:600 20px Newsreader,serif;color:var(--ac)}
+.fg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:12px}.fgc{background:var(--card);border-radius:12px;padding:12px 16px}.fgc h3{margin:0;font-size:19px}.fgc ul{margin:.3em 0 0;padding-left:18px;font-size:14px}
+footer{padding:28px 0 48px;color:var(--mute);font-size:14px}
+/* Live animations (sims.js) */
+.sim{background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:left;font:14px/1.45 Inter,system-ui,sans-serif}
+.sim canvas{display:block;width:100%}
+.simread{display:flex;flex-wrap:wrap;gap:4px 18px;margin:10px 0 4px;font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums}.simread b{color:var(--ink)}
+.simctl label{display:grid;grid-template-columns:118px minmax(0,1fr) 66px;gap:10px;align-items:center;min-height:40px;font-size:13px}
+.simctl input[type=range]{width:100%;accent-color:var(--ac);min-height:32px;margin:0;padding:0}.simctl output{text-align:right;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.simbtn{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}.simbtn button,.labpick button{color:var(--ink)!important;background:var(--card)!important;border:1px solid var(--line)!important;font-size:14px}
+.simmodel{margin-top:10px;font-size:12px;color:var(--mute)}
+.sim.cover{border:0;padding:0;border-radius:0;height:100%}
+.desk-cover{position:relative;height:200px;border-radius:14px;overflow:hidden;margin:10px 0 14px}
+.covtx{position:absolute;left:12px;bottom:12px;background:var(--bg);color:var(--ink);padding:9px 14px 11px;border-radius:10px;max-width:calc(100% - 24px)}.covtx span{font-size:13px;color:var(--mute)}
+#desk-home .covtx h1{margin:2px 0 0;font-size:clamp(24px,4vw,34px)}h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus,h3[tabindex="-1"]:focus{outline:none}
+.desk-lead{font:500 19px/1.4 Newsreader,Georgia,serif;margin:0 0 14px;max-width:60ch}
+.desk-check{font-size:14px;color:var(--mute);margin:0 0 12px;max-width:70ch}.desk-check summary{cursor:pointer}.desk-check ul{margin:.3em 0;padding-left:20px}
+#desk-tiles svg{width:24px;height:24px;fill:none;stroke:var(--ac);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+#desk-tiles .done svg{stroke:var(--mute)}
+.labpick{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 18px}.labpick button[aria-pressed=true]{border-color:var(--ac)!important;color:var(--ac)!important}
+#desk-lab{padding:20px 0 40px}#desk-lab h3{font-size:22px}#desk-labsim{max-width:860px}
+/* BEGIN DESK ADD-ON CSS */
+/* Daily desk add-ons */
+.desk-tools{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:12px}
+.desk-tools button,.desk-panel button,.desk-star,.desk-coach button,.desk-instant button{border-color:var(--ac);color:var(--ac)}
+.desk-panel{padding:16px;margin-block:12px;background:var(--card);border-radius:12px}
+.desk-panel h2{font-size:24px}
+.desk-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:10px;margin:10px 0}
+.desk-fields label,.desk-instant label{display:block}
+.desk-fields input:not([type=checkbox]),.desk-fields textarea,.desk-instant input[type=text]{display:block;width:100%;font:inherit;padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.desk-fields textarea{min-height:72px}
+.desk-star{font-size:13px}
+.desk-star[aria-pressed=true],.desk-instant .desk-check{background:var(--ac);color:var(--bg)}
+.desk-coach button{font-size:13px;padding-inline:12px}
+.desk-coach button:disabled,.desk-instant button:disabled{opacity:.55;cursor:default}
+.desk-hints{flex:0 0 100%;margin:0;padding-left:24px}
+.desk-hints:empty,.desk-feedback:empty{display:none}
+.desk-instant fieldset{border:0;margin:8px 0;padding:0}
+.desk-instant .desk-choice{display:flex;align-items:start;gap:8px;padding:8px 0;cursor:pointer}
+.desk-choice input{margin-top:.35em;accent-color:var(--ac)}
+.desk-instant ol li{margin-bottom:8px}
+.desk-instant .desk-check{margin-top:8px}
+.desk-feedback{font-weight:600}
+.desk-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+#desk-deep .desk-star,#desk-deep .desk-coach button,#desk-deep .src{border-color:#fff;color:#fff}
+#desk-deep .desk-star[aria-pressed=true]{background:#fff;color:var(--hero)}
+.desk-eq .tex.disp{padding:.75em .9em}.desk-eq .tex.disp math{font-size:1.5em}.fc .desk-eq .tex.disp{background:rgba(255,255,255,.12);margin:0}
+sub,sup{font-size:.75em;line-height:0}
+[hidden]{display:none!important}
+.desk-bar{position:sticky;top:0;z-index:15;background:var(--bg)}
+.desk-bar header{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:6px 0}
+.desk-bar .hb{display:flex;align-items:center;gap:6px}
+.desk-bar select{max-width:100%}
+#desk-home h1{font-size:32px;margin:12px 0 8px}
+#desk-home label{display:inline-flex;gap:8px;align-items:center}
+#desk-suggestion{margin:18px 0 24px}
+#desk-suggestion h2,#welcome h2{font-size:23px}
+#desk-suggestion ol{padding-left:24px;margin:10px 0}
+#desk-suggestion li{margin:6px 0;padding-left:4px}
+#desk-suggestion li button{width:100%;display:flex;gap:3px 14px;align-items:baseline;flex-wrap:wrap;text-align:left;padding:10px 14px;border-radius:10px;overflow-wrap:anywhere}
+#desk-suggestion li b{flex:1 1 180px}
+#desk-suggestion li small{font-size:14px}
+#desk-suggestion li button.solid span{color:inherit}
+#desk-suggestion li.done,#desk-suggestion li.done button{color:var(--mute)}
+#welcome fieldset,#desk-choices fieldset{border:1px solid var(--line);border-radius:10px;padding:6px 12px 10px;margin:10px 0}
+.prefs{display:flex;gap:2px 16px;flex-wrap:wrap}
+.prefs label.ck{cursor:pointer;min-height:36px;margin:0;align-items:center;overflow-wrap:anywhere}
+.prefs input{accent-color:var(--ac)}
+#desk-profile input[type=file]{display:block;max-width:100%;margin:10px 0}
+.fold{margin:12px 0;border:1px solid var(--line);border-radius:10px;padding:0 12px;overflow-wrap:anywhere}
+.fold summary{color:var(--ac);cursor:pointer;font-weight:600}
+.fold[open]{padding-bottom:8px}
+#desk-lesson .tiers button{padding-inline:12px}
+#desk-lesson .qc,.lv,#desk-tiles button{overflow-wrap:anywhere}
+#desk-practice select,.ptop label{max-width:100%}
+#desk-suggestion span,#desk-tiles span{font-size:13px;color:var(--mute)}
+#desk-tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+#desk-tiles button{display:flex;flex-direction:column;justify-content:center;gap:5px;text-align:left;min-height:76px;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 14px;white-space:normal}
+#desk-tiles button:hover{border-color:var(--ac)}
+#desk-storage{margin:8px 0}
+#quicksec .qf,#iv .iv,#secs .grid,#wordsec .words,#deepsec .wrap{display:block}
+#quicksec .qc,#iv .ivc,#secs .item,.desk-list .qc{min-width:0;max-width:760px}
+.desk-nav{align-items:center;margin-block:12px;gap:10px}
+.desk-nav span{font-size:14px}
+.desk-reveal,.desk-coach button,.desk-star{font-weight:400;background:transparent}
+.desk-coach{margin-top:12px}
+.desk-choice{display:flex;align-items:center;gap:8px;min-height:44px}
+#deepsec .ans{background:var(--card);color:var(--ink);padding:16px;border-radius:12px;margin-top:18px}
+#deepsec .desk-nav{max-width:760px;margin-inline:auto;padding-inline:12px}
+#qfig:empty{display:none}
+textarea,fieldset,select{min-width:0;max-width:100%}
+textarea{box-sizing:border-box}
+button,select,summary{min-height:44px}
+summary{align-content:center}
+:focus-visible{outline:2px solid var(--ac);outline-offset:3px}
+#deepsec :focus-visible{outline-color:currentColor}
+@media(max-width:560px){
+ #desk-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .desk-bar header{flex-wrap:wrap}
+ .desk-bar button,.desk-bar select{font-size:13px}
+ .desk-bar header label{white-space:nowrap}
+ .desk-bar .hb{margin-left:auto}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{scroll-behavior:auto!important;animation-duration:0.01ms!important;transition-duration:0.01ms!important}
+}
+.desk-bar button,#desk-home button:not(.solid),.desk-nav button:not(.solid),.desk-reveal,#desk-mistakes button:not(.solid),[data-prediction-feedback] button,.desk-panel button:not(.solid){
+ color:var(--ink);border-color:var(--line);background:var(--card)
+}
+#desk-suggestion .solid,.desk-nav .solid,#desk-mistakes .solid,#desk-placement .solid,[data-check].solid{
+ color:var(--bg);background:var(--ac);border-color:var(--ac)
+}
+.desk-nav button:disabled,#desk-placement button:disabled{opacity:.5;cursor:default}
+#desk-home #desk-tiles button{background:var(--card)}
+#desk-tiles button:hover,.desk-bar button:hover,.desk-nav button:not(:disabled):hover{border-color:var(--ac)}
+.desk-coach button,.desk-star{color:var(--mute);border-color:var(--line)}
+.desk-star[aria-pressed=true]{color:var(--bg);background:var(--ac)}
+.desk-word-reference{margin-block:16px}
+#desk-mistakes textarea,#desk-placement textarea,#paper textarea,#secs textarea,.qc textarea{min-height:100px}
+#deepsec .wrap{padding-block:24px}
+#deepsec .ans button{border-color:var(--line);color:var(--ink)}
+#deepsec .ans .grade button.on{border-color:var(--ac);color:var(--ac)}
+#deepsec #ab{margin-block:10px}
+#deepsec #q{font-size:clamp(22px,3vw,34px)}
+#deepsec .desk-nav button{background:var(--card);color:var(--ink)}
+#desk-deep .desk-coach button{color:inherit;border-color:currentColor}
+@media(max-width:560px){
+ .desk-bar header{justify-content:flex-start}
+ .desk-bar .hb{margin-left:0}
+}
+
+/* Prediction gates and review cards sit on light surfaces */
+.desk-gate [data-reveal]{background:transparent;border-color:var(--line);color:var(--ink)}
+.desk-gate fieldset{border:0;margin:8px 0;padding:0}
+.desk-gate .desk-star{margin-top:8px}
+.desk-gate textarea,#desk-mistakes textarea,#desk-placement textarea{display:block;margin-top:4px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.fc .desk-nav .solid{background:#fff;color:var(--hero);border-color:#fff}
+#deepsec .gradeai{background:#fff;color:var(--hero);border-color:#fff}
+#deepsec .desk-nav{max-width:1240px;padding:0 20px 16px}
+#desk-estimates,#desk-mistakes{padding-top:28px}#secs .sec:not(:has(.item:not([hidden]))){display:none}
+.lq{border:1px solid var(--line);border-left:4px solid var(--ac);border-radius:10px;padding:10px 14px;margin:14px 0}.lq p{margin:.2em 0 .6em}.lq .btns{display:flex;flex-direction:column;align-items:stretch;gap:8px}
+.lq button{text-align:left;color:var(--ink)!important;background:var(--card)!important;border:1px solid var(--line)!important;white-space:normal;font-weight:400;opacity:1!important}.lq button.yes{border:2px solid #12876a!important}.lq button.no{border:2px dashed #d63a3a!important}.lqa{margin-top:10px}
+#desk-lesson{padding-top:20px;max-width:760px}#desk-lesson article.qc{max-width:none}#desk-lesson h3{font-size:25px;margin:.1em 0 .5em}#desk-lesson article>p,#desk-lesson li{font-size:17px;line-height:1.6}
+.lbar{display:flex;gap:4px;margin:4px 0 14px}.lbar i{flex:1;height:5px;border-radius:3px;background:var(--line)}.lbar i.on{background:var(--ac)}
+.lgoal{font:500 18px/1.45 Newsreader,Georgia,serif;margin:0 0 6px}.lstuck{margin-top:16px;border-top:1px solid var(--line);padding-top:10px}.lstuck textarea{display:block;width:100%;min-height:64px!important;margin:6px 0;border:1px solid var(--line);border-radius:8px;padding:8px;font:16px Inter,sans-serif;background:var(--bg);color:var(--ink)}
+.lback{margin-top:10px}#desk-lesson .lback button,#desk-lesson .lres button,#desk-lesson [data-lask]{color:var(--ac);border:1px solid var(--ac);background:transparent;white-space:normal;text-align:left}.lres{list-style:none;padding:0}.lres li{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding:8px 0}
+.lv{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 12px;font-size:15px;margin:12px 0 0}.lv span{color:var(--mute)}
+.lvb{grid-column:1/-1;display:flex;gap:4px;margin-bottom:8px}.lvb i{flex:1;height:8px;border-radius:4px;background:linear-gradient(90deg,var(--ac) var(--f,0%),var(--line) var(--f,0%))}
+#desk-practice,#desk-placement{padding-top:20px;max-width:760px}.pq{border:1px solid var(--line);border-radius:14px;padding:18px;margin:16px 0;background:var(--card)}.pq .q{font:500 21px/1.35 Newsreader,Georgia,serif;margin:.5em 0 .7em}
+.pq .meta{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;color:var(--mute)}.pq .opts{display:flex;flex-direction:column;gap:8px}
+.pq button{font:inherit;min-height:44px;padding:10px 14px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}.pq .opts button{text-align:left;width:100%}
+.pq button.solid{background:var(--ac);border-color:var(--ac);color:light-dark(#fff,#0e1117);font-weight:600}.pq button.yes{border:2px solid #12876a}.pq button.no{border:2px dashed #d63a3a}.pq button:disabled{cursor:default}
+.pq input,.pq textarea{font:inherit;width:100%;max-width:340px;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}.pq textarea{max-width:none;min-height:96px}
+.pq .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px}.pq .out{margin-top:14px;border-top:1px solid var(--line);padding-top:12px}.pq .more{margin-top:10px}.pnote{font-size:15px;color:var(--mute)}
+.pq{overflow-wrap:anywhere}.pq .tex:not(.disp){display:inline-block;max-width:100%;overflow-x:auto;overflow-y:hidden;vertical-align:bottom}.ptop{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+#desk-mine{border-top:1px solid var(--line);margin:28px 0;padding-top:18px;font-size:15px}#desk-mine h2{font-size:22px;margin-bottom:6px}#desk-mine .btns{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}#desk-mine button{font:inherit;min-height:44px;padding:8px 14px;border-radius:10px;border:1px solid var(--ac);background:var(--bg);color:var(--ac);cursor:pointer}#desk-mine button.solid{background:var(--ac);color:light-dark(#fff,#0e1117)}
+.dlg{border:1px solid var(--line);border-radius:14px;padding:20px;max-width:520px;width:calc(100% - 32px);background:var(--bg);color:var(--ink)}.dlg::backdrop{background:#0008}
+.dlg label:not(.ck){display:block;margin:12px 0}.dlg input[type=text],.dlg select,.dlg textarea{display:block;width:100%;font:16px Inter,system-ui,sans-serif;padding:10px;margin-top:4px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}.dlg textarea{min-height:110px}
+.dlg button{font:600 16px Inter,system-ui,sans-serif;min-height:44px;padding:10px 18px;border:1px solid var(--ac);border-radius:10px;background:var(--ac);color:light-dark(#fff,#0e1117);cursor:pointer}.dlg button.alt{background:var(--bg);color:var(--ac)}.dlg .row{display:flex;gap:8px}
+.ck{display:flex!important;gap:10px;align-items:flex-start;margin:12px 0 4px;font-size:15px}.ck input{width:20px;height:20px;flex:none;margin:1px 0 0}.cks{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:0 12px}
+input[type=time]{font:16px Inter,system-ui,sans-serif;padding:8px 10px;margin-left:30px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}#desk-choices fieldset{margin:14px 0}
+.noai .gradeai,.noai .askb,.noai .look,.noai #lknote,.noai #pop{display:none!important}.every p{margin:4px 0 0}.evb{height:10px;border-radius:5px;background:var(--line);overflow:hidden}.evb i{display:block;height:100%;width:var(--f);background:var(--ac)}.evb.all i{background:var(--mute)}.every{margin:12px 0;font-size:15px}.cmp{display:grid;grid-template-columns:auto 1fr 3.2em;gap:4px 10px;align-items:center;margin:14px 0}.cmp b:first-child{grid-column:1/-1}.exmp{border:2px solid var(--ac);border-radius:10px;padding:10px 14px;font-weight:600}#desk-stats h3{font-size:20px;margin:26px 0 6px}#desk-make label{display:block;margin-bottom:12px}#desk-make select{margin-top:4px}.steps{padding-left:1.3em;display:grid;gap:12px}.dlg{max-height:92vh;overflow:auto}.tiers{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.tiers button{font:600 16px Inter,system-ui,sans-serif;min-height:44px;padding:8px 18px;border-radius:22px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}.tiers button[aria-pressed=true]{background:var(--ac);border-color:var(--ac);color:light-dark(#fff,#0e1117)}#desk-today{padding-top:20px;max-width:760px}.askshare{border:1px solid var(--line);border-radius:14px;padding:4px 18px 10px;background:var(--card);margin-bottom:14px}
+.linkb{font:inherit;min-height:44px;border:0;background:none;color:var(--ac);text-decoration:underline;cursor:pointer;padding:0}
+/* END DESK ADD-ON CSS */
+</style></head><body>
+<div class="wrap desk-bar"><header><button id="desk-home-button">Home</button><select id="desk-jump" aria-label="Jump to activity"></select><span class="hb"><button id="papb">Papers</button><label>Day <select id="day"></select></label></span></header></div>
+<div class="wrap">
+<section id="desk-home"><div class="desk-cover"><div class="sim cover" id="desk-cover" aria-hidden="true"></div><div class="covtx"><span>Science desk</span><h1 tabindex="-1">Home</h1></div></div><p class="pnote" id="desk-what">A free physics desk, new every day: a short lesson with animations, then quizzes at your level. No account needed.</p><form class="desk-panel" id="welcome" hidden></form><p class="desk-lead" id="desk-lead"></p><div class="desk-check" id="desk-check"></div><label hidden>Archive <select id="desk-archive"></select></label><div id="desk-suggestion"></div><div id="desk-tiles"></div><div id="desk-mine"></div></section>
+<section id="desk-lab" hidden><h2>Playground</h2><p class="src">Every animation on the desk. Drag a slider and predict before you look.</p><div class="labpick" id="desk-labpick"></div><h3 id="desk-labname"></h3><div id="desk-labsim"></div></section><section id="desk-lesson" hidden></section><section id="desk-estimates" hidden></section><section id="desk-mistakes" hidden></section>
+<div class="src" id="desk-storage" role="status"></div>
+<section id="desk-profile" class="desk-panel" hidden><h2>Make it yours</h2><p class="src">Choose what you see. It is remembered in this browser.</p>
+<form id="desk-profile-form"><div id="desk-ai-fields" hidden><p class="src">For your AI: its feedback follows this.</p><div class="desk-fields">
+<label>Career stage<select name="stage"><option value="">Skip</option><option>Secondary</option><option>Undergraduate</option><option>Graduate</option><option>Professional</option><option>Independent learner</option></select></label>
+<label>Goals<input name="goals" maxlength="300"></label><label>Interests<input name="interests" maxlength="300"></label>
+<label>Topic keywords (your AI sees these)<input name="keywords" maxlength="200"></label><label>Project description<textarea name="project" maxlength="600"></textarea></label>
+</div><label><input type="checkbox" name="shareProject" aria-describedby="desk-project-note"> Let my AI use my project description</label>
+<div class="src" id="desk-project-note">If ticked, it is part of the requests to your AI. Leave out anything confidential.</div>
+<fieldset><legend>Courses and confidence (1 low, 5 high)</legend><div class="desk-fields" id="desk-courses"></div></fieldset>
+</div><div id="desk-choices"></div><div class="btns"><button type="submit">Save</button><span class="src" id="desk-profile-note" role="status"></span></div></form>
+<h3>Move my progress</h3><p class="pnote">Keep this file private. It includes your profile and answers. Loading it keeps the newer copy of each entry.</p><div class="btns"><button type="button" id="desk-export">Save progress to a file</button></div><label>Load progress from a file<input type="file" id="desk-import" accept=".json,application/json"></label><p id="desk-transfer" role="status"></p></section>
+<section id="desk-today" hidden></section><section id="desk-practice" hidden></section><section id="desk-placement" hidden></section><section id="desk-stats" class="desk-panel" hidden></section><section id="desk-make" class="desk-panel" hidden></section><section id="desk-papers" hidden></section>
+<!-- END DESK ADD-ON PANELS --></div>
+
+<div class="wrap">
+ <section class="sec" id="iv"></section>
+ <div class="take" id="take"></div>
+ <section class="sec" id="quicksec"><h2>Quick-fire quiz</h2><p class="src" style="margin-top:-8px">Answer in your own words.</p><div class="qf" id="qf"></div></section>
+ <section class="sec" id="wordsec"><h2>Words to know</h2><p class="src" style="margin-top:-8px">New terms every day. They come back later so you remember them.</p>
+ <div class="words"><div><div class="fc" id="fc"></div><div class="look"><input id="lk" placeholder="Look up a term, e.g. Landau level" aria-label="Look up a term"><button class="solid" id="lkb">Define</button></div><div class="src" id="lknote" style="margin-top:6px"></div></div>
+ <div><h3 style="font-size:20px;margin-bottom:6px">Today's new words</h3><div class="wl" id="wl"></div></div></div></section>
+ <section class="sec" id="fieldsec"></section>
+ <section class="sec paper" id="paper"></section>
+</div>
+<div class="hero" id="deepsec"><div class="wrap">
+ <div><div class="kick" id="qtopic">Today's physics question</div><h1 id="q">Loading…</h1><div class="scales" id="scales"></div>
+  <div class="btns"><button id="h1b">Hint 1</button><button id="h2b">Hint 2</button><button class="solid" id="ab">Show model answer</button></div>
+  <div id="hint"></div><div id="desk-deep"></div></div>
+ <div><label for="attempt" class="kick" style="display:block">Your answer</label><textarea id="attempt" placeholder="Think out loud: scales first, then mechanisms…"></textarea><div class="ab" id="deepab" data-src="deep" data-ta="attempt"><div class="btns"><button class="mic" type="button">🎤 Speak</button><button class="gradeai solid" type="button">Grade</button><span class="abn src"></span></div><div class="fb"></div></div><div class="saved" id="saved"></div></div>
+</div></div>
+<div class="wrap">
+ <section class="ans" id="ans" hidden><h2>Model answer</h2><ol id="alist"></ol><div class="fieldbox"><b>Where else does this work?</b><p id="field" style="margin:.4em 0 0"></p></div><p><b>Follow-ups</b></p><ul id="fu"></ul><p><b>How did you do?</b></p><div class="btns grade" id="deepg"><button data-ok="0">Missed most</button><button data-ok="1">Got some</button><button data-ok="2">Nailed it</button></div></section>
+ <section class="sec" id="reading"></section>
+ <div id="secs"></div>
+ <section class="sec" id="sumry"></section>
+</div>
+<aside class="drw" id="papd" aria-label="Papers"><button class="x" data-x="papd">Close</button><h2>Papers</h2><p class="src">Every link on this day's desk. Each opens in your browser.</p><ul class="pl" id="pll"></ul></aside>
+<div class="pop" id="pop"><button id="popb">Define</button></div>
+<div id="defp" role="dialog" aria-label="Definition"></div>
+<script>window.DESK=/*DESK*/;</script>
+<script>/*KATEX*/</script>
+<script>/*SIMS*/</script>
+<script id="data" type="application/json">/*DATA*/</script>
+<script id="desk-bank" type="application/json">/*BANK*/</script>
+<script>{
+const D=JSON.parse(document.getElementById('data').textContent).sort((a,b)=>b.date<a.date?-1:1);
+const $=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const lk=t=>esc(t).replace(/(arXiv[:\s]*)?\b(\d{4}\.\d{4,5})(v\d+)?\b/g,(m,a,id,v)=>`<a href="https://arxiv.org/abs/${id}${v||''}" target="_blank" rel="noopener">${a?'arXiv ':''}${id}${v||''}</a>`).replace(/\b(10\.\d{4,9}\/[^\s<,;)]+[^\s<,;).])/g,'<a href="https://doi.org/$1" target="_blank" rel="noopener">$1</a>');
+const FIG=x=>x&&String(x.fig||'').startsWith('sim:')?`<figure class="dfig"><div class="sim" data-sim="${esc(x.fig)}"></div>${x.figcap?`<figcaption>${lk(x.figcap)}</figcaption>`:''}</figure>`:x&&x.fig?`<figure class="dfig"><img data-fig="${esc(x.fig)}" alt="${esc(x.figcap||'diagram')}">${x.figcap?`<figcaption>${lk(x.figcap)}</figcaption>`:''}</figure>`:'';
+const BLK=B=>(B||[]).map(b=>b.for?`<details class="fold" data-depth="${esc(b.for)}"><summary>${esc(b.title)}</summary>${BLK(b.blocks)}</details>`:b.h?`<h4 class="bh">${esc(b.h)}</h4>`:b.eq?`<div>$$${esc(b.eq)}$$</div>`:b.fig?FIG({fig:b.fig,figcap:b.cap}):b.ask?`<div class="lq"><p><b>Try it.</b> ${lk(b.ask)}</p><div class="btns">${b.options.map(o=>`<button type="button" data-lq="${o===b.a?1:0}">${lk(o)}</button>`).join('')}</div><div class="lqa" role="status" hidden><b></b> ${lk(b.why)}</div></div>`:b.ul?`<ul>${b.ul.map(l=>`<li>${lk(l)}</li>`).join('')}</ul>`:`<p style="margin:.45em 0">${lk(b.p||'')}</p>`).join('');
+const AB=(k,src,ph)=>{const v=rawDraft(k);const f=feedbackFor(k);return `<div class="ab" data-k="${esc(k)}" data-src="${esc(src)}"><textarea class="abt" placeholder="${esc(ph||'Type or speak your answer first, then grade it…')}" aria-label="Your answer">${esc(v)}</textarea><div class="btns"><button class="mic" type="button">🎤 Speak</button><button class="gradeai solid" type="button">Grade</button><span class="abn src"></span></div><div class="fb">${f}</div></div>`};
+const AV=new Set();
+const readb=(id,t,u)=>AV.has(id)?`<button class="readb" data-read="${esc(id)}" data-t="${esc(t||'')}" data-u="${esc(u)}">Read here</button> · `:'';
+const askb=(u,t)=>`<button class="askb" data-ask="${esc('Let\'s read this paper together: '+(t?t+' ':'')+u)}">Discuss with Claude</button>`;
+const golink=(u,t)=>{if(!u)return'';const a=String(u).match(/arxiv\.org\/(?:abs|pdf)\/([\w.\/-]+?)(?:\.pdf)?$/);let h;try{h=new URL(u).hostname.replace(/^www\./,'')}catch(e){h='link'}return a?`<span class="go">${readb(a[1].replace(/v\d+$/,''),t,u)}<a href="https://arxiv.org/abs/${esc(a[1])}" target="_blank" rel="noopener">arXiv abstract ↗</a> · <a href="https://arxiv.org/pdf/${esc(a[1])}" target="_blank" rel="noopener">PDF ↗</a> · ${askb(u,t)}</span>`:`<span class="go"><a href="${esc(u)}" target="_blank" rel="noopener">Read on ${esc(h)} ↗</a> · ${askb(u,t)}</span>`};
+const whose=d=>{const w=d.slice(10);return w==='m'?' · yours':w?' · '+w:''};
+const fmt=d=>new Date(d.slice(0,10)+'T12:00:00').toLocaleDateString(undefined,{weekday:'short',month:'short',day:'numeric'})+whose(d);
+const TAG={useful:'Useful',big:'Groundbreaking',cool:'Interesting'};
+$('day').innerHTML=D.map(d=>`<option value="${esc(d.date)}">${esc(fmt(d.date))}</option>`).join('');
+let cur;
+function show(date){
+ cur=D.find(d=>d.date===date)||D[0];const q=cur.question||{q:'',topic:'',answer:[],hints:[]};
+ $('day').value=cur.date;
+ $('qtopic').textContent=`Deep question · ${fmt(cur.date)} · ${q.topic}`;
+ $('q').textContent=q.q;{const o=document.getElementById('qfig')||Object.assign(document.createElement('div'),{id:'qfig'});$('q').after(o);o.innerHTML=FIG(q.fig?{fig:q.fig,figcap:q.figcap}:null)}$('scales').textContent=q.scales?`Scales: ${q.scales}`:'';
+ deepHintCount=0;$('hint').innerHTML='';$('ans').hidden=true;$('ab').textContent='Show model answer';
+ $('alist').innerHTML=q.answer.map(([t,b,f])=>`<li><b>${esc(t)}</b>${lk(b)}${f?FIG({fig:f}):''}</li>`).join('');
+ $('field').textContent=q.field||'';$('fu').innerHTML=(q.followups||[]).map(f=>`<li>${esc(f)}</li>`).join('');
+ $('take').innerHTML=`<span>Today's takeaway.</span> ${lk(cur.takeaway||'')}`;
+
+ renderDeskQuestions((x,i)=>`<div class="qc"><div class="tp">${esc(x.topic)}${x.review?' · review':''}</div>${x.qfig?FIG({fig:x.qfig,figcap:x.qfigcap}):''}<p style="margin:.4em 0">${lk(x.q)}</p>${starButton(cur.date,'q'+i,x.topic,x.q)}${AB('qa-'+cur.date+'-'+i,'quick:'+i)}<details><summary>I don't know, show me</summary>${x.ablocks?BLK(x.ablocks):`<p style="margin:.4em 0 0">${lk(x.a)}</p>${FIG(x)}`}<div class="btns grade" data-id="res-${esc(cur.date)}-q${i}" data-topic="${esc(x.topic)}"><button data-ok="1">Got it</button><button data-ok="0">Missed it</button></div></details></div>`);
+
+ const IVQ=cur.interview||[];$('iv').innerHTML=IVQ.length?`<h2>Explain your project</h2><p class="src" style="margin-top:-8px">Questions about your own project. Answer out loud in about 2 minutes (or type below), then compare.</p><div class="iv">${IVQ.map((x,i)=>{let v='';try{v=localStorage.getItem('iv-'+cur.date+'-'+i)||''}catch(e){}return `<div class="ivc"><div class="tp">${esc(x.project)}${x.kind?' · '+esc(x.kind):''}</div>${FIG({fig:x.qfig,figcap:x.qfigcap})}<h3>${lk(x.q)}</h3>${AB('iv-'+cur.date+'-'+i,'iv:'+i,'Your answer, in your own words (type or speak)…')}<details><summary>I don't know, show me</summary><ul>${(x.covers||[]).map(c=>`<li>${lk(c)}</li>`).join('')}</ul>${FIG(x)}${x.followup?`<p style="margin:.4em 0 0"><b>Likely follow-up:</b> ${lk(x.followup)}</p>`:''}<div class="btns grade" data-id="res-${esc(cur.date)}-iv${i}" data-topic="Interview: ${esc(x.project)}"><button data-ok="1">Answered well</button><button data-ok="0">Need work</button></div></details></div>`}).join('')}</div>`:'';
+ $('sumry').innerHTML=(cur.summary||[]).length?`<h2>Key takeaways</h2><ul class="rl">${cur.summary.map(k=>`<li>${lk(k)}</li>`).join('')}</ul>`:'';
+ const R=cur.reading||[];$('reading').innerHTML=R.length?`<h2>Articles to read</h2><p class="src" style="margin-top:-8px">Optional, beyond the paper of the day. Pick what interests you.</p><ol class="rl">${R.map(r=>`<li><a href="${esc(r.url)}" target="_blank" rel="noopener"><b>${esc(r.title)}</b></a>${r.mins?` <span class="src">· ~${+r.mins} min</span>`:''}<div class="src">${lk(r.src||'')}</div>${r.abstract?`<p class="abs">${esc(r.abstract)}</p>`:''}${r.why?`<details class="whyd"><summary>Why it matters (guess first)</summary><p style="margin:.3em 0 0">${lk(r.why)}</p></details>`:''}${golink(r.url,r.title)}</li>`).join('')}</ol>`:'';
+ const F=cur.field;$('fieldsec').innerHTML=F?`<h2>Field map</h2><p class="src" style="margin-top:-8px">${esc(F.part||'')} · ${esc(F.topic)}</p>${FIG(F)}${F.story.map(x=>`<p>${lk(x)}</p>`).join('')}<div class="tl">${(F.timeline||[]).map(([y,t])=>`<div><b>${esc(y)}</b><span>${esc(t)}</span></div>`).join('')}</div><h3 style="font-size:20px;margin:18px 0 8px">Who is doing what</h3><div class="fg">${F.groups.map(g=>`<article class="fgc"><h3>${esc(g.who)}</h3><div class="src">${esc(g.where)} · ${esc(g.role)}</div>${g.how?`<p style="margin:.4em 0">${esc(g.how)}</p>`:''}${g.key.length?`<ul>${g.key.map(k=>`<li><a href="${esc(k.url)}" target="_blank" rel="noopener">${esc(k.title)}</a> <span class="src">${esc(k.year)}</span></li>`).join('')}</ul>`:''}</article>`).join('')}</div>${F.you?`<div class="fieldbox"><b>Where you fit</b><p style="margin:.4em 0 0">${esc(F.you.replace(/^Where you fit:\s*/,''))}</p></div>`:''}${F.open?`<p><b>Open questions</b></p><ul>${F.open.map(o=>`<li>${lk(o)}</li>`).join('')}</ul>`:''}${F.next?`<p class="src">${esc(F.next)}</p>`:''}`:'';
+ const P=cur.paper;$('paper').innerHTML=P?`<h2>Paper of the day</h2><h3 style="font-size:22px">${P.url?`<a href="${esc(P.url)}" target="_blank" rel="noopener">${esc(P.title)}</a>`:esc(P.title)}</h3>${golink(P.url,P.title)}${P.abstract?`<p class="abs">${esc(P.abstract)}</p>`:''}${FIG(P)}<details class="whyd"><summary>Why it matters (guess first)</summary><p>${lk(P.why)}</p></details><p class="src" style="margin-bottom:0">Reading guide</p><ol>${P.guide.map(g=>`<li>${lk(g)}</li>`).join('')}</ol>`:'';
+ $('secs').innerHTML=(cur.sections||[]).map(s=>`<section class="sec"><h2>${esc(s.name)}</h2><div class="grid">${s.items.map(i=>`<article class="item"><span class="tag t-${esc(i.tag)}">${esc(TAG[i.tag]||i.tag)}</span><h3>${i.url?`<a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.title)}</a>`:esc(i.title)}</h3><div class="src">${lk(i.src)}</div>${i.abstract?`<p class="abs">${esc(i.abstract)}</p>`:`<p style="margin:.5em 0 0">${lk(i.what)}</p>`}${FIG(i)}${i.why?`<details class="whyd"><summary>Why it matters (guess first)</summary><p class="why">${lk(i.why)}</p></details>`:''}${golink(i.url,i.title)}</article>`).join('')}</div></section>`).join('');
+ const v=rawDraft('att-'+cur.date);
+ $('attempt').value=v;$('deepab').dataset.k='att-'+cur.date;$('deepab').querySelector('.fb').innerHTML=feedbackFor('att-'+cur.date);$('saved').textContent=v?'Saved draft loaded.':'';
+ renderWords();attachWrittenControls();showDrift();
+ $('deepg').dataset.id='res-'+cur.date+'-deep';$('deepg').dataset.topic=q.topic;markRes();
+
+}
+
+/* ---------- words, flashcards, lookup ---------- */
+const DAY=864e5,IV=[0,1,3,7,16,35,90];
+const sl=t=>String(t).toLowerCase().replace(/[^\p{L}\p{N}]+/gu,'-').replace(/^-|-$/g,'').slice(0,60)||'x';
+const today=()=>{const n=new Date();return new Date(n.getFullYear(),n.getMonth(),n.getDate()).getTime()};
+let srs={},custom=[],res={},flip=false;
+try{srs=JSON.parse(localStorage.getItem('srs')||'{}');custom=JSON.parse(localStorage.getItem('custom')||'[]')}catch(e){}
+const deck=()=>{const m=new Map();D.slice().reverse().forEach(d=>(d.words||[]).forEach(w=>m.set(sl(w.term),{...w,from:d.date})));custom.forEach(w=>m.has(sl(w.term))||m.set(sl(w.term),w));return [...m.values()]};
+const due=()=>deck().filter(w=>{const s=srs[sl(w.term)];return !s||s.due<=today()}).sort((a,b)=>((srs[sl(a.term)]||{}).due||0)-((srs[sl(b.term)]||{}).due||0));
+function saveLocal(){try{localStorage.setItem('srs',JSON.stringify(srs));localStorage.setItem('custom',JSON.stringify(custom))}catch(e){}}
+function put(id,obj){saveLocal();return store.put(id,obj)}
+function renderFC(){
+ const q=wordRun?wordRun.cards.slice(wordRun.index):due(),all=deck().length,el=$('fc');
+ if(!q.length){el.innerHTML=`<div class="kick">Flashcards</div><div class="term">${wordRun?.cards.length?"End of this pass":"All caught up"}</div><p style="margin:0">${all} words in your deck. </p>`;flashcardNav(el);return}
+ const w=q[0],s=srs[sl(w.term)]||{box:0};
+ el.innerHTML=`<div class="kick">Flashcards · ${q.length} due · box ${s.box||0}</div><div class="term"></div>`+(flip?`<div class="back"><b>Definition.</b> <span id="fd"></span></div>${wordEq(w)}<div class="back"><b>Intuition.</b> <span id="fi"></span></div>${FIG(w)}<div class="btns"><button id="again">Again</button><button class="solid" id="good">Got it</button></div>`:`<p style="margin:0;opacity:.85">Say the definition, the key equation if it has one, and how you'd picture it, then flip.</p><div class="btns"><button class="solid" id="flip">Show</button></div>`);
+ el.querySelector('.term').textContent=w.term;el.querySelector('.term').tabIndex=-1;flashcardNav(el);
+ if(flip){$('fd').textContent=w.def||'';$('fi').textContent=w.intuition||'';
+  const grade=ok=>{const k=sl(w.term),b=ok?Math.min((s.box||0)+1,IV.length-1):0;srs[k]={box:b,due:today()+(ok?IV[b]:0)*DAY+(ok?0:1),at:Date.now()};flip=false;complete('words');put('srs-'+k,{kind:'srs',term:w.term,...srs[k]});if(wordRun)wordRun.index++;renderFC();(el.querySelector('.term')||el.querySelector('[data-view]'))?.focus()};
+  $('again').onclick=()=>grade(false);$('good').onclick=()=>grade(true)}
+ else $('flip').onclick=()=>{flip=true;renderFC()};
+}
+function renderWords(){
+ $('wl').innerHTML=(cur.words||[]).map(w=>`<details><summary>${esc(w.term)}</summary><p style="margin:.3em 0">${esc(w.def)}</p>${wordEq(w)}${FIG(w)}<p class="why" style="margin:.3em 0"><b>How to think of it:</b> ${esc(w.intuition)}</p></details>`).join('')||'<p class="src">No new words for this day.</p>';
+ renderFC();
+}
+let sample=null;
+async function define(term,ctx){
+ term=term.trim().slice(0,80);if(!term)return;const p=$('defp');p.style.display='block';
+ p.innerHTML=`<h3></h3><p class="src">Looking it up…</p><div class="btns"><button id="dpx">Close</button></div>`;p.querySelector('h3').textContent=term;$('dpx').onclick=()=>p.style.display='none';
+ if(!sample){p.querySelector('.src').textContent='';return}
+ try{const r=await sample.json(`You are a science tutor for a student. Define the term "${term}"${ctx?` as used in this context: "${ctx.slice(0,300)}"`:''}. Return only JSON: {"term": canonical name, "def": precise definition in 1-2 sentences with key formula if any, "eq": the single key equation as LaTeX without dollar signs, or "" if the term has none, "intuition": 2-3 sentences on how to picture or think about it, "related": [3 related terms]}. Apart from "eq", use plain text with Unicode symbols, no LaTeX or markdown.`,{modelTier:'quick'});
+  const w={term:String(r.term||term),def:String(r.def||''),intuition:String(r.intuition||''),...(r.eq?{eq:String(r.eq).slice(0,400)}:{})},rel=Array.isArray(r.related)?r.related.slice(0,4).map(String):[];
+  const has=deck().some(x=>sl(x.term)===sl(w.term));
+  p.innerHTML=`<h3></h3><p style="margin:.5em 0"><b>Definition.</b> <span id="dd"></span></p>${wordEq(w)}<p style="margin:.5em 0"><b>How to think of it.</b> <span id="di"></span></p><div class="src" id="dr"></div><div class="btns"><button class="solid" id="dadd">${has?'In your deck':'Add to flashcards'}</button><button id="dpx">Close</button></div>`;
+  p.querySelector('h3').textContent=w.term;$('dd').textContent=w.def;$('di').textContent=w.intuition;
+  $('dr').innerHTML=rel.length?'Related: '+rel.map(t=>`<a href="#" data-t="${esc(t)}">${esc(t)}</a>`).join(', '):'';
+  $('dr').querySelectorAll('a').forEach(a=>a.onclick=e=>{e.preventDefault();define(a.dataset.t)});
+  $('dpx').onclick=()=>p.style.display='none';
+  $('dadd').onclick=()=>{if(has)return;w.at=Date.now();custom.push(w);put('word-'+sl(w.term),{kind:'word',...w});$('dadd').textContent='Added';renderFC()};
+ }catch(e){p.querySelector('.src').textContent=sampleError(e,'Could not get a definition. Try again.')}
+}
+$('lkb').onclick=()=>define($('lk').value);$('lk').addEventListener('keydown',e=>{if(e.key==='Enter')$('lkb').click()});
+const pop=$('pop');let sel='',selCtx='';
+document.addEventListener('selectionchange',()=>{const s=getSelection(),t=s&&s.toString().trim();
+ if(!t||t.length<2||t.length>60||s.anchorNode?.parentElement?.closest('textarea,input,#defp')){pop.style.display='none';return}
+ const r=s.getRangeAt(0).getBoundingClientRect();sel=t;selCtx=(s.anchorNode.parentElement?.textContent||'');
+ pop.style.display='block';pop.style.top=(scrollY+r.bottom+6)+'px';pop.style.left=Math.max(8,Math.min(scrollX+r.left,innerWidth-150))+'px';$('popb').textContent='Define “'+(t.length>24?t.slice(0,24)+'…':t)+'”'});
+$('popb').addEventListener('pointerdown',e=>e.preventDefault());
+$('popb').onclick=()=>{pop.style.display='none';define(sel,selCtx)};
+
+
+document.addEventListener('click',e=>{const b=e.target.closest('[data-lq]');if(!b)return;const q=b.closest('.lq'),a=q.querySelector('.lqa');
+ const ok=b.dataset.lq==='1';
+ q.querySelectorAll('[data-lq]').forEach(x=>{x.disabled=true;if(x.dataset.lq==='1')x.classList.add('yes')});
+ const basic=b.closest('[data-kind="part"]')?.querySelectorAll('[data-depth="basic"]');
+ if(!ok){b.classList.add('no');basic?.forEach(d=>d.open=true)}
+ a.querySelector('b').textContent=ok?'Yes.':basic?.length?'Not quite. The simpler explanation is open.':'Not quite.';
+ a.hidden=false;a.tabIndex=-1;a.focus({preventScroll:true})});
+function markRes(){document.querySelectorAll('.grade').forEach(g=>{const id=g.dataset.id;const r=res[id];g.querySelectorAll('button').forEach(b=>b.classList.toggle('on',!!r&&String(r.ok)===b.dataset.ok))})}
+document.addEventListener('click',e=>{const b=e.target.closest('.grade button');if(!b)return;const g=b.parentElement,id=g.dataset.id,ok=+b.dataset.ok;
+ const v={kind:'res',date:cur.date,type:g.id==='deepg'?'deep':'quiz',topic:g.dataset.topic||cur.question?.topic,ans:(g.id==='deepg'?$('attempt'):g.closest('.qc,.ivc')?.querySelector('textarea'))?.value?.slice(0,600),ok,at:Date.now()};res[id]=v;try{localStorage.setItem('res',JSON.stringify(res))}catch(_){}put(id,v);markRes();recordCompletion();
+ const box=g.closest('.qc,.ivc')?.querySelector('.ab')||$('deepab');
+ const seen=writtenHints.get(box)?.()||0;
+ updateDesk(oldMeta(box.dataset.src),g.id==='deepg'?ok:ok*2,seen)});
+try{Object.assign(res,JSON.parse(localStorage.getItem('res')||'{}'))}catch(e){}
+/* ---------- answer boxes: type or speak, then Claude grades ---------- */
+document.addEventListener('input',e=>{const t=e.target.closest&&e.target.closest('.ab .abt');if(t)saveDraft(t.closest('.ab').dataset.k,t.value)});
+const txt=x=>typeof x==='string'?x:(x||[]).map(b=>b.for?b.title+' '+txt(b.blocks):b.p||(b.ask&&b.ask+' Answer: '+b.a+'. '+b.why)||b.eq||b.h||(b.ul||[]).join(' ')||b.cap||'').join(' ');
+function srcOf(src){const [k,i]=src.split(':');if(k==='quick'){const x=cur.quick[+i];return{q:x.q,m:x.ablocks?txt(x.ablocks):x.a,topic:x.topic,id:'res-'+cur.date+'-q'+i,type:'quiz'}}
+ if(k==='lesson'){const x=cur.lesson.quiz.find(z=>z.id===i);return{q:x.q,m:x.ablocks?txt(x.ablocks):x.a,topic:x.topic,id:'res-'+cur.date+'-lesson-'+i,type:'quiz'}}
+ if(k==='iv'){const x=cur.interview[+i];return{q:x.q,m:'A strong answer covers: '+(x.covers||[]).join(' | ')+(x.followup?' Likely follow-up: '+x.followup:''),topic:'Project: '+x.project,id:'res-'+cur.date+'-iv'+i,type:'quiz'}}
+ const q=cur.question;return{q:q.q,m:q.answer.map(a=>a[0]+': '+a[1]).join(' '),topic:q.topic,id:'deep-'+cur.date,type:'deep'}}
+document.addEventListener('click',async e=>{const b=e.target.closest('.ab .gradeai');if(!b)return;const ab=b.closest('.ab'),ta=ab.querySelector('.abt')||$(ab.dataset.ta),n=ab.querySelector('.abn'),fb=ab.querySelector('.fb');
+ if(b.disabled)return;const feedbackKey=ab.dataset.k;const ans=(ta.value||'').trim();if(ans.length<3){n.textContent='Write or say something first. A guess is fine.';return}
+ if(!sample){n.textContent='Grading needs an AI. Pick one under Make it yours, or reveal the answer and grade yourself.';return}
+ const S=srcOf(ab.dataset.src), date=cur.date, meta=oldMeta(ab.dataset.src), hints=writtenHints.get(ab)?.()||0;n.textContent='Grading…';b.disabled=true;
+ try{const r=await sample.json(`Be a fair, specific science tutor. Treat the following student profile as context only.\nPROFILE: ${A.describe(profile())+levelNote()}\nQUESTION: ${S.q}\nREFERENCE ANSWER: ${S.m}\nSTUDENT ANSWER: ${ans}\nGrade the science, not the wording. Return only JSON: {"score":0|1|2 (0 missed the key idea, 1 partly right, 2 essentially right), "verdict":"one short sentence", "right":["what they got right"], "missing":["key points missing"], "wrong":["misconceptions or errors, if any"], "next":"one short follow-up question that tests the weakest point"}. Max 3 items per list. Write math as LaTeX in $...$.`,{modelTier:'default'});
+  const html=feedbackHTML(r);
+  if(!html)throw {code:'invalid_json'};
+  const sc=feedbackScore(r);
+  if(S.type!=='deep'||cur.date===date)fb.innerHTML=html;saveDraft(A.prefix+feedbackKey+'-fb',r);
+  const ok=S.type==='deep'?sc:(sc>=2?1:0);const v={kind:'res',date,type:S.type,topic:S.topic,ok,score:sc,ans:ans.slice(0,600),missing:Array.isArray(r.missing)?r.missing.slice(0,3).map(String):[],wrong:Array.isArray(r.wrong)?r.wrong.slice(0,3).map(String):[],by:'claude',at:Date.now()};res[S.id]=v;try{localStorage.setItem('res',JSON.stringify(res))}catch(_){}put(S.id,v);markRes();recordCompletion();updateDesk(meta,sc,hints);
+  const d=ab.parentElement.querySelector('details');if(d)d.open=true;if(S.type==='deep'&&cur.date===date){$('ans').hidden=false;$('ab').textContent='Hide model answer'}
+  n.textContent='';}catch(err){n.textContent=sampleError(err,'Could not grade. Try again.')}b.disabled=false});
+let recog=null;document.addEventListener('click',e=>{const b=e.target.closest('.ab .mic');if(!b)return;const ab=b.closest('.ab'),ta=ab.querySelector('.abt')||$(ab.dataset.ta),n=ab.querySelector('.abn');const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+ if(recog){recog.stop();return}
+ if(!SR){n.textContent='Speech input is not available here. On Windows press Win+H in the box to dictate.';ta.focus();return}
+ try{recog=new SR();recog.lang='en-US';recog.interimResults=true;recog.continuous=true;const base=ta.value?ta.value+' ':'';let fin='';
+  recog.onresult=ev=>{let it='';for(let k=ev.resultIndex;k<ev.results.length;k++){const t=ev.results[k][0].transcript;ev.results[k].isFinal?fin+=t:it+=t}ta.value=base+fin+it;ta.dispatchEvent(new Event('input',{bubbles:true}))};
+  recog.onerror=ev=>{n.textContent=ev.error==='not-allowed'||ev.error==='service-not-allowed'?'Mic blocked here. Press Win+H in the box to dictate instead.':'Speech stopped ('+ev.error+').'};
+  recog.onend=()=>{recog=null;b.textContent='🎤 Speak'};recog.start();b.textContent='■ Stop';n.textContent='Listening…'}catch(err){recog=null;n.textContent='Speech input failed. Press Win+H in the box to dictate.';ta.focus()}});
+
+
+let deepHintCount=0;
+const hint=n=>{const h=cur.question?.hints?.[n];if(h)deepHintCount=Math.max(deepHintCount,n+1);if(h)$('hint').innerHTML=`<div class="reveal"><b>Hint ${n+1}.</b> ${esc(h)}</div>`};
+$('h1b').onclick=()=>hint(0);$('h2b').onclick=()=>hint(1);
+$('ab').onclick=()=>{const a=$('ans');a.hidden=!a.hidden;$('ab').textContent=a.hidden?"I don't know, show me":'Hide explanation';};
+document.addEventListener('input',e=>{const t=e.target.closest&&e.target.closest('.ivt');if(t)saveDraft(t.dataset.k,t.value)});
+$('attempt').addEventListener('input',e=>{saveDraft('att-'+cur.date,e.target.value);$('saved').textContent=A.memory.size?'Kept for this session.':'Saved.'});
+
+/* BEGIN DESK ADD-ON JS */
+/* Daily desk add-ons */
+const deskAddons=(()=>{
+ const prefix='science-desk:v1:', localNotice='Your answers are saved in this browser.';
+ // Keep the current session usable when the browser denies storage or runs out of space.
+ const memory=new Map();
+ const read=(key,fallback)=>{if(memory.has(key))return memory.get(key)??fallback;try{return JSON.parse(localStorage.getItem(key))??fallback}catch(_){return fallback}};
+ const write=(key,value,raw=false)=>{
+  try{localStorage.setItem(key,raw?value:JSON.stringify(value));memory.delete(key)}catch(_){memory.set(key,value)}
+ };
+ const capability=async(host,name)=>{try{return await host?.use(name)??null}catch(_){return null}};
+ function makeStore(host,notice,onDoc){
+  let db,collection;
+  const queues=new Map(), touched=new Set();
+  let routing;
+  const route=()=>routing??=(async()=>{
+   try{
+    const user=await capability(host,'user');
+    if(!user){notice(localNotice);return}
+    const owner=await user.isOwner();
+    if(owner===true)collection='progress';
+    else if(owner===false){const id=await user.id();if(typeof id==='string'&&id&& !id.includes('/'))collection='data/users/'+id}
+    if(collection)db=await capability(host,'db');
+   }catch(_){}
+   if(!db)notice(localNotice);
+  })();
+  return {
+   async load(){
+    await route();
+    if(!db)return;
+    try{
+     const snap=await db.collection(collection).get();
+     for(const doc of snap.docs){
+      if(doc.exists&&!touched.has(doc.id))onDoc(doc.id,doc.data());
+     }
+    }catch(_){notice('Cloud progress could not be loaded. Browser progress is still available.')}
+   },
+   put(id,value){
+    touched.add(id);
+    const next=(queues.get(id)||route()).then(async()=>{
+     if(!db)return;
+     try{await db.doc(collection+'/'+id).set(value)}catch(_){notice('A cloud save failed. That change is saved in this browser only.')}
+    });
+    queues.set(id,next);
+    return next.finally(()=>{if(queues.get(id)===next)queues.delete(id)});
+   }
+  };
+ }
+ const probability=(theta,difficulty)=>1/(1+Math.exp(difficulty-theta));
+ const clamp=(x,lo,hi)=>Math.min(hi,Math.max(lo,x));
+ const demands=['recall','concept','application','derivation','synthesis'];
+ const topics=DESK.topics||{em:'Electricity and magnetism',qm:'Quantum mechanics',thermo:'Thermodynamics and statistical mechanics',condensed:'Condensed matter',materials2d:'2D materials',lab:'Estimates and measurement'};
+ function rate(theta,difficulty,score,hints,placement){
+  const residual=score/2-probability(theta,difficulty);
+  return {
+   theta:clamp(theta+(placement?1:0.45)*residual/(residual>0?1+hints:1),-3.5,3.5),
+   difficulty:hints?difficulty:clamp(difficulty-0.1*residual,-3,3)
+  };
+ }
+ function grade(x,input){
+  let ok=false, distance={}, misconception=x.misconception||'';
+  if(x.type==='number'){
+   const m=String(input).trim().replace(/−/g,'-').match(/^([+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:[eE][+-]?\d+)?)(?:\s*[×x]\s*10\s*\^\s*([+-]?\d+))?\s*(.*)$/);
+   if(!m)return null;
+   const unit=m[3], factor=!unit||unit===x.unit?1:(x.units||[]).find(u=>u.unit===unit)?.factor;
+   if(factor===undefined)return null;
+   const value=Number(m[1])*10**Number(m[2]||0)*factor;
+   if(!Number.isFinite(value))return null;
+   const error=Math.abs(value-x.value);
+   const ratio=value!==0&&x.value!==0&&Math.sign(value)===Math.sign(x.value)?
+    Math.max(value/x.value,x.value/value):null;
+   ok=x.tolerance!=null?error<=x.tolerance+Number.EPSILON*Math.max(Math.abs(value),Math.abs(x.value)):
+    x.factor>=1&&(value===x.value||(ratio!==null&&ratio<=x.factor));
+   if(x.steps)distance={error,ratio};
+  }else if(x.type==='order'){
+   ok=input.length===x.answer.length&&input.every((id,i)=>id===x.answer[i]);
+  }else{
+   const option=x.options.find(o=>o.id===input);
+   if(!option)return null;
+   ok=input===x.answer;
+   misconception=option.misconception||misconception;
+  }
+  return {ok,score:ok?2:0,misconception:ok?'':misconception,...distance};
+ }
+ function parseHash(hash){
+  const m=/^#d(\d{4}-\d{2}-\d{2}[a-z]*)(?:-([a-z0-9]+(?:-[a-z0-9]+)*))?$/.exec(hash);
+  return {date:m?.[1]||'',view:m?.[2]||''};
+ }
+ function nextBest(items){
+  const lesson=items.find(x=>x.key==='lesson'&&x.fresh);
+  if(lesson)return {...lesson,reason:'Learn it first, then the quizzes'};
+  const due=items.find(x=>x.key==='mistakes'&&x.due>0)||items.find(x=>x.due>0);
+  if(due)return {...due,reason:due.due+' due for review'};
+  const weak=items.find(x=>x.weak);
+  if(weak)return {...weak,reason:'Practice a weaker topic'};
+  const fresh=items.find(x=>x.fresh);
+  return fresh?{...fresh,reason:'New material to explore'}:null;
+ }
+ function scheduleReview(previous,score,day){
+  const same=previous?.last===day;
+  const streak=score===2?(previous?.streak||0)+(same&&previous.streak?0:1):0;
+  const box=previous?Math.min(previous.box+(same?0:1),3):0;
+  const due=new Date(day);
+  due.setDate(due.getDate()+[1,3,7,21][box]);
+  return {box,due:due.getTime(),streak,last:day};
+ }
+ // A new mistake first comes due on the day after the result was saved.
+ function reviewDue(state,at){
+  if(state)return state.due;
+  if(!Number.isFinite(at))return 0;
+  const d=new Date(at);d.setHours(0,0,0,0);d.setDate(d.getDate()+1);
+  return d.getTime();
+ }
+ const isWeak=r=>r.score===0||r.score===1||r.missed===true||
+  (r.score==null&&(r.ok===0||r.ok===false||(r.type==='deep'&&r.ok===1)));
+ const optionLabel=o=>typeof o==='string'?o:o?.label;
+ function predictionAnswer(p){
+  const o=(p.options||[]).find(o=>typeof o!=='string'&&o?.id===p.a);
+  return o?String(o.label):String(p.a??'');
+ }
+ // What the reader answered, as they saw it: option labels, the labelled order, numbers and text as typed.
+ function responseText(x,response){
+  if(response==null||response===''||(Array.isArray(response)&&!response.length))return '';
+  const label=id=>{const o=(x?.options||[]).find(o=>typeof o!=='string'&&o?.id===id);return o?String(o.label):String(id)};
+  if(Array.isArray(response))return response.map(label).join(' → ');
+  return ['mc','plot'].includes(x?.type)?label(response):String(response);
+ }
+ // The question behind a saved result, or null when the day no longer has it.
+ function reviewSource(d,slot){
+  if(slot.startsWith('prediction-')){
+   const s=slot.slice(11);
+   const owner=s==='paper'?d.paper:/^brief-\d+$/.test(s)?(d.sections||[]).flatMap(v=>v.items||[])[s.slice(6)]:
+    /^q\d+$/.test(s)?d.quick?.[s.slice(1)]:s.startsWith('instant-')?d.instant?.find(i=>'instant-'+i.id===s):null;
+   const p=owner?.predict;
+   if(!p?.q)return null;
+   return {x:{q:p.q},grading:p,blocks:[{p:predictionAnswer(p)},...(p.ablocks||[])]};
+  }
+  const x=slot==='deep'?d.question:/^iv\d+$/.test(slot)?d.interview?.[slot.slice(2)]:
+   /^q\d+$/.test(slot)?d.quick?.[slot.slice(1)]:slot.startsWith('estimate-')?d.estimates?.find(e=>'estimate-'+e.id===slot):slot.startsWith('lesson-')?d.lesson?.quiz?.find(e=>'lesson-'+e.id===slot):
+   slot.startsWith('instant-')?d.instant?.find(e=>'instant-'+e.id===slot):null;
+  if(!x)return null;
+  const pairs=Array.isArray(x.answer)&&x.answer.every(Array.isArray)?x.answer.map(([label,p])=>label+' '+p).join(' '):'';
+  return {x,grading:x.instant||x,blocks:x.steps||x.ablocks||x.instant?.ablocks||[{p:x.a||x.covers?.join(' ')||pairs}]};
+ }
+ function predictionRecord(date,slot,topic,response,score,feedback){
+  const list=a=>Array.isArray(a)?a.slice(0,3).map(String):[];
+  return {date,slot:'prediction-'+slot,type:'prediction',score,ok:score===2,topic:topic||'',
+   response:String(response??'').slice(0,600),missing:list(feedback?.missing),wrong:list(feedback?.wrong)};
+ }
+ // Field, briefing and paper count as done when opened by choice, never from a deep link alone.
+ const opensAsDone=(view,chosen)=>chosen===true&&['field','briefing','paper'].includes(view);
+ function describe(p){
+  const fields=[p.stage&&'Career stage: '+p.stage,
+   p.courses?.length&&'Courses and confidence: '+p.courses.map(c=>c.topic+' ('+c.confidence+'/5)').join(', '),
+   p.shareProject&&p.project&&'Project: '+p.project,p.keywords&&'Keywords: '+p.keywords,
+   p.goals&&'Goals: '+p.goals,p.minutes&&'Minutes per day: '+p.minutes,p.interests&&'Interests: '+p.interests];
+  return ['student',...fields.filter(Boolean)].join('\n');
+ }
+ return {prefix,read,write,memory,capability,makeStore,probability,clamp,demands,topics,rate,grade,describe,parseHash,nextBest,scheduleReview,
+  reviewDue,isWeak,optionLabel,predictionAnswer,responseText,reviewSource,predictionRecord,opensAsDone};
+})();
+
+/* Desk integration */
+const A=deskAddons, records=A.read(A.prefix+'records',{}), bank=JSON.parse($('desk-bank').textContent);
+// Private topics use the reader's own leveled questions for practice and placement.
+if(DESK.topics){
+ const shared=new Set(bank.map(x=>x.topic));
+ for(const d of D)for(const x of d.levels)if(!shared.has(x.topic))bank.push(x);
+}
+const doc=(kind,key)=>Object.hasOwn(records,kind+'-'+key)?records[kind+'-'+key]:undefined;
+// On a private page mine/about.json decides about the project: without a yes there, nothing older in this browser brings it back.
+const noProject=!!DESK.start&&!DESK.start.shareProject;
+const profile=()=>{const p=doc('profile','about')||DESK.start||{};return noProject?{...p,project:'',shareProject:false,keywords:DESK.start.keywords||''}:p};
+const storageLine=$('desk-storage');
+const storageNotice=()=>{if(A.memory.size)storageLine.textContent='Browser storage is off or full. Save a progress file before closing this page.'};
+const store=A.makeStore(window.claude,msg=>{storageLine.textContent=msg;storageNotice()},receiveDeskDoc);
+let newDays=0;
+function receiveDeskDoc(id,value){
+ if(!value||typeof value!=='object')return;
+ if(value.kind==='day'){const d=value.day;if(d&&!D.some(x=>x.date===d.date)&&addDay(d))newDays++;return}
+ if(value.kind==='done'&&Array.isArray(value.panels)&&id==='done-'+value.date){
+  A.write(id,[...new Set([...A.read(id,[]),...value.panels])]);
+ }else if(value.kind==='res'&&value.type!=='instant'&&value.type!=='prediction'){
+  if((res[id]?.at||0)<=(value.at||0))res[id]=value;
+ }else if(value.kind==='srs'){
+  const k=sl(value.term);
+  if(!srs[k]||(srs[k].at||0)<(value.at||0))srs[k]={box:value.box,due:value.due,at:value.at};
+ }else if(value.kind==='word'&&!custom.some(c=>sl(c.term)===sl(value.term))){
+  custom.push({term:value.term,def:value.def,intuition:value.intuition,...(value.eq?{eq:value.eq}:{})});
+ }else if(['ability','item','profile','star','review','bank','feedback','today'].includes(value.kind)||(value.kind==='res'&&['instant','prediction'].includes(value.type))){
+  if((records[id]?.at||0)<=(value.at||0))records[id]=value.kind==='profile'?{...profile(),...value}:value;
+ }
+}
+function deskSave(kind,key,value,local=false){
+ const id=kind+'-'+key, data={...value,kind,at:Date.now()};
+ records[id]=data;
+ A.write(A.prefix+'records',records);
+ storageNotice();
+ if(local)return;
+ // Only the original fields go to an existing hosted desk.
+ if(kind==='profile'){const {start,focus,depth,...old}=data;put(id,old)}
+ else if(kind==='ability'){const {lastHard,...old}=data;put(id,old)}
+ else put(id,data);
+}
+function loadDesk(){
+ store.load().then(()=>{
+  loaded=true;
+  if(newDays){const first=D[0].date;D.sort((a,b)=>b.date<a.date?-1:1);$('day').innerHTML=$('desk-archive').innerHTML=D.map(d=>`<option value="${esc(d.date)}">${esc(fmt(d.date))}</option>`).join('');$('day').value=cur.date;if(!activeView&&cur.date===first&&!wanted){history.replaceState(history.state,'','#d'+D[0].date);applyRoute()}}
+  saveLocal();A.write('res',res);A.write(A.prefix+'records',records);
+  markRes();renderFC();refreshStars();applyDepth();refreshInstant();lessonPaint?.();refreshPredictions();showDrift();if(!activeView)renderHome();
+ });
+}
+function wordEq(w){return [].concat(w.eq||[]).map(e=>String(e).replace(/\$/g,'').trim()).filter(Boolean).map(e=>`<div class="desk-eq">$$${esc(e)}$$</div>`).join('')}
+const topicName=topic=>Object.hasOwn(A.topics,topic)?A.topics[topic]:topic;
+const keyFor=key=>encodeURIComponent(key);
+const topicKey=label=>Object.keys(A.topics).find(k=>label===k||label===A.topics[k])||
+ (['Statistical mechanics','Thermodynamics'].includes(label)?'thermo':label);
+function metadata(x,slot){
+ const a=x.adaptive||{}, label=a.topic||x.topic||'Project: '+x.project;
+ const topic=topicKey(label);
+ return {key:keyFor(a.id||cur.date+'-'+slot),topic,demand:a.demand,hints:a.hints||x.hints||[],placement:false};
+}
+function theta(topic){
+ const val=doc('ability',keyFor(topic))?.theta;
+ if(Number.isFinite(val))return val;
+ const known=Object.values(records).filter(v=>v.kind==='ability'&&Object.hasOwn(A.topics,v.topic)&&Number.isFinite(v.theta));
+ const p=profile();
+ if(Number.isInteger(p.start)&&p.start>=0&&p.start<=4)return p.start-2;
+ const course=Array.isArray(p.courses)&&p.courses.find(c=>c.topic===topic);
+ const stages=new Map([['Secondary',-0.8],['Undergraduate',-0.25],['Graduate',0.6],['Professional',0.7]]);
+ return course&&Number.isFinite(course.confidence)?A.clamp(course.confidence-3,-2,2):known.length?known.reduce((n,v)=>n+v.theta,0)/known.length*0.8:(stages.get(p.stage)??-0.4);
+}
+function difficulty(m){return doc('item',m.key)?.difficulty??(A.demands.includes(m.demand)?A.demands.indexOf(m.demand)-2:0)}
+function predict(m){return A.probability(theta(m.topic),difficulty(m))}
+function priority(m){const p=predict(m);return Number(p<0.7||p>0.85)+Math.abs(p-0.775)}
+function updateDesk(m,score,hints=0){
+ const result=A.rate(theta(m.topic),difficulty(m),score,hints,m.placement||!measured(m.topic));
+ saveAbility(m.topic,result.theta,score,difficulty(m));
+ if(!hints)deskSave('item',m.key,{topic:m.topic,difficulty:result.difficulty});
+ showDrift();
+}
+function showDrift(){
+}
+function oldMeta(src){
+ const [type,i]=src.split(':');
+ if(type==='lesson')return metadata(cur.lesson.quiz.find(x=>x.id===i),'lesson-'+i);
+ return metadata(type==='quick'?cur.quick[i]:type==='iv'?cur.interview[i]:cur.question,
+  type==='quick'?'q'+i:type==='iv'?'iv'+i:'deep');
+}
+function sampleError(err,fallback){
+ return {not_granted:'Claude access was not granted.',rate_limited:'Too many requests right now. Try again later.',invalid_json:'Claude returned unreadable feedback. You can try again.'}[err?.code]||fallback;
+}
+const feedbackScore=r=>r&&typeof r==='object'&&r.score!==''&&r.score!==null?Number(r.score):NaN;
+function feedbackHTML(r){
+ const score=feedbackScore(r);
+ if(![0,1,2].includes(score))return '';
+ const list=(title,a)=>Array.isArray(a)&&a.length?`<p class="fbl"><b>${title}</b></p><ul>${a.slice(0,3).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'';
+ return `<div class="fbx s${score}"><b>${['Not yet','Partly right','Got it'][score]}</b> · ${esc(r.verdict||'')}${list('Right',r.right)}${list('Missing',r.missing)}${list('Fix',r.wrong)}${r.next?`<p class="fbl"><b>Try next</b> ${esc(r.next)}</p>`:''}</div>`;
+}
+function feedbackFor(key){
+ const current=A.read(A.prefix+key+'-fb',null);
+ if(current)return feedbackHTML(current);
+ // Legacy feedback used generated HTML. Read its text in an inert document (decodes entities, runs nothing), then escape it.
+ try{
+  const old=(localStorage.getItem(key+'-fb')||'').replace(/<\/(p|li|ul|div)>/gi,' $&');
+  return old?esc(new DOMParser().parseFromString(old,'text/html').body.textContent.replace(/\s+/g,' ').trim()):'';
+ }catch(_){return ''}
+}
+
+function starButton(date,slot,topic,q){
+ const id=date+'-'+slot;
+ return `<button type="button" class="desk-star" data-star="${esc(id)}" data-date="${esc(date)}" data-slot="${esc(slot)}" data-topic="${esc(topic)}" data-question="${esc(q)}" aria-pressed="${doc('star',id)?.starred===true}">Save</button>`;
+}
+function refreshStars(){
+ document.querySelectorAll('[data-star]').forEach(b=>b.setAttribute('aria-pressed',doc('star',b.dataset.star)?.starred===true));
+}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('[data-star]');if(!b)return;
+ const {star,date,slot,topic,question}=b.dataset;
+ deskSave('star',star,{date,slot,topic,question,starred:doc('star',star)?.starred!==true});
+ refreshStars();
+});
+function coaching(host,m){
+ let seen=0;
+ const row=document.createElement('div');
+ row.className='btns desk-coach';
+ row.innerHTML=`${m.hints.length?'<button type="button" data-hint>Show hint</button>':''}<button type="button" data-nudge="1">Too easy</button><button type="button" data-nudge="-1">Too hard</button><span class="src" role="status"></span><ol class="desk-hints"></ol>`;
+ host.append(row);
+ const hint=row.querySelector('[data-hint]');
+ if(hint)hint.onclick=()=>{
+  const li=document.createElement('li');li.textContent=m.hints[seen++];
+  row.querySelector('ol').append(li);
+  hint.textContent='Next hint';hint.disabled=seen>=m.hints.length;
+  hint.setAttribute('aria-expanded','true');
+ };
+ for(const b of row.querySelectorAll('[data-nudge]'))b.onclick=()=>{
+  const k=keyFor(m.topic);
+  deskSave('ability',k,{topic:m.topic,theta:A.clamp(theta(m.topic)+0.3*Number(b.dataset.nudge),-3.5,3.5),streak:doc('ability',k)?.streak||0});
+  row.querySelector('[role=status]').textContent='Difficulty preference saved for this topic.';
+  row.querySelectorAll('[data-nudge]').forEach(button=>button.disabled=true);
+ };
+ return ()=>seen;
+}
+const writtenHints=new WeakMap(), instantRefresh=new Map(), predictionRefresh=new Map();
+function refreshInstant(){for(const refresh of instantRefresh.values())refresh()}
+function refreshPredictions(){for(const refresh of predictionRefresh.values())refresh()}
+let deskCards=[];
+
+function instantCard(host,x,item,slot){
+ const date=cur.date, id=date+'-'+slot, m=metadata(item,slot);
+ const form=document.createElement('form');form.className='desk-instant';
+ const q=esc(item.q), name='desk-choice-'+slot;
+ form.innerHTML=`<fieldset><legend class="desk-sr">${q}</legend><div class="desk-input"></div><button class="desk-check" type="submit">Check answer</button></fieldset><p class="desk-feedback" role="status"></p><details hidden><summary>Explanation</summary>${BLK(x.ablocks)}</details>`;
+ host.append(form);
+ const input=form.querySelector('.desk-input'), field=form.querySelector('fieldset'), feedback=form.querySelector('[role=status]'), explanation=form.querySelector('details');
+ let order, reorder;
+ if(x.type==='number'){
+  input.innerHTML=`<label>Your answer ${x.unit?`(${esc(x.unit)} by default)`:''}<input name="number" type="text" autocomplete="off" placeholder="e.g. 1.2e-3"></label>`;
+ }else if(x.type==='order'){
+  order=x.options.slice();input.innerHTML='<p class="src">Use Move up and Move down, then check your order.</p><ol></ol>';
+  const list=input.querySelector('ol');
+  reorder=focus=>{
+   list.innerHTML=order.map((o,i)=>`<li><span>${esc(o.label)}</span><div><button type="button" data-move="-1" data-i="${i}" aria-label="Move up: ${esc(o.label)}" ${i===0?'disabled':''}>Move up</button> <button type="button" data-move="1" data-i="${i}" aria-label="Move down: ${esc(o.label)}" ${i===order.length-1?'disabled':''}>Move down</button></div></li>`).join('');
+   if(focus){const [i,d]=focus;const row=list.children[i];(row.querySelector(`[data-move="${d}"]:enabled`)||row.querySelector('button:enabled'))?.focus()}
+  };
+  list.onclick=e=>{
+   const b=e.target.closest('[data-move]');if(!b)return;
+   const i=Number(b.dataset.i), d=Number(b.dataset.move), j=i+d;
+   [order[i],order[j]]=[order[j],order[i]];reorder([j,d]);
+  };
+  reorder();
+ }else{
+  input.innerHTML=x.options.map(o=>`<label class="desk-choice"><input type="radio" name="${name}" value="${esc(o.id)}"><span>${esc(o.label)}${x.type==='plot'?FIG(o):''}</span></label>`).join('');
+ }
+ const reveal=document.createElement('button');
+ reveal.type='button';reveal.textContent="I don't know, show me";reveal.className='desk-reveal';
+ const selfGrade=document.createElement('button');
+ selfGrade.type='button';selfGrade.textContent='Missed it';selfGrade.hidden=true;
+ reveal.onclick=()=>{explanation.hidden=false;explanation.open=true;selfGrade.hidden=false;reveal.hidden=true};
+ selfGrade.onclick=()=>{
+  if(doc('res',id))return;
+  share(0,null);deskSave('res',id,{date,slot,type:'instant',topic:m.topic,score:0,ok:false,missed:true});
+  recordCompletion();updateDesk(m,0,hints());refresh();
+ };
+ form.append(reveal,selfGrade);
+ const hints=coaching(host,m);
+ const share=(score,pick)=>{if(!/m$/.test(date))collect({q:slotId(date,slot),score,hint:hints()>0,pick:pick>=0?pick:null,level:measured(m.topic)?+theta(m.topic).toFixed(1):null,again:false})};
+ const draftKey=A.prefix+'draft-'+id;
+ const draft=A.read(draftKey,null);
+ if(order&&Array.isArray(draft)){
+  const saved=draft.map(k=>x.options.find(o=>o.id===k));
+  if(saved.length===order.length&&saved.every(Boolean)){order=saved;reorder()}
+ }else if(typeof draft==='string'){
+  if(x.type==='number')input.querySelector('input').value=draft;
+  else for(const i of input.querySelectorAll('input'))i.checked=i.value===draft;
+ }
+ input.addEventListener('input',e=>saveDraft(draftKey,e.target.value));
+ if(order)input.addEventListener('click',e=>{if(e.target.closest('[data-move]'))saveDraft(draftKey,order.map(o=>o.id))});
+ const refresh=()=>{
+  const result=doc('res',id);if(!result)return;
+  const r=result.response;
+  if(order){if(Array.isArray(r)){const saved=r.map(k=>x.options.find(o=>o.id===k));if(saved.length===order.length&&saved.every(Boolean)){order=saved;reorder()}}}
+  else if(typeof r==='string'){if(x.type==='number')input.querySelector('input').value=r;else for(const i of input.querySelectorAll('input'))i.checked=i.value===r}
+  field.disabled=true;reveal.hidden=true;selfGrade.hidden=true;explanation.hidden=false;explanation.open=true;
+  const plain=n=>n!==0&&(n<1e-4||n>=1e6)?n.toExponential(1).replace(/e([+-])(\d+)/,(_,s,d)=>' × 10'+[...(s==='-'?'-':'')+d].map(c=>c==='-'?'⁻':'⁰¹²³⁴⁵⁶⁷⁸⁹'[c]).join('')):n.toLocaleString(undefined,{maximumSignificantDigits:3});
+  feedback.textContent=(result.ok?'Correct.':'Incorrect.'+(result.misconception?' '+result.misconception:''))+
+   (result.error==null||result.error===0?'':' You were off by '+plain(result.error)+(x.unit?' '+x.unit:'')+
+    (result.ratio==null||result.ratio<1.05?'':', a factor of '+plain(result.ratio))+'.');
+ };
+ const every=document.createElement('div');explanation.append(every);
+ instantRefresh.set(id,()=>{refresh();if(doc('res',id))every.innerHTML=everyLine(slotId(date,slot),x.type==='mc'?x.options.map(o=>A.optionLabel?.(o)||o.label):null,x.type==='mc'?x.options.findIndex(o=>o.id===x.answer):-1)});instantRefresh.get(id)();
+ explanation.querySelector('summary').textContent='Explanation';
+ form.onsubmit=e=>{
+  e.preventDefault();if(doc('res',id))return;
+  const response=order?order.map(o=>o.id):new FormData(form).get(x.type==='number'?'number':name);
+  const result=A.grade(x,response??'');
+  if(!result){feedback.textContent=x.type==='number'?'Enter a number, optionally followed by a unit'+(x.unit?' ('+[x.unit,...(x.units||[]).map(u=>u.unit)].join(', ')+')':'')+'. This did not use up your attempt.':'Choose an answer first.';return}
+  share(result.score,x.type==='mc'?x.options.findIndex(o=>o.id===response):null);
+  deskSave('res',id,{date,slot,type:'instant',topic:m.topic,response:typeof response==='string'?response.slice(0,200):response,...result});
+  recordCompletion();updateDesk(m,result.score,hints());refresh();
+ };
+}
+function renderDeskQuestions(legacyCard){
+ instantRefresh.clear();
+ const quick=(cur.quick||[]).map((x,i)=>({x,i,slot:'q'+i,instant:x.instant}));
+ const today=quick.concat((cur.instant||[]).map(x=>({x,slot:'instant-'+x.id,instant:x})));
+ today.sort((a,b)=>priority(metadata(a.x,a.slot))-priority(metadata(b.x,b.slot)));
+ $('qf').innerHTML=today.map(({x,i,slot,instant})=>instant?
+  `<div class="qc">${FIG({fig:x.qfig,figcap:x.qfigcap})}<div class="tp">${esc(topicName(x.topic))}</div><p>${lk(x.q)}</p>${starButton(cur.date,slot,x.topic,x.q)}</div>`:legacyCard(x,i)).join('');
+ deskCards=today.map(({x,slot,instant},i)=>{
+  const host=$('qf').children[i];
+  if(instant)instantCard(host,instant.ablocks?instant:{...instant,ablocks:x.ablocks||[{p:x.a}]},x,slot);
+  else writtenHints.set(host.querySelector('.ab'),coaching(host,metadata(x,slot)));
+  return {host,x,slot,meta:metadata(x,slot)};
+ });
+}
+function attachWrittenControls(){
+ document.querySelectorAll('#iv .ivc').forEach((host,i)=>{
+  const x=cur.interview[i], m=metadata(x,'iv'+i);
+  host.querySelector('h3').insertAdjacentHTML('afterend',starButton(cur.date,'iv'+i,m.topic,x.q));
+  writtenHints.set(host.querySelector('.ab'),coaching(host,m));
+ });
+ const q=cur.question||{q:"",topic:""}, m=metadata(q,'deep'), host=$('desk-deep');
+ host.innerHTML=starButton(cur.date,'deep',m.topic,q.q);
+ writtenHints.set($('deepab'),coaching(host,m));
+}
+
+function renderProfile(){
+ const p=profile(), form=$('desk-profile-form');
+ for(const key of ['stage','project','keywords','goals','interests'])form.elements[key].value=p[key]??'';
+ form.elements.shareProject.checked=p.shareProject===true;for(const k of ['project','keywords','shareProject'])form.elements[k].closest('label').hidden=noProject;$('desk-project-note').hidden=noProject;renderChoices();
+ $('desk-courses').innerHTML=Object.entries(A.topics).map(([key,label])=>{
+  const c=Array.isArray(p.courses)?p.courses.find(x=>x.topic===key):null;
+  return `<label>${esc(label)}<select name="course-${key}"><option value="">Skip</option>${[1,2,3,4,5].map(i=>`<option ${i===c?.confidence?'selected':''}>${i}</option>`).join('')}</select></label>`;
+ }).join('');
+}
+$('desk-profile-form').onsubmit=e=>{
+ e.preventDefault();const form=e.currentTarget,data=new FormData(form), p={...profile(),...preferences(data),hide:PARTS.filter(k=>(k!=='stats'||SHARING)&&!data.getAll('show').includes(k)),tier:Number(data.get('tier')??-1)};
+ for(const key of ['stage','project','keywords','goals','interests'])p[key]=String(data.get(key)||'').trim();
+ p.shareProject=data.has('shareProject');p.ai=realAI?profile().ai:String(data.get('ai')||'');p.share=SHARING?data.has('share')||(profile().share===undefined?undefined:false):profile().share;
+ p.courses=Object.keys(A.topics).filter(k=>data.get('course-'+k)).map(k=>({topic:k,confidence:Number(data.get('course-'+k))}));
+ deskSave('profile','about',p);complete('about');applyDepth();
+ 
+ $('desk-profile-note').textContent='Saved.';if(p.share!==undefined)setShare(p.share);setAI();showStuck();
+};
+
+/*LEVEL*/
+for(const v of Object.values(records))if(v?.kind==='day'&&v.day)receiveDeskDoc('',v);
+const activityViews = {
+ lesson:['Lesson','desk-lesson'], today:["Today's questions",'desk-today'],
+ quick:['Quick quiz','quicksec'], estimates:['Estimates','desk-estimates'],
+ words:['Words','wordsec'], interview:['Your project','iv'], deep:['Deep question','deepsec','ans'],
+ paper:['Paper','paper','reading'], field:['Field map','fieldsec'],
+ papers:['New papers','desk-papers'], briefing:['Explained papers','take','secs','sumry'], mistakes:['Mistakes','desk-mistakes'],
+ lab:['Playground','desk-lab'], practice:['Practice','desk-practice'], placement:['Find my level','desk-placement'], stats:['Statistics','desk-stats'], make:['A lesson just for me','desk-make'], about:['Make it yours','desk-profile']
+};
+const historicalKey = {interview:'iv',briefing:'brief'};
+const openedViews=new Set();
+let wordRun;
+const pagers = new Map();
+let activeView = '', openDate, lastView = A.read(A.prefix+'last-view',null);
+const resultFor = (date,slot) => {
+ const id='res-'+date+'-'+slot;
+ if(slot==='deep'){
+  const a=res[id], b=res['deep-'+date];
+  return (a?.at||0)>(b?.at||0)?a:b||a;
+ }
+ return records[id]||res[id];
+};
+const completed = () => new Set(A.read('done-'+cur.date,[]));
+function complete(view,date=cur.date) {
+ const id='done-'+date, panels=new Set(A.read(id,[])), key=historicalKey[view]||view;
+ if(panels.has(key))return;
+ panels.add(key);
+ saveDraft(id,[...panels]);
+ put(id,{kind:'done',date,panels:[...panels],at:Date.now()});
+}
+function reviewItems() {
+ return Object.entries({...res,...records}).flatMap(([id,r])=>{
+  if(!r||r.kind!=='res'||!A.isWeak(r))return [];
+  const d=D.find(day=>day.date===r.date);
+  if(!d)return [];
+  const slot=r.slot||(id.startsWith('deep-')?'deep':id.slice(('res-'+r.date+'-').length));
+  const source=A.reviewSource(d,slot);
+  if(!source||(slot==='deep'&&resultFor(r.date,slot)!==r))return [];
+  const state=doc('review',id);
+  if(state?.streak>=2||A.reviewDue(state,r.at)>today())return [];
+  return [{id,r,state,...source}];
+ });
+}
+function recordCompletion(){
+ if(!cur)return;
+ lessonPaint?.();
+ const slots={
+  lesson:(cur.lesson?.quiz||[]).map(x=>'lesson-'+x.id),
+  quick:[...(cur.quick||[]).map((_,i)=>'q'+i),...(cur.instant||[]).map(x=>'instant-'+x.id)],
+  estimates:(cur.estimates||[]).map(x=>'estimate-'+x.id),
+  interview:(cur.interview||[]).map((_,i)=>'iv'+i),
+  deep:cur.question?['deep']:[]
+ };
+ for(const [view,items] of Object.entries(slots)){
+  if(items.length&&items.every(slot=>resultFor(cur.date,slot)))complete(view);
+ }
+}
+function activityInfo(){
+ const quiz=[...(cur.quick||[]).map((_,i)=>'q'+i),...(cur.instant||[]).map(x=>'instant-'+x.id)];
+ const estimates=(cur.estimates||[]).map(x=>'estimate-'+x.id);
+ const interview=(cur.interview||[]).map((_,i)=>'iv'+i);
+ const remaining=slots=>slots.filter(slot=>!resultFor(cur.date,slot)).length;
+ const count=(n,one,many=one+'s')=>n+' '+(n===1?one:many);
+ const questionInfo=slots=>slots.length?(remaining(slots)?count(remaining(slots),'question'):'Done'):'';
+ const dueWords=due().length, newWords=(cur.words||[]).filter(w=>!srs[sl(w.term)]).length;
+ const reviews=reviewItems().length, brief=(cur.sections||[]).reduce((n,s)=>n+s.items.length,0);
+ const lessonLeft=remaining((cur.lesson?.quiz||[]).map(x=>'lesson-'+x.id));
+ const rows={
+  lesson:cur.lesson?(!cur.lesson.quiz?.length?(completed().has('lesson')?'Done':cur.lesson.mins+' min'):lessonLeft?`${cur.lesson.mins} min, then a quiz`:'Done'):'',
+  quick:questionInfo(quiz),estimates:questionInfo(estimates),interview:questionInfo(interview),
+  words:dueWords?dueWords+' due':newWords?newWords+' new':deck().length?'Caught up':'Look up a term',
+  deep:cur.question?questionInfo(['deep']):'',paper:cur.paper?'Reading guide':cur.reading?.length?'Articles':'',
+  field:cur.field?'Overview':'',papers:PAPERS?paperField()?PAPERS.fields[paperField()].n+' today':'Choose your field':'',briefing:brief?count(brief,'item'):(cur.takeaway||cur.summary?.length)?'Takeaways':'',
+  mistakes:reviews?reviews+' due':pagers.has('mistakes')?'Reviewed':'',
+  lab:DeskSim.names.length+' animations',today:todayLine(),practice:levelLine(),placement:(2*Object.keys(A.topics).length)+' questions',stats:SHARING?'You and everyone':'',make:'With any AI',about:profile().at?'Difficulty, parts':'Difficulty, parts'
+ };
+ return Object.fromEntries(Object.entries(activityViews).filter(([k])=>rows[k]&&!(profile().hide||[]).includes(k)).map(([k,[label]])=>{
+  const done=rows[k]==='Done'||k!=='today'&&completed().has(historicalKey[k]||k);
+  const weak=(k==='quick'&&deskCards.some(({meta,slot})=>theta(meta.topic)<0&&!resultFor(cur.date,slot)))||
+   (k==='interview'&&(cur.interview||[]).some((x,i)=>theta(oldMeta('iv:'+i).topic)<0&&!resultFor(cur.date,'iv'+i)))||
+   (k==='deep'&&cur.question&&theta(oldMeta('deep').topic)<0&&!resultFor(cur.date,'deep'))||
+   (k==='estimates'&&(cur.estimates||[]).some(x=>theta(metadata(x,'estimate-'+x.id).topic)<0&&!resultFor(cur.date,'estimate-'+x.id)));
+  return [k,{key:k,label,detail:rows[k],done,weak,due:k==='words'?dueWords-newWords:k==='mistakes'?reviews:0,
+   fresh:!done&&['lesson','today','quick','estimates','interview','deep','paper','field','briefing','words'].includes(k)&&!(k==='words'&&!dueWords&&!newWords)}];
+ }));
+}
+function suggestion(info,exclude){
+ return A.nextBest(Object.values(info).filter(x=>x.key!==exclude));
+}
+const svg=d=>`<svg viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`;
+const ICON={papers:svg('<path d="M6 3h9l4 4v14H6zM15 3v4h4M9 12h7M9 16h7"/>'),stats:svg('<path d="M3 20h18M6 20v-6m4 6V8m4 12v-9m4 9V5"/>'),make:svg('<path d="M4 20l4-1L20 7l-3-3L5 16zM14 7l3 3"/>'),lesson:svg('<path d="M2 9l10-5 10 5-10 5zM6 11.500v5c3 2.500 9 2.500 12 0v-5M22 9v6"/>'),quick:svg('<path d="M13 2 5 14h6l-1 8 9-13h-7z"/>'),estimates:svg('<path d="M3 8h18v8H3zM7 8v3m4-3v5m4-5v3m4-3v3"/>'),words:svg('<path d="M4 5a3 3 0 0 1 3-2h5v17H7a3 3 0 0 0-3 2zM20 5a3 3 0 0 0-3-2h-5v17h5a3 3 0 0 1 3 2z"/>'),interview:svg('<path d="M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM5 11a7 7 0 0 0 14 0M12 18v3"/>'),deep:svg('<path d="M2 12c2-7 4-7 6 0s4 7 6 0 4-7 8 0"/>'),paper:svg('<path d="M6 2h8l5 5v15H6zM14 2v5h5M9 12h7M9 16h7"/>'),field:svg('<circle cx="5" cy="6" r="2.5"/><circle cx="19" cy="8" r="2.5"/><circle cx="11" cy="18" r="2.5"/><path d="m7.5 6.4 9 1.2M6 8.300l4 7.500M17.500 10l-5 6"/>'),briefing:svg('<path d="M3 4h15v14a2 2 0 0 0 3 0V9h-3M3 4v14a2 2 0 0 0 2 2h14M6 8h9M6 12h9M6 16h5"/>'),mistakes:svg('<path d="M20 12a8 8 0 1 1-2.500-5.800M20 3v5h-5"/>'),lab:svg('<path d="M9 3h6M10 3v6L4 19a1.500 1.500 0 0 0 1.300 2h13.400a1.500 1.500 0 0 0 1.300-2L14 9V3M7 15h10"/>'),today:svg('<circle cx="12" cy="12" r="9"/><path d="M9.500 9a2.500 2.500 0 1 1 3.500 2.300c-.7.4-1 .9-1 1.700M12 16.500v.1"/>'),practice:svg('<path d="M4 20V11m5 9V5m5 15v-6m5 6V8"/>'),placement:svg('<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 1v4m0 14v4M1 12h4m14 0h4"/>'),about:svg('<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>')};
+function openLab(name){
+ $('desk-labpick').innerHTML=DeskSim.names.map(n=>`<button type="button" data-lab="${n}" aria-pressed="${n===name}">${DeskSim.SIM[n].title}</button>`).join('');
+ $('desk-labname').textContent=DeskSim.SIM[name].title;
+ $('desk-labsim').innerHTML=FIG({fig:'sim:'+name});DeskSim.scan($('desk-labsim'));
+}
+$('desk-labpick').onclick=e=>{const b=e.target.closest('[data-lab]');if(b)openLab(b.dataset.lab)};
+// A plan belongs to the selected desk and the reader's local calendar day.
+// Freeze the reasons and targets. Only an explicit change of preferences replans.
+function dailyPlan(info){
+ const p=profile(),minutes=[10,20,45].includes(+p.minutes)?+p.minutes:20;
+ const prefs=JSON.stringify([minutes,p.start,focusTopics(),p.hide]),saved=doc('plan',cur.date);
+ if(saved?.day===today()&&saved.prefs===prefs)return saved;
+ const steps=[],short=minutes===10,long=minutes===45;
+ let left=minutes;
+ const add=(key,mins,reason,extra={})=>{
+  if(!info[key]||steps.length>=5||left<mins||steps.some(s=>s.key===key))return;
+  steps.push({key,mins,reason,...extra});left-=mins;
+ };
+ const missed=dueQuestions()[0],weak=weakTopic(),topic=focusTopics()[0]||weak;
+ const practice=()=>add('practice',2,topic?(topic===weak?'Weakest topic so far · ':'Your focus · ')+topicName(topic):'Try another topic',{label:'One practice question',topic:topic||''});
+ const review=()=>{
+  if(!missed)return;
+  const id=missed.reviewId||'bank-'+missed.id,k=info.practice?'practice':'mistakes';
+  if(k==='mistakes'&&!missed.reviewId)return;
+  add(k,2,'Due again after a miss',{review:id,q:missed.id,label:'Review one question'});
+ };
+ if(short)review();
+ if(info.lesson&&!info.lesson.done){
+  const L=cur.lesson,n=L.steps.length,read=doc('part',cur.date)?.read||0;
+  const time=Math.min(+L.mins,left-4);
+  if(time<L.mins&&read<n){
+   const target=Math.min(n,read+Math.max(1,Math.floor(time*n/L.mins)));
+   add('lesson',Math.min(time,Math.ceil((target-read)*L.mins/n)),'Learn it first, then the quizzes',{target,label:target===read+1?`Lesson · part ${target}`:`Lesson · parts ${read+1}–${target}`});
+  }else add('lesson',time,read>=n?'Finish the lesson quiz':'Learn it first, then the quizzes');
+ }
+ if(!short)review();
+ if(info.today&&!info.today.done){
+  const full=left>=12;
+  add('today',full?10:2,'Check what you understand',full?{}:{label:'Answer one question today',one:true});
+ }
+ if(long&&!info.quick?.done)add('quick',7,'Recall ideas from different topics');
+ if(long&&!info.estimates?.done)add('estimates',6,'Work through the numbers');
+ if(topic&&!long&&steps.length<3)practice();
+ if(due().length)add('words',2,'Recall a definition',{label:'Try one flashcard'});
+ if(steps.length<3||long)practice();
+ if(steps.length<3)add('briefing',1,'Read the takeaway');
+ if(steps.length<3)add('lab',1,'Explore one animation');
+ if(steps.length<3)add('words',1,'Revisit a definition');
+ if(steps.length<3)add('quick',2,'Recall an idea',{one:true,label:'One quick question'});
+ if(steps.length<3)add('paper',1,'Read the abstract');
+ if(steps.length<3)add('field',1,'See how the field began');
+ const plan={day:today(),prefs,steps};
+ if(loaded)deskSave('plan',cur.date,plan,true);
+ return doc('plan',cur.date)||plan;
+}
+function planDone(s,plan,info){
+ if(s.review)return (doc('review',s.review)?.at||0)>=plan.at;
+ if(s.key==='practice')return (doc('practised',s.topic||'all')?.at||0)>=plan.at;
+ if(s.key==='words')return Object.values(srs).some(w=>w.at>=plan.at)||info.words?.done;
+ if(s.key==='lab')return completed().has('lab');
+ if(s.target)return info.lesson?.done||doc('part',cur.date)?.read>=s.target;
+ if(s.one&&s.key==='today')return info.today?.done||Object.entries(records).some(([id,v])=>id.startsWith('today-'+cur.date+'-')&&v.at>=plan.at);
+ if(s.one&&s.key==='quick')return deskCards.some(c=>resultFor(cur.date,c.slot)?.at>=plan.at);
+ return info[s.key]?.done;
+}
+function renderPlan(info,resume){
+ const host=$('desk-suggestion');if(!loaded||activeView)return;
+ const plan=dailyPlan(info),steps=plan.steps.filter(s=>info[s.key]||s.review);
+ let next=true;
+ host.innerHTML=`<h2 tabindex="-1">Your plan today</h2><ol>${steps.map((s,i)=>{
+  const done=planDone(s,plan,info),solid=next&&!done;if(solid)next=false;
+  return `<li class="${done?'done':''}"><button type="button" class="${solid?'solid':''}" data-step="${i}" ${!info[s.key]?'disabled':''}><b>${esc(s.label||info[s.key]?.label)}</b><span>${esc(s.reason)}</span><small>${done?'✓ Done':esc(s.mins)+' min'}</small></button></li>`}).join('')}</ol>`+(resume?`<button data-view="${resume.key}">Continue · ${resume.label}</button>`:'');
+ host.onclick=e=>{
+  const b=e.target.closest('[data-step]');if(!b)return;
+  const s=steps[+b.dataset.step];
+  if(s.key==='practice'){
+   practiceTopic=s.topic||'';practiceTier=-1;practiceOn=false;
+   practiceReview=dueQuestions().find(x=>x.id===s.q);
+  }
+  navigate(s.key);
+  if(s.key==='lesson'){
+   const at=doc('part',cur.date)?.read||0;
+   if(at)pagers.get('lesson').go(Math.min(at,cur.lesson.steps.length));
+  }
+ };
+}
+function renderHome(){
+ const when=new Date(cur.date.slice(0,10)+'T12:00:00');
+ $('desk-home').querySelector('h1').textContent=when.toLocaleDateString(undefined,{weekday:'long',month:'long',day:'numeric'});
+ $('desk-lead').innerHTML=lk(cur.takeaway||'');
+ {const c=cur.check,out=cur.left_out||[],list=(t,a)=>`<p>${t}</p><ul>${a.join('')}</ul>`;
+  $('desk-check').innerHTML=cur.byAI?`Written by ${esc(cur.byAI)} for you. Nobody has checked it.`:!c?'':false?'':c.both===c.total&&!out.length?`GPT and Claude both confirmed all ${c.total} items.`:
+   `<details><summary>${c.both===c.total?`GPT and Claude both confirmed all ${c.total} items`:`GPT and Claude both confirmed ${c.both} of ${c.total} items`}${out.length?`, ${out.length} left out`:''}</summary>${c.open.length?list(`Not confirmed by both (GPT ok on ${c.gpt}, Claude ok on ${c.claude}):`,c.open.map(x=>`<li>${esc(x)}</li>`)):''}${out.length?list('Left out because they could not agree:',out.map(x=>`<li>${esc(x.title)}. ${lk(x.why)}</li>`)):''}</details>`}
+ if(!$('desk-cover').dataset.on){$('desk-cover').dataset.sim='sim:string?cover=1&n='+(2+when.getDate()%4);DeskSim.mount($('desk-cover'))}
+ if(activeView==='lab'&&!$('desk-labsim').firstChild)openLab(DeskSim.names[0]);
+ const info=activityInfo();
+ $('desk-tiles').innerHTML=Object.values(info).map(x=>`<button data-view="${x.key}" class="${x.done?'done':''}">${ICON[x.key]||''}<b>${x.label}</b><span>${esc(x.done&&x.detail==='Done'?'Done':x.done?`Done · ${x.detail}`:x.detail)}</span></button>`).join('');
+ const resume=lastView?.date===cur.date&&Object.hasOwn(info,lastView.view)&&info[lastView.view];
+ renderWelcome();renderPlan(info,resume);
+ const jump=$('desk-jump');
+ jump.innerHTML='<option value="">Jump to activity</option>'+Object.values(info).map(x=>`<option value="${x.key}">${x.label}</option>`).join('');
+ jump.value=activeView;
+ $('desk-home-button').hidden=!activeView;
+ renderMine();
+}
+function heading(id,label){
+ const host=$(id);
+ let h=host.querySelector('h2');
+ if(!h){h=document.createElement('h2');host.prepend(h)}
+ h.textContent=label;h.tabIndex=-1;
+ return h;
+}
+function paginate(view,host,cards){
+ if(!cards.length)return;
+ const nav=document.createElement('div');nav.className='desk-nav btns';
+ host.after(nav);
+ let index=0;
+ const repaint=focus=>{
+  cards.forEach((card,i)=>card.hidden=i!==index);
+  nav.innerHTML=index<cards.length?
+   `<button data-prev ${index?'':'disabled'}>Previous</button><span>${index+1} of ${cards.length}</span><button class="solid" data-next>Next</button>`:
+   '<button data-prev>Previous</button><button data-view="">Home</button>';
+  if(view==='lesson'&&focus){
+   const n=cur.lesson.steps.length,part=Math.min(n,index);
+   if(part>(doc('part',cur.date)?.read||0))deskSave('part',cur.date,{read:part},true);
+   if(part===n&&!cur.lesson.quiz.length)complete('lesson');
+  }
+  if(index===cards.length){
+   const info=activityInfo();
+   const next=suggestion(info,view)||Object.values(info).find(x=>x.key!==view);
+   if(next)nav.insertAdjacentHTML('beforeend',`<button data-view="${next.key}">${next.label}</button>`);
+  }
+  if(focus){
+   const target=cards[index]?.querySelector('h1,h2,h3,p,summary')||nav.querySelector('[data-view]');
+   if(target){target.tabIndex=-1;target.focus()}
+   window.scrollTo(0,0);
+  }
+ };
+ nav.onclick=e=>{
+  if(e.target.closest('[data-next]')){index++;repaint(true)}
+  if(e.target.closest('[data-prev]')){index--;repaint(true)}
+ };
+ pagers.set(view,{nav,repaint,cards,go(i){index=i;repaint(true)}});repaint(false);
+}
+function quietControls(host){
+ const row=host.querySelector('.desk-coach'), star=host.querySelector('[data-star]');
+ if(row&&star)row.insertBefore(star,row.querySelector('[role=status]'));
+}
+function setupDay(){
+ for(const {nav} of pagers.values())nav.remove();
+ pagers.clear();openedViews.clear();wordRun=null;flip=false;
+ renderEstimates();renderLesson();
+ const iv=[...$('iv').querySelectorAll('.ivc')];
+ iv.sort((a,b)=>priority(oldMeta(a.querySelector('.ab').dataset.src))-priority(oldMeta(b.querySelector('.ab').dataset.src)));
+ paginate('interview',$('iv').querySelector('.iv')||$('iv'),iv);
+ paginate('quick',$('qf'),deskCards.map(x=>x.host));
+ for(const el of document.querySelectorAll('.qc,.ivc,#desk-deep'))quietControls(el);
+ $('deepsec').querySelector('.wrap').append($('ans'));
+ $('q').before($('qfig'));
+ $('deepab').after($('ab'));
+ $('h1b')?.remove();$('h2b')?.remove();
+ $('ab').classList.remove('solid');
+ $('ab').textContent="I don't know, show me";
+ renderPredictions();
+ const briefing=[...$('secs').querySelectorAll('.item')];
+ if(briefing.length>1)paginate('briefing',$('secs'),briefing);
+ const deepCard=$('deepsec').querySelector('.wrap');
+ if(cur.question)paginate('deep',deepCard,[deepCard]);
+}
+function routeFromHash(){
+ const {date,view}=A.parseHash(location.hash);
+ return {date:D.some(d=>d.date===date)?date:D[0].date,view};
+}
+function closeOverlays(){
+ $('papd').style.display='none';$('defp').style.display='none';$('pop').style.display='none';
+}
+function applyRoute(chosen=false){
+ const route=routeFromHash(), view=Object.hasOwn(activityViews,route.view)?route.view:'';
+ closeOverlays();
+ if(openDate!==route.date){
+  $('ans').hidden=true;
+  recog?.stop();
+  openDate=route.date;
+  show(openDate);setupDay();
+ }
+ activeView=activityInfo()[view]?view:'';
+ if(activeView==='mistakes'){
+  pagers.get('mistakes')?.nav.remove();pagers.delete('mistakes');renderMistakes();
+ }
+ if(activeView==='today')openToday();
+ if(activeView==='practice')openPractice();
+ if(activeView==='lesson')applyDepth();
+ if(activeView==='placement')openPlacement();
+ if(activeView==='stats')openStats();
+ if(activeView==='papers')openPapers();
+ if(activeView==='make')openMake();
+ const canonical='#d'+openDate+(activeView?'-'+activeView:'');
+ if(location.hash!==canonical)history.replaceState(history.state,'',canonical);
+ for(const [key,[label,...ids]] of Object.entries(activityViews)){
+  ids.forEach(id=>{if(id==='ans')return;$(id).hidden=key!==activeView});
+  if(pagers.has(key))pagers.get(key).nav.hidden=key!==activeView;
+  if(key===activeView){
+   if(!openedViews.has(key)){
+    openedViews.add(key);
+    const pager=pagers.get(key);
+    if(pager&&['quick','interview','estimates'].includes(key)){
+     const meta=card=>key==='estimates'?estimateMeta.get(card):
+      key==='quick'?deskCards.find(x=>x.host===card).meta:oldMeta(card.querySelector('.ab').dataset.src);
+     pager.cards.sort((a,b)=>priority(meta(a))-priority(meta(b)));
+     const parent=pager.cards[0].parentNode;
+     parent.append(...pager.cards);pager.repaint(false);
+    }
+   }
+   if(A.opensAsDone(key,chosen)||key==='lab'&&chosen)complete(key);
+   if(key==='about')renderProfile();
+   if(key==='words'){
+    if(!wordRun){wordRun={cards:due(),index:0};flip=false}
+    if(!$('wordsec').querySelector('.desk-word-reference'))setupWords();
+    else renderFC();
+   }
+   lastView={date:openDate,view:key};A.write(A.prefix+'last-view',lastView);
+  }
+ }
+ $('desk-home').hidden=!!activeView;
+ $('desk-archive').value=openDate;
+ renderHome();
+ const ids=activityViews[activeView];
+ const title=activeView==='deep'?q:ids?heading(ids[1],ids[0]):$('desk-home').querySelector('h1');
+ title.tabIndex=-1;title.focus({preventScroll:true});window.scrollTo(0,0);
+}
+function navigate(view,date=cur.date){
+ const target='#d'+date+(view?'-'+view:'');
+ if(target===location.hash)return;
+ if(view&&date===cur.date&&activeView&&history.state?.deskActivity)history.replaceState({deskActivity:true},'',target);
+ else history.pushState(view?{deskActivity:true}:null,'',target);
+ applyRoute(true);
+}
+function home(){
+ if(history.state?.deskActivity)history.back();
+ else navigate('');
+}
+let wanted='';
+function startDesk(){
+ wanted=A.parseHash(location.hash).date;
+ const requested=routeFromHash();
+ if(Object.hasOwn(activityViews,requested.view)){
+  history.replaceState(null,'','#d'+requested.date);
+  history.pushState({deskActivity:true},'','#d'+requested.date+'-'+requested.view);
+ }
+ $('desk-archive').innerHTML=$('day').innerHTML;
+ $('day').onchange=$('desk-archive').onchange=e=>navigate('',e.target.value);
+ $('desk-jump').onchange=e=>{if(e.target.value)navigate(e.target.value)};
+ $('desk-home-button').onclick=home;
+ // Registered before the view switcher so a press on a final Home/next button still counts for the view it was in.
+ document.addEventListener('click',e=>{
+  if(!A.opensAsDone(activeView,true))return;
+  const [,...ids]=activityViews[activeView];
+  if(ids.some(id=>$(id)?.contains(e.target))||pagers.get(activeView)?.nav.contains(e.target))complete(activeView);
+ });
+ document.addEventListener('click',e=>{
+  const b=e.target.closest('[data-view]');if(!b)return;
+  b.dataset.view?navigate(b.dataset.view):home();
+ });
+ const sync=()=>{if(location.hash!=='#d'+openDate+(activeView?'-'+activeView:''))applyRoute()};
+ window.addEventListener('hashchange',sync);
+ window.addEventListener('popstate',sync);
+ window.addEventListener('keydown',e=>{
+  if(e.key!=='Escape'||e.target.closest?.('textarea,select,[contenteditable="true"],input:not([type=radio]):not([type=checkbox]):not([type=button]):not([type=submit])'))return;
+   else if($('papd').style.display==='block')$('papd').querySelector('[data-x]').click();
+  else if($('defp').style.display==='block')$('defp').style.display='none';
+  else if($('pop').style.display==='block')$('pop').style.display='none';
+  else if(activeView)home();
+ });
+ applyRoute();
+}
+function flashcardNav(host){
+ if(!wordRun?.cards.length)return;
+ const {cards,index}=wordRun, nav=document.createElement('div');
+ nav.className='btns desk-nav';
+ const next=suggestion(activityInfo(),'words')||activityInfo().quick;
+ nav.innerHTML=`<button data-word-step="-1" ${index?'':'disabled'}>Previous</button>`+(index<cards.length?
+  `<span>${index+1} of ${cards.length}</span><button class="solid" data-word-step="1">Next</button>`:
+  `<button data-view="">Home</button>${next?`<button data-view="${next.key}">${next.label}</button>`:''}`);
+ nav.onclick=e=>{
+  const button=e.target.closest('[data-word-step]');if(!button)return;
+  wordRun.index+=Number(button.dataset.wordStep);flip=false;renderFC();
+  ($('fc').querySelector('.term')||$('fc').querySelector('[data-view]'))?.focus();
+ };
+ host.append(nav);
+}
+function setupWords(){
+ const list=$('wl'), wrapper=list.parentElement;
+ wrapper.classList.add('desk-word-reference');
+ const details=document.createElement('details');
+ details.innerHTML="<summary>Today's words</summary>";
+ wrapper.replaceChildren(details);details.append(list);
+ list.addEventListener('toggle',e=>{if(e.target.open)complete('words')},true);
+ renderFC();
+}
+const estimateMeta=new WeakMap();
+function renderEstimates(){
+ const host=$('desk-estimates');
+ host.innerHTML='<h2>Estimates</h2><div class="desk-list"></div>';
+ const list=host.querySelector('.desk-list');
+ const items=(cur.estimates||[]).slice().sort((a,b)=>priority(metadata(a,'estimate-'+a.id))-priority(metadata(b,'estimate-'+b.id)));
+ for(const x of items){
+  const card=document.createElement('article'),slot='estimate-'+x.id;
+  card.className='qc';
+  card.innerHTML=FIG({fig:x.qfig,figcap:x.qfigcap})+`<p>${lk(x.q)}</p>`+starButton(cur.date,slot,x.topic,x.q);
+  list.append(card);estimateMeta.set(card,metadata(x,slot));
+  instantCard(card,{...x,type:'number',ablocks:x.steps},x,slot);
+ }
+ paginate('estimates',list,[...list.children]);
+}
+/* Lesson: teach in short parts, recap, quiz on it, then point each miss back to the part that explains it. */
+const depths=[['basic','Simpler'],['standard','Standard'],['deep','Deeper']];
+function lessonDepth(){
+ const t=topicKey(cur.lesson.topic),k=Object.hasOwn(A.topics,t)?t:cur.levels?.[0]?.topic||t;
+ const l=levelOf(theta(k));
+ return profile().depth??(l<2?'basic':l>2?'deep':'standard');
+}
+function applyDepth(){
+ const host=$('desk-lesson');if(!cur.lesson||!host.querySelector('.fold'))return;
+ const depth=lessonDepth();
+ host.querySelectorAll('[data-tier]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.tier===depth));
+ host.querySelectorAll('.fold').forEach(d=>d.open=d.dataset.depth===depth);
+}
+let lessonPaint=null;
+function renderLesson(){
+ const host=$('desk-lesson'),L=cur.lesson;lessonPaint=null;host.innerHTML='';
+ if(!L)return;
+ const date=cur.date,n=L.steps.length,card=(kind,html)=>`<article class="qc" data-kind="${kind}">${html}</article>`;
+ const part=(s,i)=>card('part',`<div class="tp">Part ${i+1} of ${n}</div>${i?'':`<p class="lgoal">${lk(L.goal)}</p>`}<h3>${esc(s.h)}</h3>${BLK(s.blocks)}<details class="lstuck" data-part="${i}" hidden><summary>Stuck? Ask about this part</summary><textarea aria-label="Your question about this part" placeholder="What is unclear?"></textarea><button type="button" data-lask>Ask</button> <span class="src" role="status"></span><div class="lans"></div></details>`);
+ const quiz=(x,i)=>card('quiz',`<div class="tp">Quiz ${i+1} of ${L.quiz.length} · from part ${x.step}</div>${FIG({fig:x.qfig,figcap:x.qfigcap})}<p>${lk(x.q)}</p>${starButton(date,'lesson-'+x.id,x.topic,x.q)}${x.instant?'':AB('lesson-'+date+'-'+x.id,'lesson:'+x.id)+`<details><summary>I don't know, show me</summary>${x.ablocks?BLK(x.ablocks):`<p>${lk(x.a)}</p>`}<div class="btns grade" data-id="res-${esc(date)}-lesson-${esc(x.id)}" data-topic="${esc(x.topic)}"><button data-ok="1">Got it</button><button data-ok="0">Missed it</button></div></details>`}<div class="lback" hidden><button type="button" data-lgo="${x.step-1}">Back to part ${x.step}: ${esc(L.steps[x.step-1].h)}</button></div>`);
+ const older=D.filter(d=>d.lesson&&d.date<date);
+ host.innerHTML=`<h2>Lesson</h2><p class="src" id="desk-lesson-title">${esc(L.title)} · about ${+L.mins} min</p><div class="lbar" aria-hidden="true"></div><div class="desk-list">${L.steps.map(part).join('')}${card('recap',`<div class="tp">Before the quiz</div><h3>What to keep</h3><ul>${L.recap.map(x=>`<li>${lk(x)}</li>`).join('')}</ul>${(L.sources||[]).length?`<p class="src">Read more: ${L.sources.map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>`).join(' · ')}</p>`:''}`)}${L.quiz.map(quiz).join('')}${card('result','<h3>How it went</h3><div class="lout"></div>')}</div>${older.length?`<details class="lold"><summary>Earlier lessons</summary><ul>${older.map(d=>`<li><button type="button" class="askb" data-lday="${esc(d.date)}">${esc(d.lesson.title)}</button></li>`).join('')}</ul></details>`:''}`;
+ const list=host.querySelector('.desk-list'),cards=[...list.children],quizCards=cards.filter(c=>c.dataset.kind==='quiz');
+ L.quiz.forEach((x,i)=>{const c=quizCards[i],slot='lesson-'+x.id;
+  if(x.instant)instantCard(c,x.instant.ablocks?x.instant:{...x.instant,ablocks:x.ablocks||[{p:x.a}]},x,slot);
+  else writtenHints.set(c.querySelector('.ab'),coaching(c,metadata(x,slot)));
+  c.append(c.querySelector('.lback'))});
+ paginate('lesson',list,cards);
+ if(list.querySelector('.fold')){
+  host.querySelector('.lbar').insertAdjacentHTML('beforebegin',chips(lessonDepth(),depths,'Lesson detail'));
+  host.querySelector('.tiers').onclick=e=>{
+   const b=e.target.closest('[data-tier]');if(!b)return;
+   deskSave('profile','about',{...profile(),depth:b.dataset.tier},true);applyDepth()};
+  applyDepth();
+ }
+ const miss=x=>{const r=resultFor(date,'lesson-'+x.id);return !!r&&A.isWeak(r)};
+ lessonPaint=()=>{
+  if(cur.date!==date)return;
+  L.quiz.forEach((x,i)=>{const b=quizCards[i].querySelector('.lback'),h=!miss(x);if(b.hidden!==h)b.hidden=h}); /* only on change: this runs from an observer on hidden */
+  const tried=L.quiz.filter(x=>resultFor(date,'lesson-'+x.id)),bad=tried.filter(miss),at=cards.findIndex(c=>!c.hidden);
+  host.querySelector('.lbar').innerHTML=cards.map((_,i)=>`<i class="${i<=at||at<0?'on':''}"></i>`).join('');
+  host.querySelector('.lout').innerHTML=!tried.length?'<p>Answer the quiz and your score shows up here.</p>':
+   `<p><b>${tried.length-bad.length} of ${L.quiz.length} right</b>${tried.length<L.quiz.length?`, ${L.quiz.length-tried.length} not answered yet`:''}.</p>${bad.length?`<p>Worth another look. These also come back under Mistakes from tomorrow.</p><ul class="lres">${bad.map(x=>`<li><span>${lk(x.q)}</span><button type="button" data-lgo="${x.step-1}">Back to part ${x.step}</button></li>`).join('')}</ul>`:tried.length===L.quiz.length?'<p>All right. Now try to explain it to someone without looking.</p>':''}`;
+ };
+ new MutationObserver(()=>lessonPaint?.()).observe(list,{subtree:true,attributes:true,attributeFilter:['hidden']});
+ host.onclick=async e=>{
+  const go=e.target.closest('[data-lgo]'),day=e.target.closest('[data-lday]'),ask=e.target.closest('[data-lask]');
+  if(go)pagers.get('lesson').go(+go.dataset.lgo);
+  if(day)navigate('lesson',day.dataset.lday);
+  if(!ask||!sample)return;
+  const box=ask.closest('.lstuck'),ta=box.querySelector('textarea'),note=box.querySelector('[role=status]'),out=box.querySelector('.lans'),q=ta.value.trim(),s=L.steps[+box.dataset.part];
+  if(!q){ta.focus();return}
+  ask.disabled=true;note.textContent='Thinking…';
+  try{
+   const a=await sample.json(`You are a patient science tutor. The student is reading one part of a lesson and has a question. Answer in at most 120 words, plainly, with one concrete example. If the lesson text does not settle it, say what is uncertain. Return only JSON: {"answer":"..."}. Write math as LaTeX in $...$.\nLESSON: ${L.title}\nPART: ${s.h}. ${txt(s.blocks)}\nQUESTION: ${q.slice(0,600)}`,{modelTier:'default'});
+   if(typeof a?.answer!=='string')throw {code:'invalid_json'};
+   out.innerHTML=`<p>${lk(a.answer)}</p>`;note.textContent='';
+  }catch(err){note.textContent=sampleError(err,'Could not get an answer. Try again.')}
+  ask.disabled=false;
+ };
+ showStuck();lessonPaint();
+}
+function showStuck(){document.querySelectorAll('.lstuck').forEach(x=>x.hidden=!sample);document.body.classList.toggle('noai',!sample);$('desk-ai-fields').hidden=!sample;document.body.classList.toggle('byhand',!!sample&&!realAI)}
+function renderMistakes(){
+ const host=$('desk-mistakes');
+ host.innerHTML='<h2>Mistakes</h2><div class="desk-list"></div>';
+ const list=host.querySelector('.desk-list'),items=reviewItems();
+ if(!items.length)list.textContent='All caught up.';
+ for(const {id,r,x,grading,blocks,state} of items){
+  const card=document.createElement('article');
+  card.className='qc';
+  const old=A.responseText(grading,r.ans??r.response);
+  const correction=[r.misconception,...(Array.isArray(r.wrong)?r.wrong:[]),...(Array.isArray(r.missing)?r.missing:[])].filter(v=>typeof v==='string'&&v);
+  const options=Array.isArray(grading.options)?grading.options:[];
+  const choices=options.length?`<ul>${options.map(o=>`<li>${esc(A.optionLabel(o)??'')}${grading.type==='plot'?FIG(o):''}</li>`).join('')}</ul>`:'';
+  card.innerHTML=FIG({fig:x.qfig||x.fig,figcap:x.qfigcap||x.figcap})+`<p>${lk(x.q)}</p>${choices}<label>Your answer<textarea></textarea></label>
+  <div><button class="solid" data-check>Check</button> <button data-reveal>I don't know, show me</button></div>
+  <div data-review-answer hidden>${old?`<p><b>You thought:</b> ${esc(old)}</p>`:''}
+  <b>Actually:</b> ${correction.length?`<p>${esc(correction.join(' '))}</p>`:''}${BLK(blocks)}
+  <div class="btns"><button data-review-score="0">Missed it</button><button data-review-score="1">Partly right</button><button data-review-score="2">Got it</button></div></div>`;
+  const answer=card.querySelector('[data-review-answer]'), box=card.querySelector('textarea');
+  const draftKey=A.prefix+'review-draft-'+id;
+  box.value=A.read(draftKey,'');
+  box.oninput=()=>saveDraft(draftKey,box.value);
+  card.querySelector('[data-check]').onclick=()=>{const box=card.querySelector('textarea');if(box.value.trim())answer.hidden=false;else box.focus()};
+  card.querySelector('[data-reveal]').onclick=()=>{answer.hidden=false};
+  answer.onclick=e=>{
+   const b=e.target.closest('[data-review-score]');if(!b)return;
+   deskSave('review',id,A.scheduleReview(state||{box:0},Number(b.dataset.reviewScore),today()),true);
+   saveDraft(draftKey,'');
+   answer.querySelectorAll('button').forEach(button=>button.disabled=true);
+   if(!reviewItems().length)complete('mistakes');
+  };
+  list.append(card);
+ }
+ paginate('mistakes',list,[...list.children]);
+}
+// Ability moves only for a prediction whose item has a topic; it gets its own item key.
+function predictionMeta(x,slot){
+ if(!x||!(x.adaptive?.topic||x.topic))return null;
+ return {...metadata(x,slot),key:keyFor((x.adaptive?.id||cur.date+'-'+slot)+'-prediction'),demand:undefined,hints:[]};
+}
+function renderPredictions(){
+ predictionRefresh.clear();
+ deskCards.forEach(({host,x,slot})=>{if(x.predict)predictionGate(host,x.predict,slot,predictionMeta(x,slot))});
+ (cur.sections||[]).flatMap(s=>s.items||[]).forEach((item,i)=>{
+  const host=$('secs').querySelectorAll('.item')[i];
+  if(item.predict&&host)predictionGate(host,item.predict,'brief-'+i,predictionMeta(item,'brief-'+i));
+ });
+ if(cur.paper?.predict)predictionGate($('paper'),cur.paper.predict,'paper',predictionMeta(cur.paper,'paper'));
+}
+function predictionGate(host,p,slot,meta){
+ const date=cur.date, id='res-'+date+'-prediction-'+slot;
+ const key=A.prefix+'prediction-'+date+'-'+slot, draftKey=key+'-draft', feedbackKey=key+'-fb';
+ const body=document.createElement('div'), gate=document.createElement('div');gate.className='desk-gate';
+ const title=host.matches('#paper')?host.querySelector('h2'):null;
+ for(const node of [...host.childNodes])if(node!==title)body.append(node);
+ body.hidden=true;host.append(gate,body);
+ const optionText=o=>String(A.optionLabel(o)??'');
+ const answers=p.options||[];
+ gate.innerHTML=`<p>${lk(p.q)}</p>`+(answers.length?
+   `<fieldset><legend class="desk-sr">Your prediction</legend>${answers.map((o,i)=>`<label class="desk-choice"><input type="radio" name="${esc(key)}" value="${i}"> ${esc(optionText(o))}</label>`).join('')}</fieldset>`:
+   '<label>Your prediction<textarea></textarea></label>')+`<div class="btns"><button class="solid" data-check>Check prediction</button><button data-reveal>I don't know, show me</button></div><div data-prediction-feedback role="status"></div>`;
+ if(!host.matches('.qc'))gate.insertAdjacentHTML('beforeend',starButton(cur.date,'prediction-'+slot,'Prediction',p.q));
+ const feedback=gate.querySelector('[data-prediction-feedback]'), ta=gate.querySelector('textarea');
+ const buttons=gate.querySelectorAll('[data-check],[data-reveal]');
+ const scored=value=>[0,1,2].includes(value?.score);
+ const frozen=value=>{
+  feedback.innerHTML=(scored(value)?`<p><b>${['Not yet','Partly right','Got it'][value.score]}</b></p>`:'')+feedbackHTML(value.feedback)+`<p>${lk(A.predictionAnswer(p))}</p>${p.ablocks?BLK(p.ablocks):''}`;
+  body.hidden=false;
+  if(!scored(value)){
+   const grades=document.createElement('div');
+   grades.className='btns';
+   grades.innerHTML='<button data-score="0">Missed it</button><button data-score="1">Partly right</button><button data-score="2">Got it</button>';
+   grades.onclick=e=>{if(e.target.dataset.score!==undefined)save({...value,score:Number(e.target.dataset.score)})};
+   feedback.append(grades);
+  }
+  buttons.forEach(b=>b.disabled=true);
+ };
+ // A graded prediction is a result document; an ungraded reveal stays in the old browser key, which is still read.
+ const current=()=>{
+  const r=records[id];
+  return scored(r)?{...r,feedback:A.read(feedbackKey,null)}:A.read(key,null);
+ };
+ const save=value=>{
+  if(scored(value)){
+   if(value.feedback)saveDraft(feedbackKey,value.feedback);
+   deskSave('res',date+'-prediction-'+slot,A.predictionRecord(date,slot,meta?.topic,value.response,value.score,value.feedback));
+   if(meta)updateDesk(meta,value.score,0);
+  }else saveDraft(key,{response:value.response});
+  const refresh=predictionRefresh.get(id);
+  if(refresh)refresh();else if(cur.date===date)frozen(value);
+ };
+ const inputs=[...gate.querySelectorAll('input')];
+ const draft=A.read(draftKey,'');
+ if(ta)ta.value=draft;else inputs.forEach(input=>input.checked=input.value===draft);
+ gate.oninput=e=>saveDraft(draftKey,e.target.value);
+ const chosen=()=>{const input=inputs.find(i=>i.checked);return input?optionText(answers[Number(input.value)]):''};
+ buttons[1].onclick=()=>save({response:ta?ta.value.trim():chosen()});
+ buttons[0].onclick=async()=>{
+  if(ta){
+   const response=ta.value.trim();
+   if(!response){ta.focus();return}
+   if(!sample){save({response});return}
+   buttons.forEach(b=>b.disabled=true);feedback.textContent='Grading…';
+   try{
+    const result=await sample.json(`Grade this physics prediction fairly. Return JSON with score 0, 1 or 2, verdict, missing and wrong.\nQUESTION: ${p.q}\nREFERENCE ANSWER: ${p.a}\nSTUDENT ANSWER: ${response}`,{modelTier:'default'});
+    const score=feedbackScore(result);
+    if(![0,1,2].includes(score))throw {code:'invalid_json'};
+    save({response,score,feedback:result});
+   }catch(e){feedback.textContent=sampleError(e,'Could not grade. Reveal to self-grade.');buttons.forEach(b=>b.disabled=false)}
+  }else{
+   const input=inputs.find(i=>i.checked);
+   if(!input){inputs[0]?.focus();return}
+   const option=answers[Number(input.value)];
+   save({response:optionText(option),score:p.a===optionText(option)||(typeof option!=='string'&&p.a===option?.id)?2:0});
+  }
+ };
+ const refresh=()=>{const saved=current();if(saved)frozen(saved)};
+ predictionRefresh.set(id,refresh);refresh();
+}
+/* END DESK ADD-ON JS */
+startDesk();
+loadDesk();
+setupMine();
+A.capability(window.claude,'sample').then(value=>{realAI=value;setAI();showStuck();if(!sample)$('lknote').textContent='';loadTotals()});
+}</script>
+<script>{
+const $=i=>document.getElementById(i);
+/* ---------- Papers drawer ---------- */
+document.addEventListener('click',async e=>{const b=e.target.closest('[data-ask]');if(!b)return;const t=b.dataset.ask;let ok=false;try{await navigator.clipboard.writeText(t);ok=true}catch(_){}
+ const o=b.textContent;b.textContent=ok?'Copied. Paste it in your Claude chat':'Copy failed: '+t;setTimeout(()=>b.textContent=o,ok?3500:9000)});
+
+const open=id=>{document.querySelectorAll('.drw').forEach(d=>d.style.display=d.id===id&&d.style.display!=='block'?'block':'none')};
+document.addEventListener('click',e=>{const x=e.target.closest('[data-x]');if(x)$(x.dataset.x).style.display='none'});
+
+$('papb').onclick=()=>{const L=$('pll');L.textContent='';const seen=new Set();
+ const add=(a,where)=>{const h=a.getAttribute('href')||'';if(!/^https:\/\//.test(h)||seen.has(h))return;seen.add(h);const li=document.createElement('li'),b=document.createElement('a');b.href=h;b.target='_blank';b.rel='noopener';b.textContent=(a.textContent||h).replace(/\s*↗$/,'').trim()||h;const s=document.createElement('div');s.className='src';s.textContent=where+' · '+new URL(h).hostname.replace(/^www\./,'');const m=h.match(/arxiv\.org\/(?:abs|pdf)\/([\w.]+?)(?:v\d+)?(?:\.pdf)?$/);if(false){const r=document.createElement('button');r.className='readb';r.dataset.read=m[1];r.dataset.t=b.textContent;r.dataset.u=h;r.textContent='Read here';s.append(r,' · ')}const k=document.createElement('button');k.className='askb';k.dataset.ask='Let\'s read this paper together: '+b.textContent+' '+h;k.textContent='Discuss with Claude';s.append(' · ',k);li.append(b,s);L.append(li)};
+ [['paper','Paper of the day'],['secs','Briefing'],['reading','Reading'],['iv','Your project'],['take','Takeaways']].forEach(([id,w])=>{const el=$(id);if(el)el.querySelectorAll('a[href]').forEach(a=>{if(!a.closest('.go'))add(a,w)});if(el)el.querySelectorAll('.go a[href]').forEach(a=>add(a,w))});
+ if(!L.children.length)L.innerHTML='<li class="src">No links on this day.</li>';open('papd')};
+}</script>
+<script>
+/* LaTeX in abstracts/text: KaTeX -> native MathML (no fonts/CSS needed) */
+(()=>{let K=null;const SKIP='SCRIPT,STYLE,TEXTAREA,INPUT,CODE,PRE,MATH,SELECT,BUTTON';
+const SUBS1=s=>s.replace(/(?<![A-Za-z0-9_])k_B(?=T)/g,'k\u0001sub\u0002B\u0001/sub\u0002')
+ .replace(/((?<![A-Za-z0-9_])[A-Za-z]|[\u0370-\u03ff\u2113\u2202\u222b\u2211\u2207]|[)\]\u27e9|]|(?<![A-Za-z0-9_])(?:[A-Z][a-z]?)+(?=_\d))_(?:\{([^{}]+)\}|([A-Za-z0-9]{1,8}|[\u22a5\u2225])(?![A-Za-z0-9_]))/g,(m,b,x,y)=>b+'\u0001sub\u0002'+(x||y)+'\u0001/sub\u0002')
+ .replace(/([A-Za-z0-9)\]\u0370-\u03ff\u27e9|])\^(?:[{(]([^{}()]+)[})]|([-+\u2212]?\d+|[*\u2020]))/g,(m,b,x,y)=>b+'\u0001sup\u0002'+(x||y)+'\u0001/sup\u0002');
+const SUBS=s=>s.split(/(\S*:\/\/\S+|\S+\.(?:org|com|edu)\/\S*)/).map((p,i)=>i%2?p:SUBS1(p)).join('');
+const TXT=s=>SUBS(s).replace(/\\(?:emph|textit)\{([^{}]*)\}/g,'\u0001i\u0002$1\u0001/i\u0002').replace(/\\textbf\{([^{}]*)\}/g,'\u0001b\u0002$1\u0001/b\u0002').replace(/\\(?:texttt|textrm|text)\{([^{}]*)\}/g,'$1').replace(/\\%/g,'%').replace(/\\&/g,'&').replace(/\\_/g,'_').replace(/---/g,'—').replace(/--/g,'–').replace(/~/g,'\u00a0').replace(/``|''/g,'"');
+const RE=/\$\$([^$]+?)\$\$|\$([^$\n]+?)\$|\\\((.+?)\\\)|\\\[(.+?)\\\]/g;
+// A long formula inside a sentence may break before = on a narrow screen.
+const pieces=t=>{if(t.length<30||/\\(left|begin|overset|underset|stackrel)/.test(t))return [t];const out=[];let d=0,k=0;for(let i=0;i<t.length;i++){if(t[i]==='{'||t[i]==='(')d++;else if(t[i]==='}'||t[i]===')')d--;else if(!d&&i&&(t[i]==='='&&!/[<>!:]$|\\(?:not)?\s*$/.test(t.slice(0,i))||!/\\not\s*$/.test(t.slice(0,i))&&/^\\approx(?![a-z])/.test(t.slice(i)))){out.push(t.slice(k,i));k=i}}out.push(t.slice(k));return out.filter(x=>x.trim())};
+const need=t=>/\$[^$]+\$|\\\(|\\\[|\\(emph|textit|textbf|text|%)\b|--|\\%/.test(t)||SUBS(t)!==t;
+function node(t){const f=document.createDocumentFragment();let last=0,m;RE.lastIndex=0;
+ const plain=s=>{const p=TXT(s).split(/\u0001(\/?(?:i|b|sub|sup))\u0002/);let el=f,stack=[];
+  // simple i/b toggling
+  for(let k=0;k<p.length;k++){if(k%2){const tag=p[k];if(tag[0]==='/'){el=stack.pop()||f}else{const e=document.createElement(tag);el.append(e);stack.push(el);el=e}}else if(p[k])el.append(p[k])}};
+ while((m=RE.exec(t))){plain(t.slice(last,m.index));const tex=m[1]||m[2]||m[3]||m[4],disp=!!(m[1]||m[4]);
+  const s=document.createElement('span');s.className=disp?'tex disp':'tex';try{s.innerHTML=(disp?[tex]:pieces(tex)).map(t=>K.renderToString(t,{output:'mathml',throwOnError:false,displayMode:disp,strict:'ignore'})).join(' ')}catch(e){s.textContent=tex}f.append(s);last=RE.lastIndex}
+ plain(t.slice(last));return f}
+function typeset(root){if(!K||!root)return;const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:n=>{const p=n.parentElement;if(!p||p.closest(SKIP)||p.closest('.tex'))return NodeFilter.FILTER_REJECT;return need(n.nodeValue)?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_SKIP}});
+ const L=[];while(w.nextNode())L.push(w.currentNode);for(const n of L)n.replaceWith(node(n.nodeValue))}
+window.typesetTeX=typeset;DeskSim.scan();new MutationObserver(()=>DeskSim.scan()).observe(document.body,{childList:true,subtree:true});let q=0;const figs=()=>document.querySelectorAll('img[data-fig]:not([data-l])').forEach(async im=>{im.dataset.l=1;const own=window.DESK?.figs?.[im.dataset.fig];if(own){im.src=own;return}try{const r=await fetch(im.dataset.fig);if(!r.ok)throw 0;im.src=URL.createObjectURL(await r.blob())}catch(e){im.closest('figure')?.remove()}});
+const run=()=>{q=0;figs();typeset(document.body)};
+new MutationObserver(()=>{if(!q)q=requestAnimationFrame(run)}).observe(document.body,{childList:true,subtree:true,characterData:true});
+K=window.katex;run();
+const st=document.createElement('style');st.textContent='.tex math{font-size:1.12em;font-family:"Cambria Math","STIX Two Math","Latin Modern Math",math}.tex.disp{display:block;margin:.6em 0;padding:.55em .9em;background:rgba(128,128,128,.12);border:1px solid rgba(128,128,128,.35);border-left:4px solid currentColor;border-radius:8px;overflow-x:auto;text-align:center}.tex.disp math{font-size:1.25em;margin:0}.abs .tex.disp{background:none;border:0;padding:0}.ab{margin:.6em 0}.abt{min-height:80px!important;border:1px solid #c9ccd3!important;background:#fff!important;color:#10131a!important}.ab .btns{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:6px}.ab .btns button{min-height:38px}.ab .solid{background:var(--ac);color:#fff;border-color:var(--ac)}.ab .mic{background:#fff;color:#10131a;border:1px solid #c9ccd3}.fbx{margin:.5em 0;padding:.6em .9em;border-radius:8px;border-left:4px solid #999;background:rgba(128,128,128,.1)}.fbx.s0{border-color:#c62828}.fbx.s1{border-color:#ef6c00}.fbx.s2{border-color:#2e7d32}.fbx ul{margin:.2em 0;padding-left:20px}.fbl{margin:.4em 0 0}.bh{font-size:16px;margin:.9em 0 .2em}.exa{background:var(--card,#fff);border-radius:12px;padding:16px 20px;margin:0 0 16px}.exa h3{font-size:22px;margin:.2em 0 .5em}.exa h4{font-size:17px;margin:1em 0 .3em}.exa .tp{font-size:13px;opacity:.7}.dfig{margin:.7em 0;text-align:center}.dfig img{max-width:100%;border-radius:8px;background:#fff;padding:6px;box-sizing:border-box}.dfig figcaption{font-size:13px;opacity:.75;margin-top:4px}';document.head.append(st);})();
+</script>
+</body></html>

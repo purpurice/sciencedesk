@@ -1,0 +1,1694 @@
+[
+ {
+  "id": "em-coulomb",
+  "topic": "em",
+  "level": 1,
+  "type": "mc",
+  "q": "Two charges sit some distance apart. You halve the distance. What happens to the force between them?",
+  "options": [
+   {
+    "t": "It becomes 4 times larger"
+   },
+   {
+    "t": "It doubles",
+    "no": "The force goes as one over distance squared, not one over distance."
+   },
+   {
+    "t": "It halves",
+    "no": "Closer charges push or pull harder, not softer."
+   }
+  ],
+  "a": 0,
+  "why": "Coulomb's law: the force goes as $1/r^2$. Half the distance gives $1/(1/2)^2=4$.",
+  "hint": "The distance enters squared."
+ },
+ {
+  "id": "em-ohm",
+  "topic": "em",
+  "level": 1,
+  "type": "number",
+  "q": "A current of 1 µA flows through a 10 kΩ resistor. What is the voltage across it, in mV?",
+  "value": 10.0,
+  "unit": "mV",
+  "units": {
+   "V": 1000,
+   "µV": 0.001,
+   "uV": 0.001
+  },
+  "factor": 1.1,
+  "why": "Ohm's law: $V=IR=10^{-6}\\times10^{4}=10^{-2}$ V, which is 10 mV.",
+  "hint": "V = I R. Watch the micro and the kilo."
+ },
+ {
+  "id": "em-shell",
+  "topic": "em",
+  "level": 2,
+  "type": "mc",
+  "q": "A hollow metal ball carries a charge. There is nothing inside it. What is the electric field in the hollow?",
+  "options": [
+   {
+    "t": "Largest at the center",
+    "no": "The pushes from all sides cancel at the center."
+   },
+   {
+    "t": "Zero everywhere inside"
+   },
+   {
+    "t": "The same as just outside",
+    "no": "Outside there is a field. Inside, the charges on the shell cancel each other."
+   }
+  ],
+  "a": 1,
+  "why": "Charge sits on the outer surface and arranges itself so its fields cancel inside. The inner wall is at one potential. With no charges inside, the potential is constant throughout the cavity.",
+  "hint": "What is the potential along the inner wall?"
+ },
+ {
+  "id": "em-gap",
+  "topic": "em",
+  "level": 2,
+  "type": "mc",
+  "q": "A capacitor stays connected to a battery. You halve the gap between its plates. What happens to the charge on the plates?",
+  "options": [
+   {
+    "t": "It doubles"
+   },
+   {
+    "t": "It stays the same",
+    "no": "The battery holds the voltage fixed, and it can supply more charge."
+   },
+   {
+    "t": "It halves",
+    "no": "A smaller gap means a larger capacitance, not a smaller one."
+   }
+  ],
+  "a": 0,
+  "why": "$C=\\epsilon A/d$ doubles, and $Q=CV$ at fixed $V$ doubles too. The battery supplies the extra charge.",
+  "hint": "What does the battery keep fixed?"
+ },
+ {
+  "id": "em-divider",
+  "topic": "em",
+  "level": 2,
+  "type": "number",
+  "q": "A 1 kΩ and a 3 kΩ resistor are in series across 4 V. What is the voltage across the 3 kΩ one?",
+  "value": 3.0,
+  "unit": "V",
+  "units": {
+   "mV": 0.001
+  },
+  "factor": 1.1,
+  "why": "The same current runs through both: $4\\,\\text{V}/4\\,\\text{k}\\Omega=1$ mA. Across 3 kΩ that is 3 V.",
+  "hint": "Find the current first."
+ },
+ {
+  "id": "em-rc",
+  "topic": "em",
+  "level": 3,
+  "type": "number",
+  "q": "A filter has R = 1 kΩ and C = 1 µF. What is its cutoff frequency, in Hz?",
+  "value": 159.2,
+  "unit": "Hz",
+  "units": {
+   "kHz": 1000
+  },
+  "factor": 1.1,
+  "why": "$$f=\\frac{1}{2\\pi RC}=\\frac{1}{2\\pi\\times10^{-3}\\,\\text{s}}\\approx159\\,\\text{Hz}$$ Leaving out the $2\\pi$ gives the angular frequency, 1000 per second.",
+  "hint": "RC is a time. Turn it into a frequency, not an angular one."
+ },
+ {
+  "id": "em-wires",
+  "topic": "em",
+  "level": 3,
+  "type": "mc",
+  "q": "Two parallel wires carry current in the same direction. What do they do?",
+  "options": [
+   {
+    "t": "Nothing, since the wires are neutral",
+    "no": "Neutral wires still make magnetic fields, and those act on moving charge."
+   },
+   {
+    "t": "Repel each other",
+    "no": "That is what like charges do. Like currents attract."
+   },
+   {
+    "t": "Attract each other"
+   }
+  ],
+  "a": 2,
+  "why": "Each wire sits in the other's magnetic field. The force $I\\mathbf{L}\\times\\mathbf{B}$ points toward the other wire.",
+  "hint": "Find the field of one wire at the other, then use the force on a current."
+ },
+ {
+  "id": "em-slab",
+  "topic": "em",
+  "level": 3,
+  "type": "mc",
+  "q": "A charged capacitor is disconnected from its battery. You slide in a dielectric slab that fills the gap. What happens to the stored energy?",
+  "options": [
+   {
+    "t": "It stays the same",
+    "no": "The charge stays the same, but the voltage drops."
+   },
+   {
+    "t": "It goes up",
+    "no": "That happens when the battery stays connected."
+   },
+   {
+    "t": "It goes down"
+   }
+  ],
+  "a": 2,
+  "why": "At fixed charge $U=Q^2/2C$. The slab raises $C$, so $U$ falls. The lost energy does work: the slab is pulled in.",
+  "hint": "Which stays fixed here, Q or V?"
+ },
+ {
+  "id": "em-skin",
+  "topic": "em",
+  "level": 4,
+  "type": "mc",
+  "q": "Going from 60 Hz to 6 kHz, how does the skin depth of a copper wire change?",
+  "options": [
+   {
+    "t": "It shrinks 100 times",
+    "no": "The depth goes as one over the square root of frequency."
+   },
+   {
+    "t": "It shrinks 10 times"
+   },
+   {
+    "t": "It does not change",
+    "no": "Faster fields are screened in a thinner layer."
+   }
+  ],
+  "a": 1,
+  "why": "$\\delta=\\sqrt{2/(\\mu\\sigma\\omega)}$. The frequency goes up 100 times, so the depth drops by $\\sqrt{100}=10$.",
+  "hint": "Depth goes as frequency to the power minus one half."
+ },
+ {
+  "id": "em-hall",
+  "topic": "em",
+  "level": 4,
+  "type": "number",
+  "q": "A 2D electron gas has 10¹² electrons per cm². In a field of 1 T, what is the size of its classical Hall resistance, in Ω?",
+  "value": 624.2,
+  "unit": "Ω",
+  "units": {
+   "ohm": 1,
+   "kΩ": 1000,
+   "kohm": 1000
+  },
+  "factor": 1.1,
+  "why": "$$R_{xy}=\\frac{B}{ne}=\\frac{1}{10^{16}\\times1.602\\times10^{-19}}\\approx624\\ \\Omega$$ The density has to be per square meter: $10^{12}\\,\\text{cm}^{-2}=10^{16}\\,\\text{m}^{-2}$.",
+  "hint": "Convert the density to per square meter."
+ },
+ {
+  "id": "em-line",
+  "topic": "em",
+  "level": 5,
+  "type": "mc",
+  "q": "A fast voltage pulse travels down a 50 Ω cable that ends in a 1 MΩ input. What does the input see?",
+  "options": [
+   {
+    "t": "Half the pulse height",
+    "no": "That would need an end resistance well below 50 Ω."
+   },
+   {
+    "t": "Nearly twice the pulse height"
+   },
+   {
+    "t": "The pulse height, with no reflection",
+    "no": "That needs a matched 50 Ω end."
+   }
+  ],
+  "a": 1,
+  "why": "The reflection is $\\Gamma=\\frac{R-Z}{R+Z}\\approx+1$. The voltage at the end is the incoming plus the reflected pulse, $1+\\Gamma\\approx2$. The echo then runs back up the cable.",
+  "hint": "Compute the reflection coefficient for a load much larger than the line."
+ },
+ {
+  "id": "em-image",
+  "topic": "em",
+  "level": 5,
+  "type": "mc",
+  "q": "A point charge q sits a distance d from a large grounded metal sheet. How large is the force on it?",
+  "options": [
+   {
+    "t": "$q^2/(4\\pi\\epsilon_0 d^2)$, toward the sheet",
+    "no": "The image charge is a distance 2d away, not d."
+   },
+   {
+    "t": "$q^2/(16\\pi\\epsilon_0 d^2)$, toward the sheet"
+   },
+   {
+    "t": "Zero, since the sheet is neutral",
+    "no": "The charge pulls opposite charge toward it, so the sheet is not neutral near q."
+   }
+  ],
+  "a": 1,
+  "why": "The sheet acts like an image charge $-q$ at a distance $2d$: $\\frac{q^2}{4\\pi\\epsilon_0(2d)^2}$.",
+  "hint": "Replace the sheet with a mirror charge. How far away is it?"
+ },
+ {
+  "id": "qm-photon",
+  "topic": "qm",
+  "level": 1,
+  "type": "mc",
+  "q": "Light A has twice the wavelength of light B. How do their photon energies compare?",
+  "options": [
+   {
+    "t": "A photon of A has twice the energy",
+    "no": "Longer waves have lower frequency and less energy per photon."
+   },
+   {
+    "t": "They are the same",
+    "no": "Photon energy depends on color."
+   },
+   {
+    "t": "A photon of A has half the energy"
+   }
+  ],
+  "a": 2,
+  "why": "$E=hc/\\lambda$. Double the wavelength and the energy per photon halves.",
+  "hint": "Energy goes with frequency."
+ },
+ {
+  "id": "qm-debroglie",
+  "topic": "qm",
+  "level": 1,
+  "type": "mc",
+  "q": "You double the momentum of an electron. What happens to its wavelength?",
+  "options": [
+   {
+    "t": "It halves"
+   },
+   {
+    "t": "It becomes one quarter",
+    "no": "One quarter would be for the energy: at fixed mass, energy goes as momentum squared."
+   },
+   {
+    "t": "It doubles",
+    "no": "Faster particles have shorter waves."
+   }
+  ],
+  "a": 0,
+  "why": "de Broglie: $\\lambda=h/p$. This is why electron microscopes use fast electrons to see small things.",
+  "hint": "The wavelength is h divided by the momentum."
+ },
+ {
+  "id": "qm-box",
+  "topic": "qm",
+  "level": 2,
+  "type": "mc",
+  "q": "A particle sits in the lowest state of a box. You make the box twice as wide. What happens to the lowest energy?",
+  "options": [
+   {
+    "t": "It halves",
+    "no": "The momentum halves, but the energy goes as momentum squared."
+   },
+   {
+    "t": "It doubles",
+    "no": "More room means less squeezing and lower energy."
+   },
+   {
+    "t": "It drops to one quarter"
+   }
+  ],
+  "a": 2,
+  "why": "The wave has to fit in the box, so $p\\propto1/L$ and $E=p^2/2m\\propto1/L^2$.",
+  "hint": "First the momentum, then the energy."
+ },
+ {
+  "id": "qm-uncertainty",
+  "topic": "qm",
+  "level": 2,
+  "type": "mc",
+  "q": "You squeeze an electron into a smaller region. What happens to the spread of its momentum?",
+  "options": [
+   {
+    "t": "It has to shrink",
+    "no": "Position and momentum spreads trade off against each other."
+   },
+   {
+    "t": "Nothing, unless you measure it",
+    "no": "The trade-off belongs to the state itself, measured or not."
+   },
+   {
+    "t": "It has to grow"
+   }
+  ],
+  "a": 2,
+  "why": "$\\Delta x\\,\\Delta p\\ge\\hbar/2$. A smaller $\\Delta x$ needs a larger $\\Delta p$, and that costs kinetic energy.",
+  "hint": "The product of the two spreads has a minimum."
+ },
+ {
+  "id": "qm-red",
+  "topic": "qm",
+  "level": 2,
+  "type": "number",
+  "q": "What is the energy of one photon of 620 nm red light, in eV?",
+  "value": 2.0,
+  "unit": "eV",
+  "units": {
+   "meV": 0.001
+  },
+  "factor": 1.1,
+  "why": "$E=hc/\\lambda$ with $hc=1240$ eV nm gives $1240/620=2.0$ eV.",
+  "hint": "Remember hc = 1240 eV nm."
+ },
+ {
+  "id": "qm-zero",
+  "topic": "qm",
+  "level": 3,
+  "type": "number",
+  "q": "A harmonic oscillator has a level spacing of 4 meV. What is its energy in the ground state, in meV above the bottom of the well?",
+  "value": 2.0,
+  "unit": "meV",
+  "units": {
+   "eV": 1000
+  },
+  "factor": 1.1,
+  "why": "$E_0=\\tfrac12\\hbar\\omega=2$ meV. It can't be zero: sitting still at the bottom would fix position and momentum at once.",
+  "hint": "The ladder does not start at zero."
+ },
+ {
+  "id": "qm-spinx",
+  "topic": "qm",
+  "level": 3,
+  "type": "number",
+  "q": "A spin is prepared pointing along +x. You measure it along z. What is the probability of finding it up?",
+  "value": 0.5,
+  "unit": "",
+  "units": {},
+  "factor": 1.1,
+  "why": "The +x state is an equal mix of up and down, $$(|\\uparrow\\rangle+|\\downarrow\\rangle)/\\sqrt2$$ so each has probability 1/2.",
+  "hint": "Write the +x state in terms of up and down."
+ },
+ {
+  "id": "qm-tunnel",
+  "topic": "qm",
+  "level": 3,
+  "type": "mc",
+  "q": "An electron tunnels through a thick barrier with probability 1 in 1000. You make the barrier twice as thick. What is the probability, roughly?",
+  "options": [
+   {
+    "t": "1 in 4000",
+    "no": "It is not a power law. Every extra slice multiplies the probability by the same factor."
+   },
+   {
+    "t": "1 in 1,000,000"
+   },
+   {
+    "t": "1 in 2000",
+    "no": "Tunneling falls exponentially with thickness, not as one over it."
+   }
+  ],
+  "a": 1,
+  "why": "$T\\sim e^{-2\\kappa L}$. Twice the thickness squares the small number: $(10^{-3})^2=10^{-6}$.",
+  "hint": "Each slice multiplies the probability by the same factor."
+ },
+ {
+  "id": "qm-anticross",
+  "topic": "qm",
+  "level": 4,
+  "type": "number",
+  "q": "Two levels are tuned to the same energy and coupled by a tunneling term t = 3 meV. How far apart are the two resulting energies, in meV?",
+  "value": 6.0,
+  "unit": "meV",
+  "units": {
+   "eV": 1000
+  },
+  "factor": 1.1,
+  "why": "$$H=\\begin{pmatrix}0&t\\\\t&0\\end{pmatrix}$$ has eigenvalues $\\pm t$, so the gap is $2t=6$ meV.",
+  "hint": "Diagonalize a 2 by 2 matrix with t off the diagonal."
+ },
+ {
+  "id": "qm-triplet",
+  "topic": "qm",
+  "level": 4,
+  "type": "mc",
+  "q": "Two electrons are in a spin triplet. How likely is it to find both at exactly the same point?",
+  "options": [
+   {
+    "t": "The same as for a singlet",
+    "no": "The spin state decides the symmetry of the spatial part."
+   },
+   {
+    "t": "More likely than for a singlet",
+    "no": "The singlet is the one that allows two electrons at the same point."
+   },
+   {
+    "t": "Never"
+   }
+  ],
+  "a": 2,
+  "why": "The triplet spin state is symmetric, so the spatial part must be antisymmetric: $\\psi(r,r)=-\\psi(r,r)=0$. Keeping apart lowers the repulsion, which is where exchange comes from.",
+  "hint": "The full state changes sign when you swap the electrons."
+ },
+ {
+  "id": "qm-berry",
+  "topic": "qm",
+  "level": 5,
+  "type": "mc",
+  "q": "A spin-1/2 follows a magnetic field that slowly turns once around the equator. What is the size of its Berry phase?",
+  "options": [
+   {
+    "t": "$0$",
+    "no": "The loop encloses half of the sphere, so the phase is not zero."
+   },
+   {
+    "t": "$\\pi$"
+   },
+   {
+    "t": "$2\\pi$",
+    "no": "The solid angle is $2\\pi$. A spin-1/2 picks up half of it."
+   }
+  ],
+  "a": 1,
+  "why": "The Berry phase of a spin-1/2 is half the solid angle swept by the field. The equator encloses $2\\pi$, so the phase is $\\pi$.",
+  "hint": "Half the solid angle."
+ },
+ {
+  "id": "qm-second",
+  "topic": "qm",
+  "level": 5,
+  "type": "mc",
+  "q": "A weak perturbation has no first-order effect on the ground state. What does it do to the ground-state energy at second order?",
+  "options": [
+   {
+    "t": "It can only raise it",
+    "no": "Each term is divided by a negative energy difference."
+   },
+   {
+    "t": "It can go either way",
+    "no": "True for excited states. For the ground state every term has the same sign."
+   },
+   {
+    "t": "It can only lower it, or leave it unchanged"
+   }
+  ],
+  "a": 2,
+  "why": "$E^{(2)}=-\\sum_n\\frac{|V_{n0}|^2}{E_n-E_0}$. Every other level lies higher, so every term is negative or zero.",
+  "hint": "Look at the sign of each energy denominator."
+ },
+ {
+  "id": "th-ice",
+  "topic": "thermo",
+  "level": 1,
+  "type": "mc",
+  "q": "Ice and water are mixed in a glass. You add a little heat and some ice is left. What happens to the temperature?",
+  "options": [
+   {
+    "t": "It rises slowly",
+    "no": "While ice is left, the heat goes into melting it."
+   },
+   {
+    "t": "It stays at 0 °C"
+   },
+   {
+    "t": "It falls",
+    "no": "Adding heat doesn't cool the mix."
+   }
+  ],
+  "a": 1,
+  "why": "The heat pays for melting (latent heat). The temperature only rises once the ice is gone.",
+  "hint": "Where does the energy go while ice melts?"
+ },
+ {
+  "id": "th-flow",
+  "topic": "thermo",
+  "level": 1,
+  "type": "mc",
+  "q": "A hot block touches a cold one. When does the net heat flow stop?",
+  "options": [
+   {
+    "t": "When both have the same temperature"
+   },
+   {
+    "t": "When both hold the same energy",
+    "no": "A large cold block can hold more energy than a small hot one."
+   },
+   {
+    "t": "Never",
+    "no": "The flow stops at equilibrium."
+   }
+  ],
+  "a": 0,
+  "why": "Temperature is what equalizes, not energy. Equal temperature means energy has no preferred direction to go.",
+  "hint": "Which quantity decides the direction of heat flow?"
+ },
+ {
+  "id": "th-iso",
+  "topic": "thermo",
+  "level": 2,
+  "type": "mc",
+  "q": "You slowly compress an ideal gas while it stays at the same temperature. What happens to its internal energy?",
+  "options": [
+   {
+    "t": "It falls",
+    "no": "Nothing cools the gas here."
+   },
+   {
+    "t": "It stays the same"
+   },
+   {
+    "t": "It rises by the work you did",
+    "no": "The gas passes that energy on as heat to its surroundings."
+   }
+  ],
+  "a": 1,
+  "why": "For an ideal gas the internal energy depends only on temperature. The work you put in leaves as heat.",
+  "hint": "What does the energy of an ideal gas depend on?"
+ },
+ {
+  "id": "th-carnot",
+  "topic": "thermo",
+  "level": 2,
+  "type": "number",
+  "q": "A heat engine runs between 400 K and 300 K. What is its best possible efficiency, in percent?",
+  "value": 25.0,
+  "unit": "%",
+  "units": {},
+  "factor": 1.1,
+  "why": "Carnot: $1-T_c/T_h=1-300/400=25\\%$. Use kelvin, never celsius.",
+  "hint": "One minus the ratio of the temperatures."
+ },
+ {
+  "id": "th-free",
+  "topic": "thermo",
+  "level": 2,
+  "type": "mc",
+  "q": "An ideal gas rushes into an empty chamber. The whole setup is insulated. What happens to its temperature?",
+  "options": [
+   {
+    "t": "It stays the same"
+   },
+   {
+    "t": "It drops, since gases cool when they expand",
+    "no": "They cool when they push on something. There is nothing to push on here."
+   },
+   {
+    "t": "It rises",
+    "no": "Nothing puts energy in."
+   }
+  ],
+  "a": 0,
+  "why": "No heat and no work, so the energy stays the same, and for an ideal gas so does $T$. The entropy still rises: there are more places to be.",
+  "hint": "Does the gas do any work on anything?"
+ },
+ {
+  "id": "th-double",
+  "topic": "thermo",
+  "level": 3,
+  "type": "number",
+  "q": "An ideal gas doubles its volume at fixed temperature. By how much does the entropy per particle rise, in units of k_B?",
+  "value": 0.6931,
+  "unit": "k_B",
+  "units": {
+   "kB": 1,
+   "k": 1
+  },
+  "factor": 1.05,
+  "why": "Each particle has twice as many places to be: $\\Delta S/N=k_B\\ln2\\approx0.69\\,k_B$.",
+  "hint": "Count places: the entropy is the log of the ratio."
+ },
+ {
+  "id": "th-kt",
+  "topic": "thermo",
+  "level": 3,
+  "type": "number",
+  "q": "What is k_BT at 300 K, in meV?",
+  "value": 25.85,
+  "unit": "meV",
+  "units": {
+   "eV": 1000
+  },
+  "factor": 1.1,
+  "why": "$k_B=0.0862$ meV per kelvin, so $k_BT\\approx25.9$ meV. Compare any gap with this number to see if it survives at room temperature.",
+  "hint": "k_B is about 0.086 meV per kelvin."
+ },
+ {
+  "id": "th-twolevel",
+  "topic": "thermo",
+  "level": 3,
+  "type": "mc",
+  "q": "A system has two states with a small energy gap. It gets very hot. What fraction of the time is it in the upper state?",
+  "options": [
+   {
+    "t": "Close to zero",
+    "no": "That is the cold limit."
+   },
+   {
+    "t": "Close to all of the time",
+    "no": "Heat evens out the two states. It never favors the upper one."
+   },
+   {
+    "t": "Close to one half"
+   }
+  ],
+  "a": 2,
+  "why": "The ratio is $e^{-\\Delta/k_BT}\\to1$ when hot, so both states are equally likely. More than half needs something other than heat, like pumping in a laser.",
+  "hint": "What does the Boltzmann factor become at high temperature?"
+ },
+ {
+  "id": "th-fermi",
+  "topic": "thermo",
+  "level": 4,
+  "type": "number",
+  "q": "In a metal, what is the probability that a state 2k_BT above the chemical potential is filled?",
+  "value": 0.1192,
+  "unit": "",
+  "units": {
+   "%": 0.01
+  },
+  "factor": 1.06,
+  "why": "$f=\\frac{1}{e^{2}+1}\\approx0.119$. The Boltzmann guess $e^{-2}=0.135$ is a little high.",
+  "hint": "Use the Fermi function."
+ },
+ {
+  "id": "th-metal",
+  "topic": "thermo",
+  "level": 4,
+  "type": "mc",
+  "q": "Why do electrons add only a small heat capacity, linear in T, to an ordinary metal?",
+  "options": [
+   {
+    "t": "Electrons don't collide with the lattice",
+    "no": "They do. The limit comes from filled states."
+   },
+   {
+    "t": "Only those within about k_BT of the Fermi level can take up energy"
+   },
+   {
+    "t": "Electrons are too light to hold heat",
+    "no": "A classical gas of electrons would hold 3/2 k_B each, whatever the mass."
+   }
+  ],
+  "a": 1,
+  "why": "Deep electrons have no empty states within reach. The share that can move is about $T/T_F$ and each takes about $k_B$, so $C\\propto T$. At a few kelvin this still beats the $T^3$ of the lattice.",
+  "hint": "Which electrons have an empty state nearby?"
+ },
+ {
+  "id": "th-maxwell",
+  "topic": "thermo",
+  "level": 5,
+  "type": "mc",
+  "q": "At fixed volume and particle number, a gas has a chemical potential that falls as you warm it. What does that say about entropy?",
+  "options": [
+   {
+    "t": "Nothing, the two are unrelated",
+    "no": "Both are derivatives of the same free energy."
+   },
+   {
+    "t": "Adding a particle lowers the entropy",
+    "no": "The Maxwell relation carries a minus sign."
+   },
+   {
+    "t": "Adding a particle raises the entropy"
+   }
+  ],
+  "a": 2,
+  "why": "The Maxwell relation is $$\\left(\\frac{\\partial\\mu}{\\partial T}\\right)_N=-\\left(\\frac{\\partial S}{\\partial N}\\right)_T$$ If $\\mu$ falls, the entropy per added particle is positive.",
+  "hint": "Take both derivatives of the free energy, in either order."
+ },
+ {
+  "id": "th-heikes",
+  "topic": "thermo",
+  "level": 5,
+  "type": "number",
+  "q": "Electrons sit on sites, at most one per site, with free spins. At a filling of 0.1 and high temperature, how much entropy does one more electron add, in units of k_B?",
+  "value": 2.89,
+  "unit": "k_B",
+  "units": {
+   "kB": 1,
+   "k": 1
+  },
+  "factor": 1.05,
+  "why": "$$\\frac{\\partial S}{\\partial N}=k_B\\left[\\ln\\frac{1-\\nu}{\\nu}+\\ln2\\right]=k_B(\\ln9+\\ln2)\\approx2.89\\,k_B$$ The first part counts places, the second the spin.",
+  "hint": "One part for the choice of site, one for the spin."
+ },
+ {
+  "id": "cm-metal",
+  "topic": "condensed",
+  "level": 1,
+  "type": "mc",
+  "q": "What makes a crystal a metal and not an insulator?",
+  "options": [
+   {
+    "t": "It has empty states right next to the filled ones in energy"
+   },
+   {
+    "t": "Its atoms are heavier",
+    "no": "Mass doesn't decide it. Lead is a metal and so is lithium."
+   },
+   {
+    "t": "It has more electrons",
+    "no": "Insulators have plenty of electrons. They have nowhere to go."
+   }
+  ],
+  "a": 0,
+  "why": "A current needs electrons to shift into slightly different states. In an insulator every nearby state is full and the next ones are across a gap.",
+  "hint": "Can an electron gain a tiny bit of energy?"
+ },
+ {
+  "id": "cm-semi",
+  "topic": "condensed",
+  "level": 1,
+  "type": "mc",
+  "q": "You warm up a pure semiconductor. What happens to its resistance?",
+  "options": [
+   {
+    "t": "It falls"
+   },
+   {
+    "t": "It stays the same",
+    "no": "The number of carriers depends strongly on temperature."
+   },
+   {
+    "t": "It rises, as in a metal",
+    "no": "In a metal the number of carriers is fixed. Here it grows quickly."
+   }
+  ],
+  "a": 0,
+  "why": "Heat lifts more electrons across the gap. The gain in carriers beats the extra scattering.",
+  "hint": "What does heat do to the number of carriers?"
+ },
+ {
+  "id": "cm-flat",
+  "topic": "condensed",
+  "level": 2,
+  "type": "mc",
+  "q": "A band is very flat: the energy hardly changes with wavevector. How do electrons in it behave?",
+  "options": [
+   {
+    "t": "As if they were very light",
+    "no": "Light electrons have steep bands."
+   },
+   {
+    "t": "They conduct better",
+    "no": "They move slowly, since the speed is the slope of the band."
+   },
+   {
+    "t": "As if they were very heavy"
+   }
+  ],
+  "a": 2,
+  "why": "The speed is the slope $\\frac{1}{\\hbar}\\frac{dE}{dk}$ and the mass is one over the curvature. Slow electrons feel each other's repulsion more, which is why flat bands host so many new phases.",
+  "hint": "The slope of the band is the speed."
+ },
+ {
+  "id": "cm-count",
+  "topic": "condensed",
+  "level": 2,
+  "type": "mc",
+  "q": "A crystal has N unit cells. How many electrons fit in one band, counting spin?",
+  "options": [
+   {
+    "t": "It depends on the size of the gap",
+    "no": "The count comes from the number of cells, not from energies."
+   },
+   {
+    "t": "2N"
+   },
+   {
+    "t": "N",
+    "no": "Each wavevector holds two electrons, one per spin."
+   }
+  ],
+  "a": 1,
+  "why": "There are N allowed wavevectors, each with two spins. This is why an odd number of electrons per cell should give a metal, unless interactions step in.",
+  "hint": "How many allowed wavevectors are there?"
+ },
+ {
+  "id": "cm-donor",
+  "topic": "condensed",
+  "level": 2,
+  "type": "mc",
+  "q": "Phosphorus has one more electron than silicon. You replace a few silicon atoms with it. What do you get?",
+  "options": [
+   {
+    "t": "Extra holes",
+    "no": "That happens with boron, which has one electron fewer."
+   },
+   {
+    "t": "A larger gap",
+    "no": "A few impurities hardly change the gap. They add carriers."
+   },
+   {
+    "t": "Extra electrons that can carry current"
+   }
+  ],
+  "a": 2,
+  "why": "The extra electron is only weakly bound, so at room temperature it is free. This is n-type doping.",
+  "hint": "What does the fifth electron do?"
+ },
+ {
+  "id": "cm-gapslope",
+  "topic": "condensed",
+  "level": 3,
+  "type": "mc",
+  "q": "Two pure semiconductors: B has twice the gap of A. You plot ln R against 1/T for both. How do the slopes compare?",
+  "options": [
+   {
+    "t": "B's slope is twice as steep"
+   },
+   {
+    "t": "They are the same",
+    "no": "The slope measures the gap."
+   },
+   {
+    "t": "B's slope is half as steep",
+    "no": "A bigger gap reacts more strongly to temperature."
+   }
+  ],
+  "a": 0,
+  "why": "$R\\propto e^{E_g/2k_BT}$, so $\\ln R$ against $1/T$ has slope $E_g/2k_B$. This is the usual way to read a gap from transport.",
+  "hint": "Write R as an exponential and take its log."
+ },
+ {
+  "id": "cm-acoustic",
+  "topic": "condensed",
+  "level": 3,
+  "type": "mc",
+  "q": "What is the frequency of an acoustic lattice vibration as its wavelength gets very long?",
+  "options": [
+   {
+    "t": "It gets very large",
+    "no": "Long waves are slow."
+   },
+   {
+    "t": "It goes to zero"
+   },
+   {
+    "t": "It goes to a fixed value",
+    "no": "That is an optical vibration, where atoms in a cell move against each other."
+   }
+  ],
+  "a": 1,
+  "why": "A very long wave moves neighbors almost together, so the bonds hardly stretch: $\\omega=v_sk\\to0$.",
+  "hint": "What happens to the bonds if all atoms move together?"
+ },
+ {
+  "id": "cm-meissner",
+  "topic": "condensed",
+  "level": 3,
+  "type": "mc",
+  "q": "What does a superconductor do that a wire with merely zero resistance would not?",
+  "options": [
+   {
+    "t": "It pushes out a magnetic field when cooled in it"
+   },
+   {
+    "t": "It carries current without loss",
+    "no": "The zero-resistance wire does that too."
+   },
+   {
+    "t": "It keeps whatever field was inside",
+    "no": "That is what the merely perfect conductor would do."
+   }
+  ],
+  "a": 0,
+  "why": "This is the Meissner effect. It shows superconductivity is a true phase of matter, whatever order you cool and apply the field in.",
+  "hint": "Think about cooling with the field already on."
+ },
+ {
+  "id": "cm-qsh",
+  "topic": "condensed",
+  "level": 4,
+  "type": "number",
+  "q": "An ideal quantum spin Hall sample has one conducting channel along each of its two edges. What is its two-terminal resistance, in kΩ?",
+  "value": 12.91,
+  "unit": "kΩ",
+  "units": {
+   "Ω": 0.001,
+   "ohm": 0.001,
+   "kohm": 1
+  },
+  "factor": 1.03,
+  "why": "Each edge gives $e^2/h$. Two in parallel give $2e^2/h$, so $R=h/2e^2\\approx12.9$ kΩ.",
+  "hint": "Add the conductance of the two edges. h/e² is 25.8 kΩ."
+ },
+ {
+  "id": "cm-stoner",
+  "topic": "condensed",
+  "level": 4,
+  "type": "mc",
+  "q": "According to Stoner, when does a metal turn magnetic on its own?",
+  "options": [
+   {
+    "t": "When repulsion is larger than the gap",
+    "no": "A metal has no gap at the Fermi level."
+   },
+   {
+    "t": "When repulsion times the density of states at the Fermi level passes 1"
+   },
+   {
+    "t": "When it is cooled below its Debye temperature",
+    "no": "That is about lattice vibrations."
+   }
+  ],
+  "a": 1,
+  "why": "Lining up spins saves repulsion and costs kinetic energy. With many states at the Fermi level the cost is small, so $U\\,D(E_F)>1$ tips the balance. Flat bands pass this easily.",
+  "hint": "Compare the energy saved with the kinetic energy paid."
+ },
+ {
+  "id": "cm-chern",
+  "topic": "condensed",
+  "level": 5,
+  "type": "mc",
+  "q": "You slowly change a knob and the Chern number of an isolated band goes from 1 to 0. What must have happened on the way?",
+  "options": [
+   {
+    "t": "The gap to another band closed"
+   },
+   {
+    "t": "Nothing special, it drifts from 1 to 0",
+    "no": "It is an integer, so it can't drift."
+   },
+   {
+    "t": "The band became perfectly flat",
+    "no": "Flatness doesn't change the integer."
+   }
+  ],
+  "a": 0,
+  "why": "The Chern number is fixed as long as the band stays separate from the others. It can only jump where bands touch.",
+  "hint": "Can an integer change smoothly?"
+ },
+ {
+  "id": "cm-onsager",
+  "topic": "condensed",
+  "level": 5,
+  "type": "number",
+  "q": "Quantum oscillations of a 2D layer show one frequency, 100 T. There is one pocket with two spins at the same energy. What is the density, in 10¹² per cm²?",
+  "value": 4.836,
+  "unit": "",
+  "units": {},
+  "factor": 1.05,
+  "why": "Each filled Landau level holds $eB/h$ per spin, so $$n=2\\,\\frac{eF}{h}=4.84\\times10^{16}\\,\\text{m}^{-2}=4.84\\times10^{12}\\,\\text{cm}^{-2}$$",
+  "hint": "One flux quantum holds one electron per spin."
+ },
+ {
+  "id": "2d-tape",
+  "topic": "materials2d",
+  "level": 1,
+  "type": "mc",
+  "q": "Why can you peel graphite into single layers with sticky tape?",
+  "options": [
+   {
+    "t": "The bonds between layers are much weaker than those within a layer"
+   },
+   {
+    "t": "The tape dissolves the layers",
+    "no": "The tape only pulls."
+   },
+   {
+    "t": "Carbon atoms are very light",
+    "no": "Diamond is also carbon, and you can't peel it."
+   }
+  ],
+  "a": 0,
+  "why": "Layers are held together by weak van der Waals forces and within a layer by strong covalent bonds. This is what makes all 2D materials possible.",
+  "hint": "Compare the forces in the two directions."
+ },
+ {
+  "id": "2d-hbn",
+  "topic": "materials2d",
+  "level": 1,
+  "type": "mc",
+  "q": "Why do people wrap graphene in hBN?",
+  "options": [
+   {
+    "t": "It is a flat, clean insulator"
+   },
+   {
+    "t": "It conducts better than graphene",
+    "no": "hBN is an insulator with a large gap."
+   },
+   {
+    "t": "It glues the contacts on",
+    "no": "Contacts are made separately, often at the edge."
+   }
+  ],
+  "a": 0,
+  "why": "hBN is atomically flat with few trapped charges, so electrons in graphene scatter less. It also serves as the gate insulator.",
+  "hint": "What spoils the motion of electrons on rough glass?"
+ },
+ {
+  "id": "2d-moire",
+  "topic": "materials2d",
+  "level": 2,
+  "type": "mc",
+  "q": "You make the twist angle between two layers smaller. What happens to the moiré pattern?",
+  "options": [
+   {
+    "t": "Its period gets longer"
+   },
+   {
+    "t": "Its period gets shorter",
+    "no": "At larger angles the pattern is finer."
+   },
+   {
+    "t": "It does not change",
+    "no": "The pattern comes from the mismatch, and the angle sets the mismatch."
+   }
+  ],
+  "a": 0,
+  "why": "$\\lambda=\\frac{a}{2\\sin(\\theta/2)}$. The two lattices drift apart more slowly, so it takes longer to match up again.",
+  "hint": "How far do you have to go before the lattices match again?"
+ },
+ {
+  "id": "2d-direct",
+  "topic": "materials2d",
+  "level": 2,
+  "type": "mc",
+  "q": "MoS₂ glows much more brightly as a single layer than in bulk. Why?",
+  "options": [
+   {
+    "t": "It becomes a metal",
+    "no": "Metals don't glow like this. It stays a semiconductor."
+   },
+   {
+    "t": "It has more atoms per area",
+    "no": "A single layer has fewer."
+   },
+   {
+    "t": "The single layer has a direct gap"
+   }
+  ],
+  "a": 2,
+  "why": "In bulk the lowest gap is indirect: an electron needs a lattice vibration to recombine. In a single layer both band edges sit at the same wavevector and light comes out directly.",
+  "hint": "Compare where the band edges sit in momentum."
+ },
+ {
+  "id": "2d-thick",
+  "topic": "materials2d",
+  "level": 2,
+  "type": "mc",
+  "q": "You double the insulator thickness in an ideal parallel-plate gate. How many carriers do you get per volt?",
+  "options": [
+   {
+    "t": "The same",
+    "no": "The capacitance depends on thickness."
+   },
+   {
+    "t": "Twice as many",
+    "no": "A thicker insulator weakens the gate."
+   },
+   {
+    "t": "Half as many"
+   }
+  ],
+  "a": 2,
+  "why": "$n=\\frac{\\epsilon_r\\epsilon_0}{ed}V$. Twice the thickness gives half the density per volt.",
+  "hint": "The layer and the gate form a capacitor."
+ },
+ {
+  "id": "2d-magic",
+  "topic": "materials2d",
+  "level": 3,
+  "type": "number",
+  "q": "Graphene has a lattice constant of 0.246 nm. What is the moiré period of two layers twisted by 1.1°, in nm?",
+  "value": 12.81,
+  "unit": "nm",
+  "units": {},
+  "factor": 1.05,
+  "why": "$$\\lambda=\\frac{a}{2\\sin(\\theta/2)}\\approx\\frac{0.246}{0.0192}\\approx12.8\\,\\text{nm}$$",
+  "hint": "For small angles: a divided by the angle in radians."
+ },
+ {
+  "id": "2d-gate",
+  "topic": "materials2d",
+  "level": 3,
+  "type": "number",
+  "q": "An ideal parallel-plate gate has a 30 nm insulator with relative permittivity 3.3. How many carriers does 1 V add, in 10¹² per cm²?",
+  "value": 0.6079,
+  "unit": "",
+  "units": {},
+  "factor": 1.08,
+  "why": "$$\\frac{n}{V}=\\frac{\\epsilon_r\\epsilon_0}{ed}=\\frac{3.3\\times8.85\\times10^{-12}}{1.6\\times10^{-19}\\times3\\times10^{-8}}\\approx6.1\\times10^{15}\\,\\text{m}^{-2}$$ which is $0.61\\times10^{12}\\,\\text{cm}^{-2}$.",
+  "hint": "Parallel plates: C per area is epsilon over d. Then divide by e."
+ },
+ {
+  "id": "2d-dirac",
+  "topic": "materials2d",
+  "level": 3,
+  "type": "mc",
+  "q": "You sweep a gate and the resistance of a graphene sheet shows one sharp peak. What happens there?",
+  "options": [
+   {
+    "t": "Electrons turn superconducting",
+    "no": "That would be zero resistance, not a peak."
+   },
+   {
+    "t": "The graphene breaks",
+    "no": "The peak comes back on every sweep."
+   },
+   {
+    "t": "The Fermi level passes the Dirac point, where few carriers are left"
+   }
+  ],
+  "a": 2,
+  "why": "On one side electrons carry the current, on the other holes. At the crossing there are the fewest carriers. How sharp the peak is tells you how clean the sample is.",
+  "hint": "Where does graphene have the fewest states?"
+ },
+ {
+  "id": "2d-four",
+  "topic": "materials2d",
+  "level": 4,
+  "type": "number",
+  "q": "Twisted bilayer graphene at 1.1° has a moiré period of 12.8 nm in a triangular pattern. What density is four electrons per moiré cell, in 10¹² per cm²?",
+  "value": 2.819,
+  "unit": "",
+  "units": {},
+  "factor": 1.08,
+  "why": "The cell area is $\\frac{\\sqrt3}{2}\\lambda^2\\approx142\\,\\text{nm}^2$. Four electrons in it give $$2.8\\times10^{16}\\,\\text{m}^{-2}=2.8\\times10^{12}\\,\\text{cm}^{-2}$$",
+  "hint": "The area of a triangular cell is 0.866 times the period squared."
+ },
+ {
+  "id": "2d-dual",
+  "topic": "materials2d",
+  "level": 4,
+  "type": "mc",
+  "q": "An ideal conducting sheet sits halfway between identical gates. You raise the top gate by 1 V and lower the bottom gate by 1 V. What changes?",
+  "options": [
+   {
+    "t": "The density, not the displacement field",
+    "no": "The two charges cancel, but the fields point the same way and add."
+   },
+   {
+    "t": "The displacement field, not the density"
+   },
+   {
+    "t": "Neither one",
+    "no": "The densities cancel but the fields do not."
+   }
+  ],
+  "a": 1,
+  "why": "Density goes as the sum $C_tV_t+C_bV_b$, displacement field as the difference $(C_tV_t-C_bV_b)/2$. Two gates let you tune them separately.",
+  "hint": "Write the density as a sum and the field as a difference."
+ },
+ {
+  "id": "2d-sqrt",
+  "topic": "materials2d",
+  "level": 5,
+  "type": "mc",
+  "q": "You go from the first Landau level of graphene at 1 T to 4 T. What happens to its energy?",
+  "options": [
+   {
+    "t": "It stays at zero",
+    "no": "Only the level with n = 0 stays at zero."
+   },
+   {
+    "t": "It doubles"
+   },
+   {
+    "t": "It becomes 4 times larger",
+    "no": "That is an ordinary parabolic band, where the energy goes as B."
+   }
+  ],
+  "a": 1,
+  "why": "For Dirac electrons $E_n=v_F\\sqrt{2e\\hbar B|n|}$. Four times the field gives twice the energy.",
+  "hint": "Massless electrons: energy goes with momentum, and momentum with the square root of B."
+ },
+ {
+  "id": "2d-nu2",
+  "topic": "materials2d",
+  "level": 5,
+  "type": "number",
+  "q": "At 10 T, what density gives a filling factor of 2, in 10¹² per cm²?",
+  "value": 0.4836,
+  "unit": "",
+  "units": {},
+  "factor": 1.05,
+  "why": "$$n=\\nu\\frac{eB}{h}=2\\times2.42\\times10^{15}=4.84\\times10^{15}\\,\\text{m}^{-2}=0.484\\times10^{12}\\,\\text{cm}^{-2}$$",
+  "hint": "Filling factor is electrons per flux quantum. eB/h is 2.4 × 10¹⁰ per cm² at 1 T."
+ },
+ {
+  "id": "lab-units",
+  "topic": "lab",
+  "level": 1,
+  "type": "number",
+  "q": "A dust grain is 10 µm across. How wide is it in nm?",
+  "value": 10000.0,
+  "unit": "nm",
+  "units": {},
+  "factor": 1.001,
+  "why": "1 µm is 1000 nm, so 10 µm is 10,000 nm.",
+  "hint": "One micrometer is a thousand nanometers."
+ },
+ {
+  "id": "lab-sound",
+  "topic": "lab",
+  "level": 1,
+  "type": "number",
+  "q": "Sound travels at 340 m/s. What is the wavelength of a 340 Hz tone, in m?",
+  "value": 1.0,
+  "unit": "m",
+  "units": {
+   "cm": 0.01
+  },
+  "factor": 1.02,
+  "why": "$\\lambda=v/f=340/340=1$ m.",
+  "hint": "Speed divided by frequency."
+ },
+ {
+  "id": "lab-average",
+  "topic": "lab",
+  "level": 2,
+  "type": "mc",
+  "q": "Your reading has random noise. You average 100 independent readings. How much does the noise shrink?",
+  "options": [
+   {
+    "t": "Not at all",
+    "no": "Averaging helps with random noise. It doesn't help with a constant offset."
+   },
+   {
+    "t": "10 times"
+   },
+   {
+    "t": "100 times",
+    "no": "Random errors partly cancel, so you only win the square root."
+   }
+  ],
+  "a": 1,
+  "why": "Random noise falls as $1/\\sqrt{N}$, so 100 readings give a factor 10. Ten times better again costs 100 times more time.",
+  "hint": "Square root."
+ },
+ {
+  "id": "lab-second",
+  "topic": "lab",
+  "level": 2,
+  "type": "number",
+  "q": "A pure 17 Hz sine wave is squared. At what frequency does the result oscillate, in Hz?",
+  "value": 34.0,
+  "unit": "Hz",
+  "units": {},
+  "factor": 1.01,
+  "why": "Both the crest and the trough become peaks. Two peaks per cycle give 34 Hz, along with a constant offset.",
+  "hint": "What happens to the negative half of the wave?"
+ },
+ {
+  "id": "lab-slits",
+  "topic": "lab",
+  "level": 2,
+  "type": "mc",
+  "q": "You move two slits closer together. What happens to the interference stripes on the screen?",
+  "options": [
+   {
+    "t": "They stay the same",
+    "no": "The spacing of the stripes depends on the slit distance."
+   },
+   {
+    "t": "They spread out"
+   },
+   {
+    "t": "They get closer together",
+    "no": "Closer slits need a larger angle for the same path difference."
+   }
+  ],
+  "a": 1,
+  "why": "The stripe spacing is $\\lambda L/d$. A small $d$ gives wide stripes. It is the same reason small crystals give broad diffraction spots.",
+  "hint": "Path difference is d times the sine of the angle."
+ },
+ {
+  "id": "lab-four",
+  "topic": "lab",
+  "level": 3,
+  "type": "mc",
+  "q": "Why use four contacts and not two to measure a resistance?",
+  "options": [
+   {
+    "t": "The voltage contacts carry almost no current, so contact and lead resistance drop out"
+   },
+   {
+    "t": "It sends in more current",
+    "no": "The current can be the same."
+   },
+   {
+    "t": "It averages two readings",
+    "no": "It is one reading with separate current and voltage contacts."
+   }
+  ],
+  "a": 0,
+  "why": "In a two-contact measurement the lead and contact resistance add to the sample. With separate voltage contacts there is almost no current in them, so almost no voltage is lost there.",
+  "hint": "How much voltage drops across a contact with no current?"
+ },
+ {
+  "id": "lab-johnson",
+  "topic": "lab",
+  "level": 3,
+  "type": "number",
+  "q": "How much thermal voltage noise does a 10 kΩ resistor make at 300 K, in nV per √Hz?",
+  "value": 12.87,
+  "unit": "nV",
+  "units": {},
+  "factor": 1.06,
+  "why": "$$\\sqrt{4k_BTR}=\\sqrt{4\\times1.38\\times10^{-23}\\times300\\times10^4}\\approx12.9$$ nV per $\\sqrt{\\text{Hz}}$. Cold resistors are quieter.",
+  "hint": "Square root of 4 k_B T R."
+ },
+ {
+  "id": "lab-error",
+  "topic": "lab",
+  "level": 3,
+  "type": "number",
+  "q": "You get R from V/I. V is known to 3% and I to 4%, independently. How well do you know R, in percent?",
+  "value": 5.0,
+  "unit": "%",
+  "units": {},
+  "factor": 1.02,
+  "why": "Independent errors add in squares: $\\sqrt{3^2+4^2}=5\\%$.",
+  "hint": "They don't simply add."
+ },
+ {
+  "id": "lab-settle",
+  "topic": "lab",
+  "level": 4,
+  "type": "number",
+  "q": "A first-order sensor has a time constant of 1 s. How long after a step from zero until the reading is within 1% of its final value, in s?",
+  "value": 4.605,
+  "unit": "s",
+  "units": {
+   "ms": 0.001
+  },
+  "factor": 1.1,
+  "why": "The error falls as $e^{-t/\\tau}$. It reaches 1% at $t=\\tau\\ln100\\approx4.6$ s. After one time constant, about 37% of the initial error remains.",
+  "hint": "When does an exponential fall to 0.01?"
+ },
+ {
+  "id": "lab-alias",
+  "topic": "lab",
+  "level": 4,
+  "type": "number",
+  "q": "You sample a signal 100 times per second. A 90 Hz pickup is present. At what frequency does it show up in your data, in Hz?",
+  "value": 10.0,
+  "unit": "Hz",
+  "units": {},
+  "factor": 1.01,
+  "why": "Anything above half the sampling rate folds back: $|90-100|=10$ Hz. Filter before you sample, since you can't undo it afterwards.",
+  "hint": "Compare it with the nearest multiple of the sampling rate."
+ },
+ {
+  "id": "lab-onsager",
+  "topic": "lab",
+  "level": 5,
+  "type": "mc",
+  "q": "In a magnetic field you swap the current leads with the voltage leads. In linear response, when do you get the same resistance back?",
+  "options": [
+   {
+    "t": "Always",
+    "no": "That holds only without a field or magnetism."
+   },
+   {
+    "t": "Never",
+    "no": "The Onsager relations guarantee it once the field is flipped."
+   },
+   {
+    "t": "When you also reverse the field"
+   }
+  ],
+  "a": 2,
+  "why": "Onsager reciprocity: $R_{12,34}(B)=R_{34,12}(-B)$. For a nonmagnetic conductor this works even when the shape is irregular.",
+  "hint": "What does time reversal do to the field?"
+ },
+ {
+  "id": "lab-shot",
+  "topic": "lab",
+  "level": 5,
+  "type": "number",
+  "q": "A tunnel junction carries 1 nA. How large is its full shot noise, in fA per √Hz?",
+  "value": 17.9,
+  "unit": "fA",
+  "units": {},
+  "factor": 1.06,
+  "why": "$$\\sqrt{2eI}=\\sqrt{2\\times1.6\\times10^{-19}\\times10^{-9}}\\approx17.9$$ fA per $\\sqrt{\\text{Hz}}$. A smaller value means the charges are not independent, or not whole electrons.",
+  "hint": "Square root of 2 e I."
+ },
+ {
+  "id": "w-force-direction",
+  "topic": "em",
+  "level": 1,
+  "type": "written",
+  "q": "In a uniform electric field pointing east, which way is the force on an electron?",
+  "why": "The force is west because $F_x=qE_x$ and $q<0$.",
+  "hint": "Start with the force law for a point charge."
+ },
+ {
+  "id": "w-shell",
+  "topic": "em",
+  "level": 2,
+  "type": "written",
+  "q": "An empty, closed conducting cavity is surrounded by charges outside the conductor. In electrostatic equilibrium, what is the field in the cavity?",
+  "why": "The field is zero. The wall is at a single potential, and the unique charge-free solution with that boundary value is constant.",
+  "hint": "What is the potential on the cavity wall?"
+ },
+ {
+  "id": "w-capacitor",
+  "topic": "em",
+  "level": 3,
+  "type": "written",
+  "q": "An ideal parallel-plate capacitor is charged, disconnected, and its gap is doubled with plate area fixed. By what factors do voltage and stored energy change?",
+  "why": "Both double. The charge is fixed and the capacitance halves, so $V=Q/C$ and $U=Q^2/(2C)$ both double.",
+  "hint": "Decide which electrical quantity stays fixed."
+ },
+ {
+  "id": "w-induction",
+  "topic": "em",
+  "level": 4,
+  "type": "written",
+  "q": "A uniform axial magnetic field through a circular loop of radius $a$ grows at rate $\\beta>0$. Find the magnitude and sense of the induced electric field at the loop, viewed from the side toward which the magnetic field points. Ignore the loop's own field.",
+  "why": "The applied field induces a clockwise electric field of magnitude $a\\beta/2$, since the flux changes at rate $\\pi a^2\\beta$ and the circulation magnitude is $2\\pi a E$.",
+  "hint": "Orient the surface normal along the magnetic field."
+ },
+ {
+  "id": "w-dielectric",
+  "topic": "em",
+  "level": 5,
+  "type": "written",
+  "q": "A linear lossless dielectric is inserted quasistatically into an ideal capacitor held at fixed voltage $V$. The capacitance increases by $\\Delta C$. How much mechanical work does the electric force do during insertion?",
+  "why": "The source supplies $V\\Delta Q=V^2\\Delta C$. The stored energy grows by $V^2\\Delta C/2$, leaving positive mechanical work $V^2\\Delta C/2$.",
+  "hint": "Find the charge delivered by the voltage source."
+ },
+ {
+  "id": "w-potential",
+  "topic": "em",
+  "level": 2,
+  "type": "written",
+  "q": "If the electric potential everywhere is raised by the same constant, what happens to the electrostatic field and force on a test charge?",
+  "why": "Both are unchanged. The gradient of the constant is zero, and the force is charge times field.",
+  "hint": "How is field related to potential?"
+ },
+ {
+  "id": "w-born",
+  "topic": "qm",
+  "level": 1,
+  "type": "written",
+  "q": "A normalized state has amplitude $i/2$ along one nondegenerate energy eigenstate. What is the probability of measuring that energy?",
+  "why": "The probability is $(i/2)(-i/2)=1/4$.",
+  "hint": "Use the Born rule."
+ },
+ {
+  "id": "w-stationary",
+  "topic": "qm",
+  "level": 2,
+  "type": "written",
+  "q": "Why is the position probability density of a single energy eigenstate independent of time for a time-independent Hamiltonian?",
+  "why": "The state acquires only the global phase $e^{-iEt/\\hbar}$, whose modulus is one, so the position density is unchanged.",
+  "hint": "Write the time evolution of an energy eigenstate."
+ },
+ {
+  "id": "w-spin",
+  "topic": "qm",
+  "level": 3,
+  "type": "written",
+  "q": "A spin-half particle is prepared with $S_z=+\\hbar/2$. Measure $S_x$, then $S_z$. What is the probability of the final result $-\\hbar/2$?",
+  "why": "The probability is $1/2$ for either intermediate result and therefore also $1/2$ after averaging.",
+  "hint": "After the first measurement use the measured $S_x$ eigenstate."
+ },
+ {
+  "id": "w-well",
+  "topic": "qm",
+  "level": 4,
+  "type": "written",
+  "q": "For a particle of mass $m$ in an infinite one-dimensional well of length $L$, derive the ground-to-first-excited energy gap from the boundary conditions.",
+  "why": "The standing waves have $k_n=n\\pi/L$. Subtracting $E_1$ from $E_2$ gives $3\\pi^2\\hbar^2/(2mL^2)$.",
+  "hint": "The wavefunction vanishes at both walls."
+ },
+ {
+  "id": "w-perturbation",
+  "topic": "qm",
+  "level": 5,
+  "type": "written",
+  "q": "A particle of charge $q$ occupies the nondegenerate ground state of a symmetric infinite well centered at zero. A weak uniform electric field adds $-qEx$. Explain why the linear shift vanishes and determine the sign of the quadratic shift.",
+  "why": "The first-order term is zero because the ground-state position density is even and $x$ is odd. Only odd excited states couple, and at least one coupling is nonzero. All denominators are negative, so the quadratic shift is negative.",
+  "hint": "Use parity for the diagonal matrix element of $x$."
+ },
+ {
+  "id": "w-oscillator",
+  "topic": "qm",
+  "level": 3,
+  "type": "written",
+  "q": "A harmonic oscillator is in an equal-amplitude superposition of its ground and first excited states. What is its mean energy?",
+  "why": "The mean is $\\hbar\\omega$, the equally weighted average of $\\hbar\\omega/2$ and $3\\hbar\\omega/2$.",
+  "hint": "Find the probabilities of the two energy outcomes."
+ },
+ {
+  "id": "w-temperature",
+  "topic": "thermo",
+  "level": 1,
+  "type": "written",
+  "q": "Two bodies are in thermal equilibrium with each other through a wall that passes heat. What intensive quantity is equal?",
+  "why": "Their temperatures are equal.",
+  "hint": "Think about the direction of spontaneous heat flow."
+ },
+ {
+  "id": "w-free-expansion",
+  "topic": "thermo",
+  "level": 2,
+  "type": "written",
+  "q": "An ideal gas expands into vacuum in a rigid insulated container. How do its equilibrium temperature and entropy change?",
+  "why": "Temperature is unchanged because there is no work or heat and the internal energy is constant. Entropy increases by $Nk_B\\ln(V_f/V_i)$.",
+  "hint": "Check the heat and work transfers."
+ },
+ {
+  "id": "w-boltzmann",
+  "topic": "thermo",
+  "level": 3,
+  "type": "written",
+  "q": "A system has a nondegenerate ground state and a twofold-degenerate excited level of energy $\\Delta$ above it. Find the total equilibrium probability of the excited level at temperature $T$.",
+  "why": "The total probability is $$2e^{-\\Delta/(k_BT)}/(1+2e^{-\\Delta/(k_BT)})$$",
+  "hint": "Each microstate has its own Boltzmann weight."
+ },
+ {
+  "id": "w-entropy-mixing",
+  "topic": "thermo",
+  "level": 4,
+  "type": "written",
+  "q": "Equal amounts of two different ideal gases occupy two chambers of equal volume at the same temperature. Each contains $N$ particles. The partition is removed. Compute the entropy change.",
+  "why": "Each species doubles its accessible volume, contributing $Nk_B\\ln 2$. The total is $2Nk_B\\ln 2$.",
+  "hint": "Each species gains access to both chambers."
+ },
+ {
+  "id": "w-schottky",
+  "topic": "thermo",
+  "level": 5,
+  "type": "written",
+  "q": "For a system with energies $0$ and $\\Delta>0$, both nondegenerate, derive its canonical heat capacity and explain its low- and high-temperature limits.",
+  "why": "The result is $C=k_B x^2 e^x/(1+e^x)^2$. At low temperature it is exponentially small because the excited state is frozen out. At high temperature it vanishes as $k_B x^2/4$ as the level populations approach equality.",
+  "hint": "First express the mean energy using the excited-state probability."
+ },
+ {
+  "id": "w-engine",
+  "topic": "thermo",
+  "level": 3,
+  "type": "written",
+  "q": "What is the maximum thermal efficiency of a cyclic heat engine between reservoirs at $600\\,\\mathrm{K}$ and $300\\,\\mathrm{K}$?",
+  "why": "The maximum efficiency is $1-300/600=1/2$.",
+  "hint": "The upper bound comes from reversible operation."
+ },
+ {
+  "id": "w-brillouin",
+  "topic": "condensed",
+  "level": 1,
+  "type": "written",
+  "q": "Where are the boundaries of the first Brillouin zone of a one-dimensional lattice with period $a$?",
+  "why": "The boundaries are $k=\\pm\\pi/a$.",
+  "hint": "The closest nonzero reciprocal lattice vectors are $\\pm 2\\pi/a$."
+ },
+ {
+  "id": "w-effective-mass",
+  "topic": "condensed",
+  "level": 2,
+  "type": "written",
+  "q": "What sign does the electron effective mass have at a smooth one-dimensional band maximum with nonzero curvature?",
+  "why": "It is negative because the band curvature at the maximum is negative.",
+  "hint": "Effective mass relates force to acceleration in a band."
+ },
+ {
+  "id": "w-half-filled",
+  "topic": "condensed",
+  "level": 3,
+  "type": "written",
+  "q": "A spin-degenerate one-dimensional band with one orbital per site and lattice period $a$ has one electron per site at zero temperature. If its filled states extend symmetrically from zero to $\\pm k_F$, find $k_F$.",
+  "why": "Setting that density equal to $1/a$ gives $k_F=\\pi/(2a)$.",
+  "hint": "Each allowed momentum can hold two electrons."
+ },
+ {
+  "id": "w-chain",
+  "topic": "condensed",
+  "level": 4,
+  "type": "written",
+  "q": "Identical masses $m$ are spaced by $a$ in a chain with nearest-neighbor spring constant $K$. Derive the long-wavelength sound speed.",
+  "why": "The dispersion is $\\omega^2=(4K/m)\\sin^2(ka/2)$. Near zero, its positive-frequency slope for $k>0$ gives sound speed $a\\sqrt{K/m}$.",
+  "hint": "Write the net force on site $j$ as $K(u_{j+1}+u_{j-1}-2u_j)$."
+ },
+ {
+  "id": "w-dimer",
+  "topic": "condensed",
+  "level": 5,
+  "type": "written",
+  "q": "A one-dimensional nearest-neighbor tight-binding chain has real alternating hoppings $t_1,t_2>0$, identical site energies set to zero, and cell length $a$. Derive the band gap at half filling.",
+  "why": "The energies are $\\pm\\sqrt{t_1^2+t_2^2+2t_1t_2\\cos(ka)}$. They are closest at $k=\\pi/a$, so the gap is $2\\lvert t_1-t_2\\rvert$ and closes when the hoppings are equal.",
+  "hint": "Use two sites in the unit cell."
+ },
+ {
+  "id": "w-band-fill",
+  "topic": "condensed",
+  "level": 2,
+  "type": "written",
+  "q": "Why does a completely filled isolated band carry zero net group-velocity current in the semiclassical approximation with no magnetic field and no interband transitions?",
+  "why": "The Brillouin-zone integral of the energy gradient is zero because opposite boundary contributions cancel by periodicity. Shifting all occupied wavevectors leaves a completely filled band.",
+  "hint": "The velocity is proportional to the gradient of the band energy."
+ },
+ {
+  "id": "w-sheet-density",
+  "topic": "materials2d",
+  "level": 1,
+  "type": "written",
+  "q": "A two-dimensional sheet contains $N$ carriers over an area $A$. What is its carrier density and what are its SI units?",
+  "why": "The sheet density is $n=N/A$ in $\\mathrm{m}^{-2}$.",
+  "hint": "Identify the geometric measure of a sheet."
+ },
+ {
+  "id": "w-gate",
+  "topic": "materials2d",
+  "level": 2,
+  "type": "written",
+  "q": "In the ideal parallel-plate model, how does halving the separation between a conducting 2D sheet and its metal gate affect geometric capacitance per area?",
+  "why": "The capacitance per area doubles, since it is $\\epsilon/d$.",
+  "hint": "Hold the permittivity fixed."
+ },
+ {
+  "id": "w-landau-density",
+  "topic": "materials2d",
+  "level": 3,
+  "type": "written",
+  "q": "Each orbital of a resolved Landau level accounts for one flux quantum $h/e$. How many orbitals per unit area are available at perpendicular field magnitude $B$?",
+  "why": "The degeneracy per unit area is $eB/h$ for one resolved spin and valley species, neglecting edge effects.",
+  "hint": "Flux through area $A$ is $BA$."
+ },
+ {
+  "id": "w-parabolic-dos",
+  "topic": "materials2d",
+  "level": 4,
+  "type": "written",
+  "q": "Derive the density of states per area and per energy for one spin and one valley in an isotropic 2D parabolic band of effective mass $m^*$.",
+  "why": "The integrated density is $k^2/(4\\pi)=m^*E/(2\\pi\\hbar^2)$. The density of states is $m^*/(2\\pi\\hbar^2)$ above the edge and zero below it.",
+  "hint": "Count the wavevectors inside the circle of radius $k$ using one state per $(2\\pi)^2$ in wavevector area per real-space area."
+ },
+ {
+  "id": "w-quantum-cap",
+  "topic": "materials2d",
+  "level": 5,
+  "type": "written",
+  "q": "A uniform 2D electron system with positive thermodynamic density of states $D=dn/d\\mu$ is separated from a gate by a dielectric with geometric capacitance per area $c_g$. At equilibrium, derive the small-signal gate capacitance per area, neglecting traps.",
+  "why": "The capacitance per area is $c=e\\,dn/dV$, so $1/c=1/c_g+1/(e^2D)$. For very large $D$ it tends to $c_g$.",
+  "hint": "An increase $dn$ in electron density requires changing both the electrostatic drop and the chemical potential."
+ },
+ {
+  "id": "w-dirac",
+  "topic": "materials2d",
+  "level": 3,
+  "type": "written",
+  "q": "A 2D Dirac conduction cone with dispersion $E=\\hbar v k$ has one spin and one valley. At zero temperature, by what factor does its electron density above neutrality change if the positive Fermi energy doubles?",
+  "why": "The density quadruples because $$n=k_F^2/(4\\pi)=E_F^2/(4\\pi\\hbar^2v^2)$$",
+  "hint": "Occupied states form a disk in wavevector space."
+ }
+]

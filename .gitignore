@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+mine/
+my-desk.html
+src/totals.json
+src/papers.json
+papers_seen.json

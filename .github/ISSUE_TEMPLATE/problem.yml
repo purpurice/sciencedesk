@@ -1,0 +1,15 @@
+name: Something is wrong
+description: A physics mistake, an unclear question, or a page that doesn't work
+labels: [problem]
+body:
+  - type: input
+    id: where
+    attributes: {label: "Where is it?", description: "The question id or the day and part, for example 2026-12-28, lesson part 3"}
+    validations: {required: true}
+  - type: textarea
+    id: what
+    attributes: {label: "What is wrong?"}
+    validations: {required: true}
+  - type: textarea
+    id: right
+    attributes: {label: "What should it say, and how do you know?", description: "A link or a short derivation helps most"}

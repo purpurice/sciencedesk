@@ -1,0 +1,11 @@
+name: Suggestion
+description: A lesson, question, animation or change you would like
+labels: [idea]
+body:
+  - type: textarea
+    id: idea
+    attributes: {label: "What would you like?"}
+    validations: {required: true}
+  - type: dropdown
+    id: help
+    attributes: {label: "Would you make it yourself?", options: ["Yes, with a branch and pull request", "No, I'm only suggesting it"]}

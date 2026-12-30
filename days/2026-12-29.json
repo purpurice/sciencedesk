@@ -1,0 +1,793 @@
+{
+ "date": "2026-12-29",
+ "area": "mechanics and waves",
+ "takeaway": "In a still, thick liquid, a tiny round bead twice as wide can settle four times as fast.",
+ "lesson": {
+  "id": "snow-globe",
+  "title": "Why does the last bit of snow take so long to fall?",
+  "topic": "Estimates and measurement",
+  "mins": 12,
+  "goal": "Predict which specks settle first in a snow globe. Then test whether the rule you used makes sense.",
+  "steps": [
+   {
+    "h": "Watch after the swirl dies down",
+    "blocks": [
+     {
+      "p": "Shake a snow globe and set it down. At first the specks follow currents. Wait until the liquid is quiet. Some specks are still on their way down when others have reached the bottom."
+     },
+     {
+      "p": "Imagine replacing the flakes with smooth, solid beads of the same material. Start two beads side by side at the same height, far apart and far from the glass. What advantage does the larger one have?"
+     },
+     {
+      "p": "Gravity pulls down. The liquid pushes up by the weight of the liquid displaced. This upward force is buoyancy. Write $\\rho_b$ for bead density and $\\rho_f$ for fluid density. The difference is $\\Delta\\rho=\\rho_b-\\rho_f$."
+     },
+     {
+      "eq": "F_{\\rm down}=\\Delta\\rho\\,gV,\\qquad V=\\tfrac43\\pi r^3"
+     },
+     {
+      "p": "Here r is radius, V is volume and g is gravitational acceleration. A denser bead sinks. A lighter one rises. If the densities match, a bead at rest stays put."
+     },
+     {
+      "for": "basic",
+      "title": "Imagine a bead made of the liquid",
+      "blocks": [
+       {
+        "p": "Mark out a ball of liquid in the still globe. The surrounding liquid holds it up. Replace that ball with a bead of the same volume. The upward push stays the same. Only the extra weight needs to be balanced as it sinks."
+       }
+      ]
+     },
+     {
+      "ask": "Double the radius. How much liquid does the bead displace?",
+      "options": [
+       "Eight times as much",
+       "Twice as much"
+      ],
+      "a": "Eight times as much",
+      "why": "All three dimensions double. That gives 2 × 2 × 2."
+     }
+    ]
+   },
+   {
+    "h": "How a moving bead can have zero net force",
+    "blocks": [
+     {
+      "p": "As the bead falls, the liquid resists its motion. This drag grows with speed. Eventually drag balances the weight left over after buoyancy. The bead keeps moving at a steady terminal speed."
+     },
+     {
+      "p": "For a rigid sphere moving slowly enough in a liquid of constant viscosity $\\eta$, Stokes’ law gives the drag. Viscosity measures resistance to shearing. Think of stirring syrup and then water."
+     },
+     {
+      "eq": "F_{\\rm drag}=6\\pi\\eta rv"
+     },
+     {
+      "p": "Here v is speed relative to the liquid. At the same speed a bead twice as wide feels twice the drag. It has eight times the downward force to balance. To balance that force it must move four times as fast."
+     },
+     {
+      "fig": "sim:stokes?r=2",
+      "cap": "Set the radius ratio to 2. Pause as the center of B reaches the line. A has traveled a quarter of that distance. Both start at terminal speed. The picture freezes briefly at the finish."
+     },
+     {
+      "for": "basic",
+      "title": "Keep track of the extra factor of four",
+      "blocks": [
+       {
+        "p": "Give the small bead one unit of downward force and one unit of drag. At that speed the big bead has eight units down and just two up. Multiplying its speed by four brings the upward drag to eight."
+       }
+      ]
+     },
+     {
+      "ask": "Once the bead reaches terminal speed, what becomes zero?",
+      "options": [
+       "Its velocity",
+       "Its acceleration"
+      ],
+      "a": "Its acceleration",
+      "why": "Equal and opposite forces leave the velocity unchanged."
+     }
+    ]
+   },
+   {
+    "h": "Put a time on the fall",
+    "blocks": [
+     {
+      "p": "Set the downward force equal to the drag. Cancel one radius and divide by the viscosity. For a sinking sphere the result is"
+     },
+     {
+      "eq": "v=\\frac{2\\Delta\\rho\\,g r^2}{9\\eta}"
+     },
+     {
+      "p": "Doubling viscosity halves the speed. For a fixed fall distance H the time is H divided by speed. Halving the radius makes the trip take four times as long."
+     },
+     {
+      "p": "Try a model globe. Take a radius of 0.10 mm, a density difference of 500 kg/m³ and a viscosity of 0.10 Pa·s. Use g = 9.81 m/s². Convert radius to meters before squaring it."
+     },
+     {
+      "eq": "v=\\frac{2(500)(9.81)(10^{-4})^2}{9(0.10)}\\ \\mathrm{m/s}"
+     },
+     {
+      "p": "That is 0.109 mm/s. Across 50 mm the trip takes about 459 s, nearly eight minutes. Double the radius and the same trip takes about 115 s."
+     },
+     {
+      "for": "deep",
+      "title": "Can you measure viscosity with a stopwatch?",
+      "blocks": [
+       {
+        "p": "Time the bead between marks a distance $H$ apart after its speed has settled. Substitute $v=H/t$ and solve for viscosity."
+       },
+       {
+        "eq": "\\eta=\\frac{2\\Delta\\rho\\,g r^2t}{9H}"
+       },
+       {
+        "p": "A radius reading 10% too high makes the inferred viscosity 1.10² = 1.21 times the true value. A time reading 10% too high raises it by 10% if everything else is exact."
+       }
+      ]
+     },
+     {
+      "ask": "You halve the radius and double the viscosity. How long does the same trip take?",
+      "options": [
+       "Eight times as long",
+       "Twice as long"
+      ],
+      "a": "Eight times as long",
+      "why": "The smaller radius costs a factor of four in time. The viscosity costs another factor of two."
+     }
+    ]
+   },
+   {
+    "h": "Check before trusting the square law",
+    "blocks": [
+     {
+      "p": "Fluid inertia matters when a bead pushes liquid aside fast enough. Compare inertia with viscous resistance using the Reynolds number. Use diameter 2r for the length here."
+     },
+     {
+      "eq": "{\\rm Re}=\\frac{\\rho_f v(2r)}{\\eta}"
+     },
+     {
+      "p": "Stokes’ law needs Re much smaller than one. With a fluid density of 1000 kg/m³, our small bead gives Re about 0.00022. That is comfortably small."
+     },
+     {
+      "p": "In the same liquid, doubling radius multiplies the predicted speed by four and the diameter by two. Re grows eightfold. A bead ten times larger gives a predicted Re a thousand times larger. Keep checking as you change size."
+     },
+     {
+      "for": "deep",
+      "title": "How big is too big?",
+      "blocks": [
+       {
+        "p": "Insert the predicted terminal speed into the Reynolds number. The extra radius from the diameter makes the power three."
+       },
+       {
+        "eq": "{\\rm Re}=\\frac{4\\rho_f\\Delta\\rho\\,g r^3}{9\\eta^2}"
+       },
+       {
+        "p": "Use 0.01 as a conservative target for this example. The radius can grow by a factor of $\\sqrt[3]{0.01/0.000218}\\approx3.58$. That gives a radius of about 0.36 mm. The cutoff is a choice. Nature has no sudden switch there."
+       }
+      ]
+     },
+     {
+      "p": "A real snow globe may have flat glitter that tumbles, beads close to walls or currents still flowing upward. Try comparing two equal stretches of the fall. Unequal times warn you that a single steady speed may be a poor description."
+     },
+     {
+      "ask": "The formula predicts Re = 20. Can you trust that prediction of speed?",
+      "options": [
+       "Yes, if the speed is steady",
+       "No, the slow-flow test failed"
+      ],
+      "a": "No, the slow-flow test failed",
+      "why": "Steady motion can occur even when fluid inertia matters."
+     }
+    ]
+   }
+  ],
+  "recap": [
+   "Buoyancy cancels the weight of the displaced liquid.",
+   "At terminal speed, drag balances the remaining weight.",
+   "In slow flow the driving force grows as radius cubed and drag at fixed speed grows as radius. Speed grows as radius squared.",
+   "Check that the Reynolds number is small and the specks really behave like isolated spheres."
+  ],
+  "quiz": [
+   {
+    "id": "float",
+    "step": 1,
+    "topic": "Estimates and measurement",
+    "q": "A bead floats motionless below the surface, away from the walls. The liquid is still. What does this tell you about the two densities?",
+    "ablocks": [
+     {
+      "p": "They are equal in this model. At zero speed the drag vanishes, so buoyancy must balance the entire weight."
+     }
+    ]
+   },
+   {
+    "id": "balance",
+    "step": 2,
+    "topic": "Estimates and measurement",
+    "q": "A heavy bead is sinking at terminal speed. Which force equals its weight?",
+    "ablocks": [
+     {
+      "p": "Drag and buoyancy together balance gravity."
+     }
+    ],
+    "instant": {
+     "type": "mc",
+     "answer": "b",
+     "options": [
+      {
+       "id": "a",
+       "label": "Drag alone",
+       "misconception": "The displaced liquid also pushes upward."
+      },
+      {
+       "id": "b",
+       "label": "Drag plus buoyancy"
+      },
+      {
+       "id": "c",
+       "label": "Buoyancy alone",
+       "misconception": "Then the upward drag would slow it down."
+      }
+     ]
+    }
+   },
+   {
+    "id": "ratio",
+    "step": 3,
+    "topic": "Estimates and measurement",
+    "q": "A bead takes 90 s to cross two marks. Another bead of the same material has three times the radius. Both obey Stokes’ law at terminal speed. How long does the second take?",
+    "ablocks": [
+     {
+      "p": "The speed rises by a factor of nine. The time falls to 90/9 = 10 s."
+     }
+    ],
+    "instant": {
+     "type": "mc",
+     "answer": "c",
+     "options": [
+      {
+       "id": "a",
+       "label": "30 s",
+       "misconception": "The radius enters twice."
+      },
+      {
+       "id": "b",
+       "label": "810 s",
+       "misconception": "The larger bead moves faster."
+      },
+      {
+       "id": "c",
+       "label": "10 s"
+      }
+     ]
+    }
+   },
+   {
+    "id": "valid",
+    "step": 4,
+    "topic": "Estimates and measurement",
+    "q": "A friend wants to use the same rule for a large ball falling in water. What would you check first?",
+    "ablocks": [
+     {
+      "p": "Estimate the Reynolds number using the predicted speed and the ball diameter. If it is not much smaller than one, the drag law needs another look. Check the distance from the walls too."
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "University Physics, 6.4 · Drag Force and Terminal Speed",
+    "url": "https://pressbooks.online.ucf.edu/osuniversityphysics/chapter/6-4-drag-force-and-terminal-speed/"
+   },
+   {
+    "title": "Viscous-Dominated Flows · Stokes’ Drag Law for Spheres",
+    "url": "https://eaglepubs.erau.edu/introductiontoaerospaceflightvehicles/chapter/viscous-dominated-flows/"
+   }
+  ]
+ },
+ "levels": [
+  {
+   "type": "mc",
+   "level": 1,
+   "q": "What sets the buoyant force on a fully submerged bead?",
+   "a": 1,
+   "options": [
+    {
+     "t": "The weight of the bead",
+     "no": "A hollow and a solid bead of the same outer size displace the same amount."
+    },
+    {
+     "t": "The weight of the displaced liquid"
+    },
+    {
+     "t": "The speed of the bead",
+     "no": "Speed affects drag."
+    }
+   ],
+   "why": "The surrounding pressure supports the weight of the liquid that used to be there.",
+   "hint": "Imagine replacing the bead with the same volume of liquid.",
+   "id": "d1229-1",
+   "topic": "lab"
+  },
+  {
+   "type": "mc",
+   "level": 1,
+   "q": "A sinking bead reaches a constant speed. What happens to the net force?",
+   "a": 0,
+   "options": [
+    {
+     "t": "It is zero"
+    },
+    {
+     "t": "It points down",
+     "no": "That would speed the bead up."
+    },
+    {
+     "t": "It points up",
+     "no": "That would slow the bead down."
+    }
+   ],
+   "why": "Constant velocity means zero acceleration. The forces balance.",
+   "hint": "Think of the change in velocity.",
+   "id": "d1229-2",
+   "topic": "lab"
+  },
+  {
+   "type": "number",
+   "level": 2,
+   "q": "In slow flow, double a sphere’s radius at the same speed. By what factor does its drag increase?",
+   "calc": "2",
+   "value": 2,
+   "unit": "",
+   "units": {},
+   "factor": 1.05,
+   "why": "The drag is proportional to radius when viscosity and speed stay fixed.",
+   "hint": "Read the power of r in Stokes’ law.",
+   "id": "d1229-3",
+   "topic": "lab"
+  },
+  {
+   "type": "number",
+   "level": 3,
+   "q": "A tiny sphere settles at 0.20 mm/s. What is the terminal speed of one with triple the radius in the same slow-flow regime? Keep the densities fixed.",
+   "calc": "0.2*3**2",
+   "value": 1.8,
+   "unit": "mm/s",
+   "units": {
+    "m/s": 1000
+   },
+   "factor": 1.05,
+   "why": "Tripling radius multiplies the speed by nine. That gives 1.8 mm/s.",
+   "hint": "Use the square of the radius ratio.",
+   "id": "d1229-4",
+   "topic": "lab"
+  },
+  {
+   "type": "number",
+   "level": 3,
+   "q": "A bead takes 24 s to settle a fixed distance. Double both its radius and the liquid viscosity. How long now? Keep the densities fixed and assume Stokes flow.",
+   "calc": "24*2/2**2",
+   "value": 12.0,
+   "unit": "s",
+   "units": {
+    "ms": 0.001
+   },
+   "factor": 1.05,
+   "why": "The speed changes by 4/2 = 2. The trip takes 12 s.",
+   "hint": "Time increases with viscosity and decreases with radius squared.",
+   "id": "d1229-5",
+   "topic": "lab"
+  },
+  {
+   "type": "mc",
+   "level": 3,
+   "q": "Two equally large beads settle in the same liquid of density 1000 kg/m³. The bead densities are 1100 and 1300 kg/m³. How do their terminal speeds compare in slow flow?",
+   "a": 2,
+   "options": [
+    {
+     "t": "Equal speeds",
+     "no": "Equal size gives equal drag at a given speed. Their weights differ."
+    },
+    {
+     "t": "The denser one goes 13/11 as fast",
+     "no": "Subtract the liquid density before taking the ratio."
+    },
+    {
+     "t": "The denser one goes three times as fast"
+    }
+   ],
+   "why": "The density differences are 100 and 300 kg/m³. Their ratio sets the speed ratio.",
+   "hint": "Account for the upward push of the liquid.",
+   "id": "d1229-6",
+   "topic": "lab"
+  },
+  {
+   "type": "number",
+   "level": 4,
+   "q": "A bead settles at Reynolds number 0.0004. Multiply its radius by five in the same liquid. Keeping bead density fixed, what Reynolds number does Stokes’ law predict?",
+   "calc": "0.0004*5**3",
+   "value": 0.05,
+   "unit": "",
+   "units": {},
+   "factor": 1.05,
+   "why": "The diameter grows fivefold and speed grows 25-fold. The product gives 0.05.",
+   "hint": "The Reynolds number contains both speed and diameter.",
+   "id": "d1229-7",
+   "topic": "lab"
+  },
+  {
+   "type": "number",
+   "level": 4,
+   "q": "You infer viscosity from the steady fall time between two marks using Stokes’ law. You enter the diameter in place of the radius. By what factor is the result too large?",
+   "calc": "2**2",
+   "value": 4.0,
+   "unit": "",
+   "units": {},
+   "factor": 1.05,
+   "why": "At fixed speed and densities, inferred viscosity scales as radius squared. Doubling that input gives four times the viscosity.",
+   "hint": "Rearrange the terminal speed formula to isolate viscosity.",
+   "id": "d1229-8",
+   "topic": "lab"
+  },
+  {
+   "type": "number",
+   "level": 5,
+   "q": "A bead falls at terminal speed with Re = 0.008. Its radius doubles. By what factor must viscosity increase to keep Re unchanged? Hold both densities fixed.",
+   "calc": "sqrt(2**3)",
+   "value": 2.828427,
+   "unit": "",
+   "units": {},
+   "factor": 1.05,
+   "why": "Speed scales as $r^2/\\eta$. Multiplying by diameter and dividing by viscosity gives $\\mathrm{Re}\\propto r^3/\\eta^2$. The viscosity factor is $\\sqrt{8}\\approx2.83$.",
+   "hint": "Viscosity affects the speed and also appears directly in the Reynolds number.",
+   "id": "d1229-9",
+   "topic": "lab"
+  }
+ ],
+ "quick": [
+  {
+   "topic": "Electricity and magnetism",
+   "q": "An ideal battery stays connected to a resistor. You double the resistance. What happens to the power?",
+   "a": "The battery holds voltage fixed. With $I=V/R$, power is $VI=V^2/R$. It halves.",
+   "instant": {
+    "type": "mc",
+    "answer": "c",
+    "options": [
+     {
+      "id": "a",
+      "label": "It doubles",
+      "misconception": "That would require fixed current."
+     },
+     {
+      "id": "b",
+      "label": "It stays the same",
+      "misconception": "The current falls."
+     },
+     {
+      "id": "c",
+      "label": "It halves"
+     }
+    ]
+   }
+  },
+  {
+   "topic": "Quantum mechanics",
+   "q": "A light beam keeps its color while its power doubles. What happens to the number of photons per second on average?",
+   "a": "Each photon carries $hf$. Fixed color keeps that energy fixed, so twice the power means twice as many photons per second.",
+   "instant": {
+    "type": "mc",
+    "answer": "a",
+    "options": [
+     {
+      "id": "a",
+      "label": "It doubles"
+     },
+     {
+      "id": "b",
+      "label": "It halves",
+      "misconception": "Each photon still costs the same energy."
+     },
+     {
+      "id": "c",
+      "label": "It stays fixed",
+      "misconception": "That would leave the power unchanged."
+     }
+    ]
+   }
+  },
+  {
+   "topic": "Thermodynamics",
+   "q": "In a three-dimensional crystal with linear sound waves, far below its Debye temperature, how does doubling temperature change their heat capacity?",
+   "a": "It rises eightfold. The accessible region in wavevector space has twice the radius and eight times the volume, so $C\\propto T^3$.",
+   "review": true
+  },
+  {
+   "topic": "Estimates and measurement",
+   "q": "A camera takes one picture every second. A wheel with a single painted dot makes exactly two turns each second. What motion do short exposures show?",
+   "a": "The dot appears still. It travels a whole number of turns between frames. Take pictures at a slightly different rate to reveal the motion."
+  },
+  {
+   "topic": "Waves",
+   "q": "A guitar string stays at the same tension. You press it against a fret, halving its vibrating length. What happens to the lowest frequency?",
+   "a": "The speed stays the same and the longest wavelength falls from $2L$ to $L$. The fundamental frequency doubles.",
+   "instant": {
+    "type": "mc",
+    "answer": "b",
+    "options": [
+     {
+      "id": "a",
+      "label": "It halves",
+      "misconception": "The shorter string fits a shorter wave."
+     },
+     {
+      "id": "b",
+      "label": "It doubles"
+     },
+     {
+      "id": "c",
+      "label": "It stays fixed",
+      "misconception": "The wave speed stays fixed. The wavelength changes."
+     }
+    ]
+   }
+  }
+ ],
+ "estimates": [
+  {
+   "type": "number",
+   "id": "globe",
+   "topic": "Estimates and measurement",
+   "q": "A bead settles 3 cm at a steady 0.25 mm/s. Estimate the time in seconds.",
+   "calc": "30/0.25",
+   "value": 120.0,
+   "unit": "s",
+   "units": [
+    {
+     "unit": "min",
+     "factor": 60
+    }
+   ],
+   "factor": 1.1,
+   "steps": [
+    {
+     "eq": "t=H/v"
+    },
+    {
+     "p": "Three centimeters is 30 mm. At a quarter of a millimeter per second the bead takes 120 s, or two minutes."
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "id": "moon",
+   "topic": "Estimates and measurement",
+   "q": "A light pulse makes a round trip to a distant reflector in 2.56 s. Estimate the one-way distance in kilometers. Assume vacuum.",
+   "calc": "c*2.56/2/1000",
+   "value": 383734.34624,
+   "unit": "km",
+   "units": [
+    {
+     "unit": "m",
+     "factor": 0.001
+    }
+   ],
+   "factor": 1.1,
+   "steps": [
+    {
+     "eq": "d=ct/2"
+    },
+    {
+     "p": "The one-way time is 1.28 s. Light travels about 300,000 km each second, giving about 384,000 km."
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "term": "Buoyancy",
+   "intuition": "The liquid pushes harder at the bottom of a bead than at the top.",
+   "def": "The upward force from the pressure of a fluid at rest equals the weight of displaced fluid.",
+   "eq": "F_b=\\rho_f g V"
+  },
+  {
+   "term": "Dynamic viscosity",
+   "intuition": "Sliding layers past each other at the same rate takes more force in syrup than in water.",
+   "def": "For a Newtonian fluid in simple shear, viscosity relates shear stress to the velocity gradient.",
+   "eq": "\\tau=\\eta\\,du/dy"
+  },
+  {
+   "term": "Terminal speed",
+   "intuition": "A steadily falling bead can still feel several forces.",
+   "def": "The speed reached when the opposing forces balance the driving force. The equation here is for a sinking sphere in Stokes flow.",
+   "eq": "v=2\\Delta\\rho\\,g r^2/(9\\eta)"
+  },
+  {
+   "term": "Reynolds number",
+   "intuition": "Small values mean viscosity dominates fluid inertia.",
+   "def": "A dimensionless comparison of inertial and viscous effects, using speed v and length D.",
+   "eq": "{\\rm Re}=\\rho_f vD/\\eta"
+  },
+  {
+   "term": "Node",
+   "intuition": "A tiny mark here stays still as the rest of a string moves.",
+   "def": "A point where the displacement of a standing wave stays zero at all times.",
+   "eq": "y(x_{\\rm node},t)=0"
+  }
+ ],
+ "question": {
+  "topic": "Standing waves",
+  "q": "Touch a vibrating string very lightly at its midpoint so that point must stay still. Which harmonics of the original string can keep ringing? What changes if you touch one third of the way along instead?",
+  "fig": "sim:string?n=2",
+  "figcap": "Orange points stay still. Step through the harmonics and look for a point at the touch location. The animation shows one mode at a time.",
+  "scales": "Try a string with a lowest frequency of 110 Hz. Treat the touch as damping modes that move at that point. Keep the full string length.",
+  "hints": [
+   "Both ends are fixed. How many half wavelengths fit?",
+   "For harmonic number n, the nodes divide the string into n equal pieces."
+  ],
+  "answer": [
+   [
+    "Fit a wave to the ends. ",
+    "For a string of length $L$, the allowed wavelengths obey $L=n\\lambda/2$. With wave speed $u$, the frequencies are $f_n=nu/(2L)$. The displacement is proportional to $\\sin(n\\pi x/L)$ times an oscillation in time."
+   ],
+   [
+    "Touch the middle. ",
+    "At $x=L/2$, a node requires $\\sin(n\\pi/2)=0$. Only even n survive. The lowest possible tone is twice 110 Hz, or 220 Hz."
+   ],
+   [
+    "Move to one third. ",
+    "Now $\\sin(n\\pi/3)=0$ requires a multiple of three. The lowest possible tone is 330 Hz. A mode must also have been excited to ring. A real fingertip has finite width and can damp even the favored modes."
+   ]
+  ],
+  "field": "Wind instruments also select standing waves. Check which quantity must have a node before transferring the string rule to air.",
+  "followups": [
+   "Which harmonics have nodes at both touch points?",
+   "What if the string was plucked exactly at the node of the tone you want?"
+  ]
+ },
+ "sections": [
+  {
+   "name": "What can we infer from a signal?",
+   "items": [
+    {
+     "field": "astronomy and space",
+     "url": "https://arxiv.org/abs/2612.41000",
+     "title": "The SpecCLIP Gaia DR4 Catalog I: Model Adaptation, Stellar Atmospheric Parameters, and Chemical Abundances",
+     "src": "Hongrui Gu et al. · Dec 24, 2026 · arXiv preprint",
+     "what": "The team used starlight split into colors to estimate properties of more than a billion stars. They checked the results against other surveys and stars in pairs and clusters.",
+     "why": "Stars born together give a useful check on whether the inferred chemical compositions agree.",
+     "tag": "useful"
+    },
+    {
+     "field": "quantum information and atoms",
+     "url": "https://arxiv.org/abs/2612.41202",
+     "title": "An ancilla-assisted framework for frequency-encoded quantum information processing",
+     "src": "Stéphane Vinet, Yujie Zhang and Thomas Jennewein · Dec 24, 2026 · arXiv preprint",
+     "what": "How do you compare the phases of different colors of light when your clock drifts? The authors propose sending a reference field that shares the signal’s phase changes.",
+     "why": "A shared disturbance can cancel in a comparison. Look for what must stay common to the two beams.",
+     "tag": "cool"
+    },
+    {
+     "field": "gravity and cosmology",
+     "url": "https://arxiv.org/abs/2612.41150",
+     "title": "Chemical or Mechanical: Cosmological Collider Trispectrum from a Hidden Resonance",
+     "src": "Yanjiao Ma, Yi Wang and Xingkai Zhang · Dec 23, 2026 · arXiv preprint",
+     "what": "In a model of the early universe, the authors find a resonance that can leave oscillations in a correlation among four fluctuations.",
+     "why": "Trace which oscillations survive in the calculation. Detecting them in sky data would be a separate step.",
+     "tag": "cool"
+    }
+   ]
+  },
+  {
+   "name": "How do we know we found every possibility?",
+   "items": [
+    {
+     "field": "particles and nuclei",
+     "url": "https://arxiv.org/abs/2612.41201",
+     "title": "Critical Points and Asymptotic Expansions of Feynman Integrals",
+     "src": "Pavel P. Novichkov · Dec 24, 2026 · arXiv preprint",
+     "what": "A particle calculation can draw contributions from very different scales. This paper proposes finding the relevant scales by grouping solutions of polynomial equations.",
+     "why": "The author checks examples against known expansions. Which cases would you try next?",
+     "tag": "useful"
+    },
+    {
+     "field": "statistical and nonlinear physics",
+     "url": "https://arxiv.org/abs/2612.41110",
+     "title": "Triangular-lattice Toom's rule and the phase transition where it loses bistability",
+     "src": "Chinmay Panchariya and David A. Huse · Dec 24, 2026 · arXiv preprint",
+     "what": "In a model of interacting spins, a patch can change shape much faster than it disappears. The authors study what happens as one of two stable states loses stability.",
+     "why": "A patch that has settled into a familiar shape may still be shrinking. Track its area as well.",
+     "tag": "cool"
+    },
+    {
+     "field": "mathematics",
+     "url": "https://arxiv.org/abs/2612.41155",
+     "title": "Distance 2-Range Realization by Trees",
+     "src": "Amotz Bar-Noy et al. · Dec 24, 2026 · arXiv preprint",
+     "what": "Imagine knowing each pairwise distance on a branching network to within two consecutive integer choices. The authors give a polynomial-time test for whether a tree can fit all those intervals.",
+     "why": "Try drawing a tree that satisfies three proposed distances. A choice for one pair can rule out choices for others.",
+     "tag": "cool"
+    }
+   ]
+  }
+ ],
+ "paper": {
+  "title": "First M87 Event Horizon Telescope Results. IV. Imaging the Central Supermassive Black Hole",
+  "url": "https://arxiv.org/abs/1906.11241",
+  "src": "Event Horizon Telescope Collaboration · 2019",
+  "why": "An image assembled from incomplete data can reflect choices made during reconstruction. The teams tested which features survived those choices.",
+  "abstract": "Four teams independently made images of the center of galaxy M87 from radio observations. A bright ring with an uneven glow persisted across methods and observing nights. The collaboration also tried its methods on simulated observations where it knew the original image.",
+  "guide": [
+   "Draw two rings with the same diameter but different bright patches. Decide which features you would compare before seeing the results.",
+   "Why did the teams work separately at first? Think of a mistake they could still share if they used the same data.",
+   "Find the tests with artificial data. Here the team can compare each reconstruction with a known image. What could they check with real data alone?",
+   "Compare the imaging paper with the interpretation below. Which steps require a model of gas around a black hole?"
+  ]
+ },
+ "reading": [
+  {
+   "title": "First M87 Event Horizon Telescope Results. I. The Shadow of the Supermassive Black Hole",
+   "url": "https://arxiv.org/abs/1906.11238",
+   "src": "Event Horizon Telescope Collaboration · 2019",
+   "why": "Separate the observed ring diameter from the mass inferred by comparing images with simulations."
+  },
+  {
+   "title": "First M87 Event Horizon Telescope Results. II. Array and Instrumentation",
+   "url": "https://arxiv.org/abs/1906.11239",
+   "src": "Event Horizon Telescope Collaboration · 2019",
+   "why": "Follow how telescopes on different continents keep time. Why does the distance between them set the finest angle they can resolve?"
+  }
+ ],
+ "field": {
+  "topic": "The case of the missing neutrinos",
+  "part": "Particle physics",
+  "story": [
+   "Neutrinos come in three familiar types, called flavors. A detector that counts just one flavor can see too few particles even when the total is right. How could you tell whether particles vanished or changed flavor?",
+   "In Japan, Super-Kamiokande counted neutrinos made in the atmosphere. The shortage of muon neutrinos depended on the direction they came from. Direction is a clue to distance traveled. Some cross much of Earth before arriving.",
+   "In Canada, the Sudbury Neutrino Observatory looked at a different source, the Sun. One reaction in heavy water counted all three active flavors. Another singled out electron neutrinos. The total agreed with solar models, and a substantial share arrived in other flavors."
+  ],
+  "timeline": [
+   [
+    "1998",
+    "The atmospheric deficit depends on direction."
+   ],
+   [
+    "2002",
+    "Solar neutrino counts reveal a non-electron component."
+   ]
+  ],
+  "groups": [
+   {
+    "who": "Super-Kamiokande",
+    "where": "Japan",
+    "role": "Compare directions",
+    "how": "Use the direction of arrival to compare short and long paths.",
+    "key": [
+     {
+      "title": "Evidence for oscillation of atmospheric neutrinos",
+      "url": "https://arxiv.org/abs/hep-ex/9807003",
+      "year": 1998
+     }
+    ]
+   },
+   {
+    "who": "Sudbury Neutrino Observatory",
+    "where": "Canada",
+    "role": "Compare reactions",
+    "how": "Use different reactions on deuterium to separate the electron contribution from the total.",
+    "key": [
+     {
+      "title": "Direct Evidence for Neutrino Flavor Transformation from Neutral-Current Interactions in the Sudbury Neutrino Observatory",
+      "url": "https://arxiv.org/abs/nucl-ex/0204008",
+      "year": 2002
+     }
+    ]
+   }
+  ],
+  "open": [
+   "How would you separate a change in the source rate from a change in flavor?",
+   "What would comparing neutrinos with antineutrinos reveal?"
+  ]
+ },
+ "summary": [
+  "A sinking bead at terminal speed has zero acceleration. Drag and buoyancy together balance its weight.",
+  "In Stokes flow, twice the radius gives four times the speed and eight times the Reynolds number.",
+  "A light touch on a string favors modes with a node there.",
+  "Try reconstructing a known image before trusting fine detail in an unknown one."
+ ]
+}

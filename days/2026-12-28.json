@@ -1,0 +1,1144 @@
+{
+ "date": "2026-12-28",
+ "area": "heat and statistics",
+ "takeaway": "Cool a crystal and its fastest vibrations fall quiet first. The slower ones set the heat capacity.",
+ "sections": [
+  {
+   "name": "Light and quantum devices",
+   "items": [
+    {
+     "tag": "useful",
+     "title": "How one trapped charge can disturb several qubits",
+     "src": "Zackary White et al. · Dec 24, 2026 · arXiv preprint",
+     "url": "https://arxiv.org/abs/2612.40163",
+     "what": "A silicon device model follows radiation-generated carriers and connects trapped charge to shifts of spin-qubit operating points. The calculation compares the affected area with the error-correcting capacity of a code patch.",
+     "why": "Draw a footprint across neighboring gates. Counting independent bad shots would lose the spatial correlation.",
+     "field": "quantum information and atoms"
+    },
+    {
+     "tag": "cool",
+     "title": "A quiet mechanical mode can leave a noisy emitter",
+     "src": "Christine Pepke Gunnarsson et al. · Dec 23, 2026 · arXiv preprint",
+     "url": "https://arxiv.org/abs/2612.40051",
+     "what": "The nanopost study examines thermomechanical decoherence of single photons even at cryogenic temperatures. Multiple modes contribute to distinguishability.",
+     "why": "Before optimizing a resonance, ask how much of the total optical dephasing it accounts for.",
+     "field": "optics and photonics"
+    },
+    {
+     "tag": "big",
+     "title": "Turning down a microwave tone by more than 25 dB",
+     "src": "Logan Howe et al. · Dec 23, 2026 · arXiv preprint",
+     "url": "https://arxiv.org/abs/2612.39872",
+     "what": "A phase-sensitive NbTiN traveling-wave amplifier experiment reports local coherent-probe deamplification above 25 dB and over 10 dB across continuous mode-separation bands.",
+     "why": "Separate the coherent tone from its noise ellipse. What noise calibration would you need before quoting squeezing below vacuum?",
+     "field": "electrical engineering"
+    }
+   ]
+  },
+  {
+   "name": "Reading the sky",
+   "items": [
+    {
+     "tag": "cool",
+     "title": "Where does interstellar nitric oxide live?",
+     "src": "Yijia Liu et al. · Dec 24, 2026 · arXiv preprint",
+     "url": "https://arxiv.org/abs/2612.40559",
+     "what": "A nine-region survey with the IRAM 30 m telescope compares NO near 150 GHz with SiO and a dense-gas tracer, using both maps and line profiles.",
+     "why": "Two clouds can overlap on the sky. Velocity-resolved profiles give a second way to test the association.",
+     "field": "astronomy and space"
+    },
+    {
+     "tag": "big",
+     "title": "A second spectral window on DESI quasars",
+     "src": "Qiaoya Wu et al. · Dec 24, 2026 · arXiv preprint",
+     "url": "https://arxiv.org/abs/2612.40201",
+     "what": "Roman commissioning spectra cover 715 quasars from 1.0 to 1.9 micrometers. Quality and emission-line cuts leave 446 for analysis.",
+     "why": "Ask which redshifts put a strong line in the window before interpreting the selected population.",
+     "field": "astronomy and space"
+    }
+   ]
+  },
+  {
+   "name": "Learning from data",
+   "items": [
+    {
+     "tag": "useful",
+     "title": "Recover an equation without storing the movie",
+     "src": "Kyuwon Lee and Alireza Doostan · Dec 23, 2026 · arXiv preprint",
+     "url": "https://arxiv.org/abs/2612.39832",
+     "what": "A streaming weak-form method identifies PDE terms from high-resolution data. The authors report more reliable term recovery than an online comparator under similar memory limits.",
+     "why": "Try a diffusion movie with known dynamics. Grade recovery of the Laplacian separately from next-frame prediction.",
+     "field": "computer science and AI"
+    },
+    {
+     "tag": "cool",
+     "title": "Would a second committee pick the same papers?",
+     "src": "Rylan Schaeffer · Nov 25, 2026 · arXiv preprint",
+     "url": "https://arxiv.org/abs/2612.39915",
+     "what": "A peer-review model calibrated on two NeurIPS experiments distinguishes tiers by how the number of slots scales with submissions. It predicts different reproducibility for acceptance and top awards.",
+     "why": "Compare fixed award counts with fixed acceptance fractions. The extrapolation depends on how the selection rule scales.",
+     "field": "computer science and AI"
+    }
+   ]
+  }
+ ],
+ "paper": {
+  "title": "Observation of a new boson at a mass of 125 GeV with the CMS experiment at the LHC",
+  "url": "https://arxiv.org/abs/1207.7235",
+  "src": "CMS Collaboration · 2012",
+  "why": "Imagine trying to hear one note in a noisy room. A sharper frequency measurement puts more of that note in a narrow interval. A sharper mass measurement helps in much the same way.",
+  "abstract": "CMS looked for a new particle using five ways it could decay. The clearest excesses came in the two channels that could locate its mass most precisely. Together those channels gave a mass near 125 GeV in units where the speed of light is one.",
+  "guide": [
+   "Start with the two-photon events. The detector sees the photons. The mass of their parent has to be reconstructed.",
+   "Sketch a narrow peak on a smooth background. Now spread the same extra events across a wider range of masses. Which peak would you notice first?",
+   "Find the observed and expected significances. The first describes the data. The second describes how strong a signal the model led the team to expect.",
+   "Compare with ATLAS below. Ask what both experiments could say in 2012 and which properties still needed measuring."
+  ]
+ },
+ "field": {
+  "topic": "How a chirp became a sky alert",
+  "part": "Gravitational waves",
+  "story": [
+   "In September 2015 two detectors picked up a ripple that swept from 35 to 250 cycles per second. Its rising pitch matched the last orbits of two black holes. The detectors recorded a changing strain, a tiny fractional change in length. The masses came from comparing that trace with predicted waves.",
+   "In August 2017 another chirp pointed to a pair of neutron stars. Space telescopes caught a short burst of gamma rays about 1.7 seconds after the merger. Now there were two clocks to compare, and two ways to locate the source.",
+   "Try drawing two timelines. Leave a gap between the merger and the launch of the light. Even if light and gravity travel equally fast, that gap will still show up at Earth."
+  ],
+  "timeline": [
+   [
+    "2015",
+    "Two LIGO detectors record the black hole signal."
+   ],
+   [
+    "2017",
+    "A neutron star signal and a burst of gamma rays reach Earth."
+   ]
+  ],
+  "groups": [
+   {
+    "who": "LIGO and Virgo",
+    "where": "Ground-based observatories",
+    "role": "Measure strain",
+    "how": "Compare the changing pitch and amplitude with merger models.",
+    "key": [
+     {
+      "title": "Observation of Gravitational Waves from a Binary Black Hole Merger",
+      "url": "https://arxiv.org/abs/1602.03837",
+      "year": 2016
+     }
+    ]
+   },
+   {
+    "who": "LIGO, Virgo, Fermi and INTEGRAL",
+    "where": "Ground and space",
+    "role": "Compare arrival times",
+    "how": "Check how well the sky positions and times agree before linking the events.",
+    "key": [
+     {
+      "title": "Gravitational Waves and Gamma-rays from a Binary Neutron Star Merger: GW170817 and GRB 170817A",
+      "url": "https://arxiv.org/abs/1710.05834",
+      "year": 2017
+     }
+    ]
+   }
+  ],
+  "open": [
+   "How long after a merger can the gamma rays escape?",
+   "What would a larger sample of delays tell us about the sources?"
+  ]
+ },
+ "reading": [
+  {
+   "title": "Observation of a new particle in the search for the Standard Model Higgs boson with the ATLAS detector at the LHC",
+   "url": "https://arxiv.org/abs/1207.7214",
+   "src": "ATLAS Collaboration · 2012",
+   "why": "Look for the two-photon and four-lepton signals. Compare the mass and its uncertainties with the independent CMS result."
+  },
+  {
+   "title": "A reliability score for Gaia DR4 asteroid rotation periods: period doubling and scanning-law aliases",
+   "url": "https://arxiv.org/abs/2612.40184",
+   "src": "Sehaj Hitesh Chawla · Dec 24, 2026 · arXiv preprint",
+   "mins": 5,
+   "why": "Use asteroid period doubling as a worked example of an ambiguous inverse problem."
+  },
+  {
+   "title": "A Four Martian Years Climatology of the Vertical Properties of Martian Water Ice Clouds with TGO/ACS MIR",
+   "url": "https://arxiv.org/abs/2612.40733",
+   "src": "Stcherbinine Aurélien et al. · Dec 24, 2026 · arXiv preprint",
+   "mins": 6,
+   "why": "Follow the sunlight through the edge of the Martian atmosphere. Which cloud heights stood out during the global dust storm?"
+  }
+ ],
+ "lesson": {
+  "id": "crystal-heat-modes",
+  "topic": "Statistical mechanics",
+  "title": "Why a cold crystal stops storing heat",
+  "mins": 15,
+  "goal": "By the end you can count the vibrations of a crystal, say what a density of states is, and explain why the heat capacity from sound-like vibrations falls as T² in 2D and T³ in 3D.",
+  "steps": [
+   {
+    "h": "Vibrations take energy in packets",
+    "blocks": [
+     {
+      "p": "Atoms in a crystal are joined by bonds that act like springs. Push one and a wave of motion runs through. Each possible wave pattern is called a mode, and each mode swings at its own angular frequency $\\omega$, like one note of a guitar string."
+     },
+     {
+      "p": "A mode can't take any amount of energy. It takes whole packets of size"
+     },
+     {
+      "eq": "\\text{one packet}=\\hbar\\omega"
+     },
+     {
+      "ul": [
+       "$\\hbar$: the reduced Planck constant.",
+       "$\\omega$: the angular frequency, $2\\pi$ times the number of swings per second. Fast modes need big packets."
+      ]
+     },
+     {
+      "p": "Warmth offers each mode an energy of about $k_BT$, where $k_B$ is Boltzmann's constant."
+     },
+     {
+      "fig": "figs/2026-12-28-ladders.png",
+      "cap": "Each rung is one more packet. The same kT climbs several rungs on the left. On the right even the first rung is rarely reached."
+     },
+     {
+      "p": "Example: a mode with 1 THz (a trillion swings per second) has a packet worth $\\hbar\\omega/k_B=48$ K. At room temperature it is easily excited. At 4 K it almost never is."
+     },
+     {
+      "for": "basic",
+      "title": "What does a packet worth 48 K mean?",
+      "blocks": [
+       {
+        "p": "Dividing an energy by $k_B$ puts it on a temperature scale. At 4 K this packet costs $48/4=12$ times the thermal energy scale. At 300 K it costs just $48/300=0.16$ times that scale. The packet stays the same size as you cool the crystal."
+       }
+      ]
+     },
+     {
+      "ask": "You cool a crystal. Which vibrations stop taking part first?",
+      "options": [
+       "The fast ones",
+       "The slow ones",
+       "All at the same temperature"
+      ],
+      "a": "The fast ones",
+      "why": "Fast modes need the biggest packets, so they are the first that kT can no longer pay for. We say they freeze out."
+     }
+    ]
+   },
+   {
+    "h": "Heat capacity of one vibration",
+    "blocks": [
+     {
+      "p": "Heat capacity is how much the stored energy $U$ rises per degree of warming. It is the slope of $U$ against $T$, not $U$ itself."
+     },
+     {
+      "eq": "C=\\frac{dU}{dT}"
+     },
+     {
+      "p": "At a fixed temperature each rung is less likely than the one below it. The ratio is $e^{-x}$, where $x=\\hbar\\omega/(k_BT)$. Warming the crystal makes the higher rungs more likely relative to the ground state. Averaging over all rungs gives the stored energy"
+     },
+     {
+      "eq": "U=\\frac{\\hbar\\omega}{e^{x}-1}"
+     },
+     {
+      "p": "and its slope against $T$ is"
+     },
+     {
+      "eq": "C_{\\text{mode}}=k_B\\,\\frac{x^2e^{x}}{(e^{x}-1)^2}"
+     },
+     {
+      "ul": [
+       "Hot, $x\\ll1$: this becomes $k_B$. The energy keeps growing as $k_BT$, and its slope is constant.",
+       "Cold, $x\\gg1$: this becomes $k_B\\,x^2e^{-x}$, almost nothing. The mode is frozen."
+      ]
+     },
+     {
+      "p": "Some values: $x=1$ gives $0.92\\,k_B$, $x=3$ gives $0.50\\,k_B$, $x=10$ gives $0.0045\\,k_B$. So a mode is half awake when its packet is about three times $k_BT$."
+     },
+     {
+      "for": "basic",
+      "title": "Read a slope as a heat bill",
+      "blocks": [
+       {
+        "p": "Imagine a solid held at fixed volume. Warming it from 20 K to 22 K adds 6 joules to its energy. The average heat capacity over that interval is $6/2=3$ joules per kelvin. A straight energy graph means each extra degree costs the same."
+       }
+      ]
+     },
+     {
+      "for": "deep",
+      "title": "Sum the rungs and take the derivative",
+      "blocks": [
+       {
+        "p": "Measure energy from the ground state. Write $r=e^{-x}$. The weights of the rungs are $1,r,r^2,\\ldots$ and sum to $Z=1/(1-r)$. Differentiating brings down the rung number."
+       },
+       {
+        "eq": "\\langle n\\rangle=\\frac{r}{Z}\\frac{dZ}{dr}=\\frac{r}{1-r}=\\frac{1}{e^x-1}"
+       },
+       {
+        "p": "Multiply by $\\hbar\\omega$ to get $U$. At fixed frequency, $dx/dT=-x/T$. The two minus signs cancel."
+       },
+       {
+        "eq": "C=\\hbar\\omega\\frac{e^x}{(e^x-1)^2}\\frac{x}{T}"
+       },
+       {
+        "p": "The omitted zero-point energy $\\hbar\\omega/2$ is constant here, so its slope is zero."
+       }
+      ]
+     },
+     {
+      "ask": "At very high temperature, what does the heat capacity of a mode do?",
+      "options": [
+       "It drops to zero, because the mode is already full",
+       "It levels off at one Boltzmann constant",
+       "It keeps growing with T"
+      ],
+      "a": "It levels off at one Boltzmann constant",
+      "why": "A mode is never full: there is always another rung. The energy grows in a straight line with T, and the slope of a straight line is constant."
+     }
+    ]
+   },
+   {
+    "h": "Count the vibrations",
+    "blocks": [
+     {
+      "p": "Now take a whole 2D crystal, a square sheet with side $L$ and area $A=L^2$. A wave is labelled by its wavevector $k$: it points along the wave, and its length is $2\\pi$ divided by the wavelength."
+     },
+     {
+      "p": "The wave has to fit in the sheet, so only certain values are allowed. They form a grid of dots with spacing $2\\pi/L$ in each direction. One dot is one mode, and each owns an area $(2\\pi/L)^2$ of the grid."
+     },
+     {
+      "p": "How many modes have a wavevector shorter than $k$? Draw a circle of radius $k$ and count the dots: area of the circle divided by area per dot."
+     },
+     {
+      "eq": "N(k)=\\frac{\\pi k^2}{(2\\pi/L)^2}=\\frac{A\\,k^2}{4\\pi}"
+     },
+     {
+      "p": "For sound-like waves $\\omega=vk$, with $v$ the speed of sound. Then $N(\\omega)=A\\omega^2/4\\pi v^2$."
+     },
+     {
+      "p": "Example: a sheet of 1 µm by 1 µm with $v=5$ km/s. Below 1 THz, $k=2\\pi\\times10^{12}/5000=1.26\\times10^{9}$ per meter, so $N\\approx126{,}000$ modes for each direction of motion."
+     },
+     {
+      "for": "deep",
+      "title": "Does the choice of edges change the count?",
+      "blocks": [
+       {
+        "p": "The grid above repeats the sheet periodically. Instead, pin the edges of a square scalar wave model. A standing wave fits an integer number of half wavelengths along each side, so $k_x=m\\pi/L$ and $k_y=n\\pi/L$ with positive integers $m,n$."
+       },
+       {
+        "p": "The grid is four times as dense, but only the positive quadrant counts. For $kL\\gg1$ the leading count is the same."
+       },
+       {
+        "eq": "N(k)\\approx\\frac{\\pi k^2/4}{(\\pi/L)^2}=\\frac{Ak^2}{4\\pi}"
+       }
+      ]
+     },
+     {
+      "ask": "You double the frequency limit in a 2D sheet. How many more modes fit below it?",
+      "options": [
+       "Twice as many",
+       "Four times as many",
+       "Eight times as many"
+      ],
+      "a": "Four times as many",
+      "why": "The circle's radius doubles, so its area, and the number of dots inside, goes up four times. In 3D it would be a sphere and eight times."
+     }
+    ]
+   },
+   {
+    "h": "Density of states: how crowded each frequency is",
+    "blocks": [
+     {
+      "p": "The density of states $g(\\omega)$ answers: how many modes lie in a thin slice of frequency, per unit of frequency? Picture the ring between two circles that nearly touch. Count its dots and divide by the thickness in $\\omega$."
+     },
+     {
+      "p": "Counting inside a circle and then asking how fast the count grows is a derivative:"
+     },
+     {
+      "eq": "g(\\omega)=\\frac{dN}{d\\omega}=\\frac{A\\,\\omega}{2\\pi v^2}"
+     },
+     {
+      "ul": [
+       "$dN/d\\omega$: extra modes per extra frequency. You differentiate the count. You don't divide it by the area of the circle.",
+       "$\\omega$ on top: bigger rings are longer, so they hold more dots.",
+       "$v^2$ below: in a stiff crystal with fast sound, the same frequency means a smaller circle and fewer modes."
+      ]
+     },
+     {
+      "p": "The modes don't go on forever. A sheet of $N_a$ atoms has exactly $N_a$ modes for each direction of motion. The frequency where the count reaches $N_a$ is the Debye frequency $\\omega_D$, and it sets a temperature:"
+     },
+     {
+      "eq": "\\omega_D=v\\sqrt{\\frac{4\\pi N_a}{A}},\\qquad \\Theta=\\frac{\\hbar\\omega_D}{k_B}"
+     },
+     {
+      "p": "Example: $v=5$ km/s and 20 atoms per square nanometer give $\\omega_D=7.9\\times10^{13}$ per second, so $\\Theta\\approx600$ K."
+     },
+     {
+      "ask": "In 3D the count inside a sphere goes as the cube of the frequency. How does the density of states go?",
+      "options": [
+       "As the frequency squared",
+       "As the frequency cubed",
+       "It is constant"
+      ],
+      "a": "As the frequency squared",
+      "why": "Differentiate a cube and you get a square. That is the surface of the sphere: the shell holds dots in proportion to its area."
+     }
+    ]
+   },
+   {
+    "h": "Put it together: T² in 2D, T³ in 3D",
+    "blocks": [
+     {
+      "p": "The heat capacity adds up every mode, each with its share from part 2."
+     },
+     {
+      "fig": "sim:modes",
+      "cap": "Pause it and move T/Θ. Red dots are awake, gray ones frozen. Follow the dashed curve and see where it stops working."
+     },
+     {
+      "p": "When it is cold, only dots near the middle are awake: those with $\\hbar\\omega$ up to a few $k_BT$. The radius of that disc grows in step with $T$, so the number of awake modes grows as $T^2$. Each gives about $k_B$. For one direction of motion, the low-temperature limit of the sum is"
+     },
+     {
+      "eq": "C\\approx14.4\\,N_ak_B\\left(\\frac{T}{\\Theta}\\right)^2\\qquad(T\\ll\\Theta)"
+     },
+     {
+      "ul": [
+       "$(T/\\Theta)^2$: the share of the disc that is awake.",
+       "$14.4$: larger than 1 because modes beyond $\\hbar\\omega=k_BT$ are still partly awake. It is $12\\,\\zeta(3)$, with $\\zeta(3)=1.202$ from the integral."
+      ]
+     },
+     {
+      "p": "In 3D the disc is a ball. Its volume grows as $T^3$, and so does the heat capacity. The power is the number of dimensions, as long as $\\omega=vk$. A free sheet such as graphene also has floppy bending waves with $\\omega\\propto k^2$, and those alone would give $C\\propto T$."
+     },
+     {
+      "p": "Example: $\\Theta=600$ K at 30 K means $T/\\Theta=0.05$. The heat capacity is $14.4\\times0.0025=3.6\\%$ of its classical value."
+     },
+     {
+      "for": "basic",
+      "title": "A circle with a fuzzy edge",
+      "blocks": [
+       {
+        "p": "Take the blue radius as one unit. A circle with three times the radius covers nine times the area. The ring between them holds about eight times as many dots as the inner circle. Even at the outer edge each mode still gives about half its hot value."
+       }
+      ]
+     },
+     {
+      "for": "deep",
+      "title": "Where does 14.4 come from?",
+      "blocks": [
+       {
+        "p": "For one linear branch, $g(\\omega)=2N_a\\omega/\\omega_D^2$. Integrate $gC_{\\text{mode}}$ and switch to $x=\\hbar\\omega/(k_BT)$."
+       },
+       {
+        "eq": "\\frac{C}{N_a k_B}=2\\left(\\frac{T}{\\Theta}\\right)^2\\int_0^{\\Theta/T}\\frac{x^3 e^x}{(e^x-1)^2}\\,dx"
+       },
+       {
+        "p": "At low temperature the upper limit can go to infinity because the tail falls exponentially. Expand $e^x/(e^x-1)^2=\\sum_{n=1}^{\\infty}n e^{-nx}$. Each term integrates to $6/n^3$ after including $x^3$. The outside factor of two gives $12\\sum_{n=1}^{\\infty}n^{-3}\\approx14.4$."
+       }
+      ]
+     },
+     {
+      "ask": "At T = 0.2 Θ only 4% of the modes sit inside the blue circle, yet the heat capacity is 45% of classical. Why?",
+      "options": [
+       "Modes well beyond the circle are still partly awake",
+       "The formula breaks below the Debye temperature",
+       "The middle modes give more than one Boltzmann constant each"
+      ],
+      "a": "Modes well beyond the circle are still partly awake",
+      "why": "The circle marks where the packet equals kT. Part 2 showed a mode still gives half its share when the packet is three times kT, and there are many more dots out there. At 0.2 Θ the cold formula itself is already off: it would give 58%."
+     }
+    ]
+   },
+   {
+    "h": "Hot limit, and a real pair of crystals",
+    "blocks": [
+     {
+      "p": "When $T$ is well above $\\Theta$, every mode is awake and gives $k_B$. Three directions of motion per atom in 3D give the classical value, known as the Dulong-Petit law:"
+     },
+     {
+      "eq": "C\\to3N_ak_B"
+     },
+     {
+      "p": "The Debye temperature tells you what counts as cold. Lead is soft and heavy, with $\\Theta\\approx105$ K. Diamond is stiff and light, with $\\Theta\\approx2230$ K."
+     },
+     {
+      "p": "At 300 K the 3D Debye formula puts lead at 99% of $3N_ak_B$ and diamond at only 17%. For lead a warm room is hot. For diamond it is deep cold."
+     },
+     {
+      "p": "Check it: stiffness raises the frequencies, bigger packets freeze out sooner, and diamond needs more warmth to wake up. Everything follows from comparing $\\hbar\\omega$ with $k_BT$."
+     },
+     {
+      "p": "What the model leaves out: real waves bend away from $\\omega=vk$ at short wavelengths. In a metal the electrons add a part that grows as $T$. It is small when warm, but at a few kelvin it can beat the $T^3$ of the vibrations."
+     }
+    ]
+   }
+  ],
+  "recap": [
+   "A vibration takes energy in packets of ħω. If kT is much smaller, it is frozen.",
+   "Heat capacity is the slope of energy against temperature. Hot, each mode gives one Boltzmann constant.",
+   "Allowed waves form a grid of dots in k-space. Count dots in a circle, then differentiate to get the density of states.",
+   "Cold crystals: awake sound waves fill a disc or ball with radius proportional to T, so their heat capacity goes as T² in 2D and T³ in 3D.",
+   "The Debye temperature says what counts as cold: about 105 K for lead, 2230 K for diamond."
+  ],
+  "quiz": [
+   {
+    "id": "packet",
+    "step": 1,
+    "topic": "Statistical mechanics",
+    "q": "A mode has $\\hbar\\omega/k_B=48$ K. Is it awake at 300 K? At 4 K?",
+    "ablocks": [
+     {
+      "p": "At 300 K the packet is $48/300=0.16$ of $k_BT$: fully awake. At 4 K it is 12 times $k_BT$, so the mode is frozen."
+     }
+    ]
+   },
+   {
+    "id": "hotmode",
+    "step": 2,
+    "topic": "Statistical mechanics",
+    "q": "What does the heat capacity of a single vibration approach when it is very hot?",
+    "ablocks": [
+     {
+      "p": "It approaches $k_B$. The energy grows as $k_BT$, a straight line, and its slope is $k_B$."
+     }
+    ],
+    "instant": {
+     "type": "mc",
+     "answer": "b",
+     "options": [
+      {
+       "id": "a",
+       "label": "Zero",
+       "misconception": "That mixes up a full state with a constant slope. There is always another rung."
+      },
+      {
+       "id": "b",
+       "label": "One Boltzmann constant"
+      },
+      {
+       "id": "c",
+       "label": "It grows without limit",
+       "misconception": "The energy does. Its slope is constant."
+      }
+     ]
+    }
+   },
+   {
+    "id": "count",
+    "step": 3,
+    "topic": "Condensed matter",
+    "q": "A 2D sheet has 1000 modes below some frequency. How many lie below three times that frequency, if $\\omega=vk$?",
+    "ablocks": [
+     {
+      "p": "The radius in k-space triples, so the area goes up $3^2=9$ times: 9000 modes."
+     }
+    ]
+   },
+   {
+    "id": "dos",
+    "step": 4,
+    "topic": "Condensed matter",
+    "q": "How do you get from the count $N(\\omega)$ to the density of states, and what does it look like in 2D and 3D for sound waves?",
+    "ablocks": [
+     {
+      "p": "Differentiate: $g=dN/d\\omega$, the number of modes per unit of frequency. In 2D $N\\propto\\omega^2$, so $g\\propto\\omega$. In 3D $N\\propto\\omega^3$, so $g\\propto\\omega^2$."
+     }
+    ]
+   },
+   {
+    "id": "cool",
+    "step": 5,
+    "topic": "Statistical mechanics",
+    "q": "A 3D insulating crystal is far below its Debye temperature. You halve the temperature. What happens to the heat capacity?",
+    "ablocks": [
+     {
+      "p": "It falls to one eighth. Awake modes fill a ball with radius proportional to $T$, so $C\\propto T^3$ and $(1/2)^3=1/8$."
+     }
+    ],
+    "instant": {
+     "type": "mc",
+     "answer": "c",
+     "options": [
+      {
+       "id": "a",
+       "label": "It halves",
+       "misconception": "That would be one dimension: awake modes on a line."
+      },
+      {
+       "id": "b",
+       "label": "It falls to one quarter",
+       "misconception": "That is the 2D answer: a disc, not a ball."
+      },
+      {
+       "id": "c",
+       "label": "It falls to one eighth"
+      }
+     ]
+    }
+   },
+   {
+    "id": "diamond",
+    "step": 6,
+    "topic": "Condensed matter",
+    "q": "At room temperature diamond stores much less heat per atom than lead. Why?",
+    "ablocks": [
+     {
+      "p": "Diamond is stiff and light, so its vibrations are fast and their packets large: $\\Theta\\approx2230$ K, far above 300 K. Most modes are frozen. Lead has $\\Theta\\approx105$ K, so all of its modes are awake and it reaches $3k_B$ per atom."
+     }
+    ]
+   },
+   {
+    "id": "minute",
+    "step": 6,
+    "topic": "Condensed matter",
+    "q": "Explain in a minute: why does the heat capacity of an insulating crystal go as $T^3$ at low temperature?",
+    "ablocks": [
+     {
+      "p": "A strong answer says four things. Vibrations take energy in packets $\\hbar\\omega$, so only modes with $\\hbar\\omega$ up to a few $k_BT$ take part."
+     },
+     {
+      "p": "At low temperature those are long sound waves with $\\omega=vk$, so they fill a ball in k-space with radius proportional to $T$. Allowed waves are evenly spaced there, so their number grows as $T^3$."
+     },
+     {
+      "p": "Each awake mode gives about $k_B$, so $C\\propto T^3$. Check: in 2D the ball is a disc and it is $T^2$, and well above the Debye temperature it levels off at $3N_ak_B$."
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "David Tong, Lectures on Statistical Physics, part 3 (phonons and the Debye model)",
+    "url": "https://davidtong.org/pdfs/teaching/statistical-physics/statphys3.pdf"
+   },
+   {
+    "title": "Debye model (table of Debye temperatures)",
+    "url": "https://en.wikipedia.org/wiki/Debye_model"
+   }
+  ]
+ },
+ "quick": [
+  {
+   "topic": "Thermodynamics",
+   "q": "During slow reversible compression in contact with a bath, the volume halves. What is the entropy change of gas plus bath?",
+   "ablocks": [
+    {
+     "h": "Where it comes from"
+    },
+    {
+     "eq": "\\Delta S_g=Nk_B\\ln(V_f/V_i),\\qquad\\Delta S_b=-\\Delta S_g"
+    },
+    {
+     "ul": [
+      "At constant temperature the ideal gas pressure varies inversely with volume. Integrating reversible heat divided by temperature gives the logarithm.",
+      "The final to initial volume ratio is one half, so each of the $N$ particles loses entropy of $k_B\\ln 2$. The bath receives the expelled heat at the same temperature."
+     ]
+    },
+    {
+     "p": "Check it. Total entropy change vanishes. Friction would produce positive entropy."
+    },
+    {
+     "fig": "sim:piston?V=0.5&bath=1",
+     "cap": "Keep the bath on and reduce volume. Compare heat leaving with work entering."
+    }
+   ],
+   "instant": {
+    "type": "mc",
+    "answer": "b",
+    "options": [
+     {
+      "id": "a",
+      "label": "Negative",
+      "misconception": "This counts only the gas."
+     },
+     {
+      "id": "b",
+      "label": "Zero"
+     },
+     {
+      "id": "c",
+      "label": "Positive",
+      "misconception": "Reversible heat transfer produces no net entropy."
+     }
+    ]
+   },
+   "qfig": "figs/2026-12-28-piston.png",
+   "qfigcap": "Gas and reservoir together form the entropy accounting boundary."
+  },
+  {
+   "topic": "Statistical mechanics",
+   "q": "A tiny island exchanges electrons with a reservoir. Only empty and singly occupied states are allowed, with two spin choices. At level energy equal to chemical potential, how often is it occupied?",
+   "ablocks": [
+    {
+     "h": "Where it comes from"
+    },
+    {
+     "eq": "P_1=\\frac{2e^{-(E-\\mu)/k_BT}}{1+2e^{-(E-\\mu)/k_BT}}"
+    },
+    {
+     "ul": [
+      "The empty state has weight one. Adding an electron costs energy $E$ less reservoir chemical work $\\mu$. The negative exponent suppresses positive costs relative to thermal energy.",
+      "Two spin choices double the occupied weight. Divide by all three weights to normalize."
+     ]
+    },
+    {
+     "p": "Check it. At zero cost the probability is two thirds. Far above the reservoir it tends to zero."
+    }
+   ],
+   "instant": {
+    "type": "mc",
+    "answer": "b",
+    "options": [
+     {
+      "id": "a",
+      "label": "One half",
+      "misconception": "That counts just one occupied microstate."
+     },
+     {
+      "id": "b",
+      "label": "Two thirds"
+     },
+     {
+      "id": "c",
+      "label": "One",
+      "misconception": "Double occupancy is forbidden but the empty state remains."
+     }
+    ]
+   }
+  },
+  {
+   "topic": "Quantum mechanics",
+   "q": "Keep energy and barrier geometry fixed. If the mass everywhere quadruples, what happens to the amplitude decay length inside the barrier?",
+   "ablocks": [
+    {
+     "h": "Where it comes from"
+    },
+    {
+     "eq": "\\xi=\\frac{\\hbar}{\\sqrt{2m(V_0-E)}}"
+    },
+    {
+     "ul": [
+      "The stationary wave equation gives positive curvature proportional to the energy deficit $V_0-E$ times mass $m$. Its decaying solution loses a factor of $e$ over length $\\xi$.",
+      "The square root converts curvature to inverse length. Planck's reduced constant supplies the quantum scale."
+     ]
+    },
+    {
+     "p": "Check it. The length halves. At threshold the exponential scale diverges and the interior solution becomes linear."
+    },
+    {
+     "fig": "sim:tunnel?L=2&E=0.2&m=1",
+     "cap": "Increase the mass below barrier height and compare penetration. A finite barrier also contains a growing exponential."
+    }
+   ],
+   "qfig": "figs/2026-12-28-barrier.png",
+   "qfigcap": "Compare two particles incident on the same barrier."
+  },
+  {
+   "topic": "Electromagnetism",
+   "q": "Disconnect the pictured battery before the slab moves. When insertion doubles capacitance, what fraction of the initial stored energy remains?",
+   "ablocks": [
+    {
+     "h": "Where it comes from"
+    },
+    {
+     "eq": "U=\\frac{Q^2}{2C}"
+    },
+    {
+     "ul": [
+      "Isolation fixes free charge $Q$. Charging from zero integrates the rising voltage over added charge, producing the half.",
+      "Larger capacitance $C$ lowers voltage for the same charge. Released energy can do mechanical work."
+     ]
+    },
+    {
+     "p": "Check it. Half remains. Extracting the dielectric requires work."
+    },
+    {
+     "fig": "sim:dielectric?x=0.3&batt=0",
+     "cap": "Turn the battery off and increase overlap. Follow voltage at fixed charge."
+    }
+   ],
+   "qfig": "figs/2026-12-28-capacitor.png",
+   "qfigcap": "Start with this connection, then open the circuit."
+  },
+  {
+   "topic": "Condensed matter",
+   "q": "A clean spin-degenerate 2D parabolic pocket splits into two equivalent valleys at fixed total density and mass. How does the Fermi radius of each circular pocket change?",
+   "ablocks": [
+    {
+     "h": "Where it comes from"
+    },
+    {
+     "eq": "n=\\frac{g_s g_v k_F^2}{4\\pi}"
+    },
+    {
+     "ul": [
+      "A disk has area $\\pi k_F^2$. Divide by $(2\\pi)^2$ per state per unit real area and multiply by spin and valley counts $g_s,g_v$.",
+      "Twice as many valleys share the same density $n$. Each disk has half the original area."
+     ]
+    },
+    {
+     "p": "Check it. The radius falls to $1/\\sqrt{2}$ of its initial value. Four valleys would halve it."
+    }
+   ]
+  },
+  {
+   "topic": "Waves",
+   "q": "Two equal in-phase point sources radiate in air. At a distant microphone the path difference is half a wavelength. What happens to intensity if one source is switched off?",
+   "ablocks": [
+    {
+     "h": "Where it comes from"
+    },
+    {
+     "eq": "I\\propto |A+A e^{i\\phi}|^2"
+    },
+    {
+     "ul": [
+      "Equal received amplitudes $A$ add before squaring. Path difference divided by wavelength times $2\\pi$ gives phase $\\phi$.",
+      "At phase $\\pi$ the second pressure cancels the first. Removing it restores single-source intensity."
+     ]
+    },
+    {
+     "p": "Check it. The microphone gets louder. At equal paths removing one would instead cut intensity to one quarter."
+    }
+   ]
+  },
+  {
+   "topic": "Statistical mechanics",
+   "q": "Replace every atom in a 3D insulating harmonic crystal by an isotope four times heavier, keeping springs fixed. How does the heat-capacity crossover move and why?",
+   "ablocks": [
+    {
+     "h": "Where it comes from"
+    },
+    {
+     "eq": "\\omega\\propto\\sqrt{K/M},\\qquad T_* \\sim \\hbar\\omega/k_B"
+    },
+    {
+     "ul": [
+      "Spring stiffness $K$ restores motion while inertia $M$ resists it. All frequencies halve, including the acoustic cutoff.",
+      "The quantum cost $\\hbar\\omega$ competes with thermal energy. High-frequency vibrations freeze out first on cooling. Zero-point energy has no temperature derivative."
+     ]
+    },
+    {
+     "p": "Check it. The crossover temperature halves. At high temperature all three modes per atom contribute $k_B$ each. At low temperature only long acoustic waves contribute appreciably."
+    }
+   ],
+   "review": true
+  },
+  {
+   "topic": "Condensed matter",
+   "q": "Two electrons occupy distinct overlapping orthogonal orbitals. Ignoring orbital relaxation, which spin sector has lower repulsive Coulomb energy and what happens when overlap disappears?",
+   "ablocks": [
+    {
+     "h": "Where it comes from"
+    },
+    {
+     "eq": "E_S=J+K,\\qquad E_T=J-K"
+    },
+    {
+     "ul": [
+      "Direct repulsion $J$ is common. Exchange $K$ comes from interference between assignments of particles to orbitals and is nonnegative for bare Coulomb repulsion.",
+      "A symmetric triplet spin state requires antisymmetric space, suppressing coincidence and subtracting exchange. Singlet space is symmetric."
+     ]
+    },
+    {
+     "p": "Check it. The triplet wins by twice the exchange integral for nonzero exchange. Disjoint orbitals remove that splitting even though direct repulsion survives."
+    }
+   ],
+   "review": true
+  }
+ ],
+ "question": {
+  "topic": "Pulse scattering at a junction of two strings",
+  "q": "A small upward Gaussian pulse travels right on a taut string into a massless join. The right string has four times the mass per length and the same tension. Predict the reflected sign. Find both outgoing heights, widths and energy fractions. Could a taller transmitted pulse ever conserve energy?",
+  "fig": "figs/2026-12-28-join.png",
+  "figcap": "Numbers compare linear densities. Both strings extend far beyond the picture.",
+  "hints": [
+   "A single junction has one height and negligible mass. What does that require of the vertical forces?",
+   "Match time histories at the join. A left-going wave reverses the sign connecting its slope to its vertical velocity."
+  ],
+  "scales": "Try 100 N tension and 10 g per meter on the left. An incident feature lasting 10 ms occupies one meter. Use a peak height of 1 mm to keep slopes small.",
+  "answer": [
+   [
+    "How fast does each piece move?",
+    "Vertical tension imbalance on a short element supplies its acceleration. Dividing by element length gives $$\\mu y_{tt}=F y_{xx},\\qquad v=\\sqrt{F/\\mu}.$$ Here $\\mu$ is mass per length and $F$ is positive tension. Curvature toward the axis accelerates a crest downward. A traveling shape turns two time derivatives into two spatial derivatives times speed squared. The speeds are 100 and 50 m/s. The same temporal width therefore occupies half the distance on the right. The reflection keeps the original width."
+   ],
+   [
+    "Match the join",
+    "Write the incident height history as $f(t-x/v_1)$, reflection as $r f(t+x/v_1)$ and transmission as $t_a f(t-x/v_2)$. The common height and equal slopes at the join give $$1+r=t_a,\\qquad (1-r)/v_1=t_a/v_2.$$ The slopes match because equal tensions pull in opposite directions with no junction inertia. The reflected derivative changes sign because its argument increases with position. Solving gives $$r=\\frac{v_2-v_1}{v_2+v_1}=-\\frac13,\\qquad t_a=1+r=\\frac23.$$ The heavier side resists motion so the reflected pulse points down. Watch the narrower transmitted crest in the animation. It uses a unit Gaussian with exponent minus five times squared retarded time in scaled units.",
+    "figs/2026-12-28-pulse.gif"
+   ],
+   [
+    "Count energy, including the width",
+    "Power flowing right is transverse force times vertical velocity. For an isolated right-going wave $$P=-F y_x y_t=(F/v)y_t^2.$$ The negative sign comes from the left segment pulling back along the tangent. A left-going wave carries negative flux. The positive impedance $Z=F/v$ weights squared velocity. Integrating over identical durations gives outgoing energy fractions $$R=r^2=1/9,\\qquad T=(Z_2/Z_1)t_a^2=8/9.$$ The right impedance doubles. The sum is one. Reverse incidence and the transmitted amplitude becomes four thirds while the impedance ratio halves, still giving eight ninths. Equal strings would transmit everything."
+   ]
+  ],
+  "field": "Think of a pulse reaching the end of a cable. At a join between two cables you must match both voltage and current, just as the strings must match height and balance force.",
+  "followups": [
+   "Take the infinite-density limit. Which boundary and reflected sign emerge?",
+   "Give the join a bead of mass M. What replaces slope continuity and why might the pulse distort?",
+   "For a monochromatic wave, how could an intermediate quarter-wave segment eliminate reflection?"
+  ]
+ },
+ "estimates": [
+  {
+   "type": "number",
+   "id": "echo",
+   "topic": "Estimates and measurement",
+   "q": "You hear an echo 0.60 s after a clap. Sound travels at 340 m/s. How far away is the reflecting wall?",
+   "calc": "340*0.60/2",
+   "value": 102.0,
+   "unit": "m",
+   "units": [
+    {
+     "unit": "cm",
+     "factor": 0.01
+    },
+    {
+     "unit": "km",
+     "factor": 1000
+    }
+   ],
+   "factor": 1.1,
+   "steps": [
+    {
+     "eq": "d=vt/2"
+    },
+    {
+     "p": "Sound travels 204 m on the round trip. Half of that takes it to the wall, about 102 m."
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "id": "pendulum",
+   "topic": "Estimates and measurement",
+   "q": "A swing acts like a one-meter pendulum. Estimate the time for a full swing back and forth at small angles.",
+   "calc": "2*pi*sqrt(1/g)",
+   "value": 2.006067,
+   "unit": "s",
+   "units": [
+    {
+     "unit": "ms",
+     "factor": 0.001
+    }
+   ],
+   "factor": 1.1,
+   "steps": [
+    {
+     "eq": "T=2\\pi\\sqrt{L/g}"
+    },
+    {
+     "p": "For small angles the restoring acceleration along the arc is $-g/L$ times the displacement. The angular frequency is $\\sqrt{g/L}$. With $g=9.81$ m/s² a full cycle takes about 2.01 s."
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "term": "Heat capacity at fixed volume",
+   "intuition": "A steep rise in energy with temperature means a large heat capacity.",
+   "def": "The energy added per degree of warming at fixed volume and particle number.",
+   "eq": "C_V=(\\partial U/\\partial T)_{V,N}"
+  },
+  {
+   "term": "Frequency",
+   "intuition": "Count how many crests pass a marker in one second.",
+   "def": "The number of cycles per unit time. One hertz is one cycle per second.",
+   "eq": "f=1/T_{\\rm period}"
+  },
+  {
+   "term": "Density of states",
+   "intuition": "Count the notes in a narrow frequency range and divide by its width.",
+   "def": "Here, the number of vibration modes per unit angular frequency.",
+   "eq": "g(\\omega)=dN/d\\omega"
+  },
+  {
+   "term": "Strain",
+   "intuition": "Stretch a short string and a long one by the same distance. The shorter string has the larger strain.",
+   "def": "Axial strain is the change in length divided by the original length.",
+   "eq": "\\epsilon=\\Delta L/L_0"
+  },
+  {
+   "term": "Mechanical wave impedance",
+   "intuition": "Tension $F$ converts slope to force. Dividing by wave speed $v$ converts velocity to slope. A heavier string moves more slowly and presents more impedance at equal tension.",
+   "eq": "Z=F/v=\\sqrt{F\\mu}",
+   "def": "Magnitude of the transverse force to velocity ratio for a traveling string wave."
+  },
+  {
+   "term": "Grand potential",
+   "intuition": "Start with internal energy $U$. Subtract the heat credit for entropy $S$ at temperature $T$ and chemical work for $N$ particles at chemical potential $\\mu$. At zero chemical potential this reduces to Helmholtz free energy.",
+   "eq": "\\Omega=U-TS-\\mu N",
+   "def": "Thermodynamic potential minimized at fixed reservoir temperature, chemical potential and volume."
+  }
+ ],
+ "summary": [
+  "In a 3D insulating crystal the awake sound waves fill a ball in k-space with radius proportional to T, so the heat capacity from vibrations goes as T cubed.",
+  "A higher temperature makes it easier to excite a vibration of fixed frequency.",
+  "A narrow mass peak can stand out against a broad background.",
+  "The delay between two signals can include time spent waiting for the source to emit the second one.",
+  "Quadrupling isotope mass halves harmonic frequencies and the thermal crossover scale.",
+  "A transmitted pulse can grow taller while carrying less energy when the receiving impedance drops."
+ ],
+ "levels": [
+  {
+   "id": "d1228-1",
+   "topic": "thermo",
+   "level": 1,
+   "type": "mc",
+   "q": "Vibration A swings twice as fast as vibration B. How do their energy packets compare?",
+   "options": [
+    {
+     "t": "They are the same",
+     "no": "The size of a packet depends on the frequency."
+    },
+    {
+     "t": "A's packet is twice as large"
+    },
+    {
+     "t": "A's packet is half as large",
+     "no": "Fast vibrations need big packets."
+    }
+   ],
+   "a": 1,
+   "why": "One packet is $\\hbar\\omega$. Twice the frequency, twice the packet. That is why fast vibrations freeze first.",
+   "hint": "The packet is proportional to the frequency."
+  },
+  {
+   "id": "d1228-2",
+   "topic": "thermo",
+   "level": 2,
+   "type": "number",
+   "q": "A vibration has a packet worth 50 K. At 300 K, how many times larger is the thermal energy than the packet?",
+   "calc": "300/50",
+   "value": 6.0,
+   "unit": "",
+   "units": {},
+   "factor": 1.08,
+   "why": "$k_BT$ over the packet is $300/50=6$. The vibration is fully awake.",
+   "hint": "Compare the two temperatures."
+  },
+  {
+   "id": "d1228-3",
+   "topic": "thermo",
+   "level": 2,
+   "type": "mc",
+   "q": "What does the heat capacity of a crystal tell you?",
+   "options": [
+    {
+     "t": "How much energy it holds in total",
+     "no": "It is the slope of the energy against temperature, not the energy itself."
+    },
+    {
+     "t": "How much extra energy it takes up per degree of warming"
+    },
+    {
+     "t": "How fast heat travels through it",
+     "no": "That is the thermal conductivity."
+    }
+   ],
+   "a": 1,
+   "why": "$C=dU/dT$. A crystal can hold a lot of energy and still have a flat slope.",
+   "hint": "It is a slope."
+  },
+  {
+   "id": "d1228-4",
+   "topic": "thermo",
+   "level": 3,
+   "type": "number",
+   "q": "A 2D crystal is far below its Debye temperature, and all its vibrations are sound-like (frequency proportional to wave number). You cool it from 20 K to 10 K. By what factor does its heat capacity from vibrations drop?",
+   "calc": "2**2",
+   "value": 4.0,
+   "unit": "",
+   "units": {},
+   "factor": 1.02,
+   "why": "In 2D the number of awake sound-like modes grows as $T^2$. Half the temperature leaves a quarter: a factor 4.",
+   "hint": "The power is the number of dimensions."
+  },
+  {
+   "id": "d1228-5",
+   "topic": "thermo",
+   "level": 3,
+   "type": "number",
+   "q": "A 2D sheet with only sound-like vibrations has a Debye temperature of 400 K. What percentage of its classical heat capacity does it have at 10 K?",
+   "calc": "14.4*(10/400)**2*100",
+   "value": 0.9,
+   "unit": "%",
+   "units": {},
+   "factor": 1.08,
+   "why": "$14.4\\,(T/\\Theta)^2=14.4\\times(0.025)^2=0.009$, which is 0.9%.",
+   "hint": "Use 14.4 times the square of T over the Debye temperature."
+  },
+  {
+   "id": "d1228-6",
+   "topic": "condensed",
+   "level": 3,
+   "type": "mc",
+   "q": "You replace all atoms of a crystal with a heavier isotope. The bonds stay the same. What happens to the Debye temperature?",
+   "options": [
+    {
+     "t": "It stays the same",
+     "no": "The bonds are the same, but the mass also sets the frequency."
+    },
+    {
+     "t": "It goes up",
+     "no": "Heavier atoms on the same springs swing more slowly."
+    },
+    {
+     "t": "It goes down"
+    }
+   ],
+   "a": 2,
+   "why": "Frequencies go as $\\sqrt{K/m}$. Heavier atoms give lower frequencies, smaller packets and a lower Debye temperature.",
+   "hint": "How does a mass on a spring change when the mass grows?"
+  },
+  {
+   "id": "d1228-7",
+   "topic": "thermo",
+   "level": 4,
+   "type": "number",
+   "q": "A long chain of atoms vibrates only along its length. It is far below its Debye temperature. You halve the temperature. By what factor does the heat capacity drop?",
+   "calc": "2**1",
+   "value": 2.0,
+   "unit": "",
+   "units": {},
+   "factor": 1.02,
+   "why": "In 1D the awake modes fill a line whose length grows as $T$. So $C\\propto T$, and half the temperature gives half the heat capacity.",
+   "hint": "Count the awake modes on a line."
+  },
+  {
+   "id": "d1228-8",
+   "topic": "thermo",
+   "level": 5,
+   "type": "number",
+   "q": "For a cold 3D crystal, the heat capacity over its classical value is about 77.9 times the cube of T over the Debye temperature. At what temperature do the vibrations of lead (105 K) fall to 1%, in K? Leave out the electrons.",
+   "calc": "105*(0.01/77.9)**(1/3)",
+   "value": 5.297,
+   "unit": "K",
+   "units": {},
+   "factor": 1.08,
+   "why": "$T=\\Theta\\left(\\frac{0.01}{77.9}\\right)^{1/3}=105\\times0.0504\\approx5.3$ K. The formula holds here because $T$ is far below $\\Theta$.",
+   "hint": "Solve for T and take a cube root."
+  },
+  {
+   "id": "d1228-9",
+   "topic": "condensed",
+   "level": 4,
+   "type": "mc",
+   "q": "At a few kelvin a metal has $C=\\gamma T+\\beta T^3$. You plot $C/T$ against $T^2$ and get a straight line. What is the value where it meets the axis at zero?",
+   "options": [
+    {
+     "t": "The Debye temperature",
+     "no": "You get that from the slope, not the intercept."
+    },
+    {
+     "t": "The vibrations' part, $\\beta$",
+     "no": "That is the slope of the line."
+    },
+    {
+     "t": "The electrons' part, $\\gamma$"
+    }
+   ],
+   "a": 2,
+   "why": "$C/T=\\gamma+\\beta T^2$. The intercept is the electrons, the slope is the lattice. This plot is the usual way to separate them.",
+   "hint": "Divide the formula by T."
+  }
+ ]
+}
