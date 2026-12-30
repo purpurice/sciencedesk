@@ -291,13 +291,20 @@ async function flush(){
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden')flush()});
 const testing=()=>DESK.answers?'':' This is a test version, so nothing is sent yet.';
 const setShare=yes=>{deskSave('profile','about',{...profile(),share:yes});if(yes)flush();else{A.write(OUT,[]);A.write(SENDING,null)}};
+/* ---------- anonymous visits: only on the website itself, never in a copy, a private desk or a downloaded file ---------- */
+const COUNTED=!!(DESK.visits&&DESK.web&&location.href.startsWith(DESK.web));
+function countVisit(){
+ if(!COUNTED||navigator.webdriver||document.visibilityState==='prerender')return;
+ const i=new Image();i.referrerPolicy='no-referrer'; /* no script from outside, no cookie, no page details */
+ i.src=`${DESK.visits}/count?p=%2F&t=Science%20desk&r=${encodeURIComponent(document.referrer.split(/[?#]/)[0])}&rnd=${Math.random().toString(36).slice(2,8)}`;
+}
 function renderMine(){
  const host=$('desk-mine'),asked=profile().share!==undefined,n=Object.values(records).filter(v=>v.kind==='bank').length;
  host.innerHTML=(SHARING&&!asked&&n>=3?`<div class="askshare"><p><b>Help make the questions better?</b> Share which questions you got right or wrong, so everyone can compare. No name, no account, none of your written answers.${testing()}</p><div class="btns"><button class="solid" data-share="1">Yes, share</button><button data-share="0">No thanks</button></div></div>`:'')+
-  (DESK.topics?'<p class="pnote">Written for you by your own AI. It can be wrong, so check what matters to you.</p>':`<p><button type="button" class="linkb" data-feedback="">Send feedback</button>${DESK.repo?` · <a href="${esc(DESK.repo)}" target="_blank" rel="noopener">Suggest or edit on GitHub</a>`:''}</p><p class="pnote">Written by AI and checked by AI against the linked sources. If something looks wrong, please say so.</p>`);
+  (DESK.topics?'<p class="pnote">Written for you by your own AI. It can be wrong, so check what matters to you.</p>':`<p><button type="button" class="linkb" data-feedback="">Send feedback</button>${DESK.repo?` · <a href="${esc(DESK.repo)}" target="_blank" rel="noopener">Suggest or edit on GitHub</a>`:''}</p><p class="pnote">Written by AI and checked by AI against the linked sources. If something looks wrong, please say so.${COUNTED?' Visits are counted anonymously, without cookies.':''}</p>`);
  if(DESK.topics)$('desk-what').textContent='Your own science desk: a short lesson with animations, then quizzes at your level.';
 }
-function setupMine(){$('desk-mine').addEventListener('click',e=>{const b=e.target.closest('[data-share]');if(b){setShare(b.dataset.share==='1');renderMine()}});renderMine()}
+function setupMine(){$('desk-mine').addEventListener('click',e=>{const b=e.target.closest('[data-share]');if(b){setShare(b.dataset.share==='1');renderMine()}});renderMine();countVisit()}
 const dialog=html=>{const d=document.createElement('dialog');d.className='dlg';d.innerHTML=html;document.body.append(d);d.addEventListener('close',()=>d.remove());d.showModal();return d};
 document.addEventListener('click',e=>{const b=e.target.closest('[data-feedback]');if(!b)return;const about=b.dataset.feedback;
  if(!SHARING){ /* the page can't receive anything yet, so the reader sends it */
