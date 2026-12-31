@@ -1,0 +1,868 @@
+{
+ "date": "2026-12-30",
+ "area": "electricity and magnetism",
+ "takeaway": "Before you ask which way something moves, ask what is held fixed: the charge or the voltage.",
+ "lesson": {
+  "id": "capacitor-pulls-slab",
+  "topic": "Electricity and magnetism",
+  "title": "Why does a capacitor pull a sheet of plastic inside?",
+  "mins": 14,
+  "goal": "By the end you can say what an insulator does between two charged plates, and find the direction of the force from energy.",
+  "steps": [
+   {
+    "h": "Two plates that hold charge",
+    "blocks": [
+     {
+      "p": "Take two metal plates with a small gap. Move some electrons from one to the other. One plate is now positive, the other negative. They attract, but the gap keeps them apart. This is a capacitor."
+     },
+     {
+      "eq": "Q=CV"
+     },
+     {
+      "p": "$Q$ is the charge on the positive plate and $V$ the voltage between the plates. The capacitance $C$ says how much charge one volt can hold there."
+     },
+     {
+      "eq": "C=\\frac{\\varepsilon_0A}{d}"
+     },
+     {
+      "p": "A larger area $A$ gives the charge more room. A smaller gap $d$ brings opposite charges closer, which makes them easier to hold. The constant $\\varepsilon_0$ is $8.85\\times10^{-12}$ F/m."
+     },
+     {
+      "p": "Example: plates of 10 cm by 10 cm, 1 mm apart, have about 89 pF. At 100 V they hold about 9 nC."
+     },
+     {
+      "for": "basic",
+      "title": "Picture a bucket",
+      "blocks": [
+       {
+        "p": "Think of water in a bucket. The charge is the amount of water, the voltage is its height, and the capacitance is the width of the bucket. A wide bucket takes a lot of water before the level rises."
+       }
+      ]
+     },
+     {
+      "ask": "You pull the plates twice as far apart. What happens to the capacitance?",
+      "options": [
+       "It halves",
+       "It doubles",
+       "It stays the same"
+      ],
+      "a": "It halves",
+      "why": "The gap is in the denominator. Opposite charges that are farther apart hold each other less well."
+     }
+    ]
+   },
+   {
+    "h": "What the plastic does",
+    "blocks": [
+     {
+      "p": "Plastic doesn't conduct. Its electrons can't leave their molecules, but they can shift a little. Between the plates each molecule gets a slightly negative side facing the positive plate."
+     },
+     {
+      "p": "Inside the plastic the shifted charges of neighbors cancel. At its two surfaces they don't. These surface charges point their own field against the field of the plates, so the field inside gets weaker."
+     },
+     {
+      "p": "How much weaker is a property of the material, the dielectric constant $\\kappa$. If the charge on the plates is fixed and plastic fills the gap, field and voltage drop by a factor $\\kappa$. The same charge at a lower voltage means a larger capacitance:"
+     },
+     {
+      "eq": "C=\\kappa\\,\\frac{\\varepsilon_0A}{d}"
+     },
+     {
+      "for": "basic",
+      "title": "Why do only the surfaces count?",
+      "blocks": [
+       {
+        "p": "Imagine rows of people who all lean a little to the left. In the middle, every gap left by one person is filled by the next. Only at the two ends of the row does something change."
+       }
+      ]
+     },
+     {
+      "for": "deep",
+      "title": "How large is the surface charge?",
+      "blocks": [
+       {
+        "p": "With charge density $\\sigma$ on the plate, the field in the plastic is $\\sigma/(\\kappa\\varepsilon_0)$. That field belongs to a net charge density $\\sigma/\\kappa$. So the plastic's surface must carry the rest, with opposite sign:"
+       },
+       {
+        "eq": "\\sigma_b=\\sigma\\left(1-\\frac1\\kappa\\right)"
+       },
+       {
+        "p": "For $\\kappa=4$ this is three quarters. For a metal slab, $\\kappa\\to\\infty$, everything is canceled and the field inside is zero."
+       }
+      ]
+     },
+     {
+      "ask": "The plates are charged and disconnected. You fill the gap with plastic. What happens to the voltage?",
+      "options": [
+       "It rises",
+       "It drops",
+       "It stays the same"
+      ],
+      "a": "It drops",
+      "why": "The charge can't leave, and the plastic weakens the field. Voltage is field times distance."
+     }
+    ]
+   },
+   {
+    "h": "The pull at the edge",
+    "blocks": [
+     {
+      "p": "Now slide the plastic only partway in. Which way does it want to go? Energy gives the answer. The energy stored in the field of a capacitor is"
+     },
+     {
+      "eq": "U=\\frac{Q^2}{2C}"
+     },
+     {
+      "p": "Disconnected plates keep their charge. More plastic between them means a larger $C$, so less energy. Things move toward lower energy when nothing else supplies any. The plastic gets pulled in."
+     },
+     {
+      "fig": "sim:dielectric?x=0.3&batt=0",
+      "cap": "The plates are disconnected. Slide the plastic in and watch: the field loses energy, and the same amount does work on the slab."
+     },
+     {
+      "p": "What does the pulling? At the edge of the plates the field bulges outward. It is uneven there, and it pulls the shifted charges in the plastic toward the stronger field, inside."
+     },
+     {
+      "for": "basic",
+      "title": "Compare it with a ball",
+      "blocks": [
+       {
+        "p": "A ball on a hill rolls down because its energy is lower there. You don't need to know every force from the ground. In the same way, the energy tells you the direction for the plastic."
+       }
+      ]
+     },
+     {
+      "ask": "The plates stay disconnected and the slab slides in. What happens to the energy in the field?",
+      "options": [
+       "It falls",
+       "It rises",
+       "It stays the same"
+      ],
+      "a": "It falls",
+      "why": "The charge is fixed and the capacitance grows. The missing energy went into pulling the slab."
+     }
+    ]
+   },
+   {
+    "h": "With a battery the books look different",
+    "blocks": [
+     {
+      "p": "Connect a battery. Now the voltage is fixed. Write the energy with $V$ instead of $Q$:"
+     },
+     {
+      "eq": "U=\\tfrac12CV^2"
+     },
+     {
+      "p": "With more plastic, $C$ grows and this energy grows too. Does the force turn around? No. The molecules at the edge see the same kind of field as before. We forgot the battery."
+     },
+     {
+      "p": "To keep the voltage, the battery pushes extra charge $\\Delta Q=V\\,\\Delta C$ onto the plates. This costs it"
+     },
+     {
+      "eq": "W=V\\,\\Delta Q=V^2\\,\\Delta C"
+     },
+     {
+      "p": "The field takes only half of that. The other half pulls the slab. So the slab is pulled in again."
+     },
+     {
+      "fig": "sim:dielectric?x=0.3&batt=1",
+      "cap": "Now with the battery. It pays twice: half goes into the field, half into the pull on the slab."
+     },
+     {
+      "for": "deep",
+      "title": "How strong is the pull?",
+      "blocks": [
+       {
+        "p": "Let the slab be as wide as the plates, width $w$, and pushed in by $x$. Each extra bit of $x$ adds the capacitance $(\\kappa-1)\\varepsilon_0w/d$ per length. The work on the slab is half of $V^2\\Delta C$, so"
+       },
+       {
+        "eq": "F=\\frac{(\\kappa-1)\\,\\varepsilon_0\\,w\\,V^2}{2d}"
+       },
+       {
+        "p": "At 1000 V, with $w=10$ cm, $d=1$ mm and $\\kappa=4$, this is about 1.3 mN, the weight of a tenth of a gram. It doesn't depend on $x$, as long as the edge is far from both ends of the plates."
+       }
+      ]
+     },
+     {
+      "ask": "A battery holds the voltage while the slab slides in. Who pays for the pull?",
+      "options": [
+       "The field loses energy",
+       "The battery",
+       "Nobody, energy is not conserved here"
+      ],
+      "a": "The battery",
+      "why": "The field even gains energy. The battery delivers twice that gain, and the second half does the pulling."
+     }
+    ]
+   }
+  ],
+  "recap": [
+   "Capacitance says how much charge one volt can hold.",
+   "An insulator weakens the field because its molecules shift their charges a little.",
+   "A slab is pulled into a charged capacitor, with or without a battery.",
+   "With a battery, count its work too. Half goes into the field and half into the pull."
+  ],
+  "quiz": [
+   {
+    "id": "plates",
+    "step": 1,
+    "topic": "Electricity and magnetism",
+    "q": "Two plates hold 6 nC at 30 V. What is their capacitance in pF?",
+    "ablocks": [
+     {
+      "eq": "C=\\frac QV=\\frac{6\\times10^{-9}}{30}=200\\ \\text{pF}"
+     }
+    ],
+    "instant": {
+     "type": "number",
+     "value": 200,
+     "unit": "pF",
+     "units": [
+      {
+       "unit": "nF",
+       "factor": 1000
+      }
+     ],
+     "factor": 1.05
+    }
+   },
+   {
+    "id": "filled",
+    "step": 2,
+    "topic": "Electricity and magnetism",
+    "q": "Disconnected plates show 120 V. You fill the gap with a material with κ = 3. What voltage remains?",
+    "ablocks": [
+     {
+      "p": "The charge is fixed and the capacitance triples. The voltage falls to 40 V."
+     }
+    ],
+    "instant": {
+     "type": "mc",
+     "answer": "b",
+     "options": [
+      {
+       "id": "a",
+       "label": "120 V",
+       "misconception": "That would need a battery that holds the voltage."
+      },
+      {
+       "id": "b",
+       "label": "40 V"
+      },
+      {
+       "id": "c",
+       "label": "360 V",
+       "misconception": "The material weakens the field, it doesn't strengthen it."
+      }
+     ]
+    }
+   },
+   {
+    "id": "way",
+    "step": 3,
+    "topic": "Electricity and magnetism",
+    "q": "You swap the plus and minus plates. Which way is the slab pulled now?",
+    "ablocks": [
+     {
+      "p": "Still inward. The molecules shift the other way, and the energy depends on the square of the charge."
+     }
+    ],
+    "instant": {
+     "type": "mc",
+     "answer": "c",
+     "options": [
+      {
+       "id": "a",
+       "label": "Outward",
+       "misconception": "The shift in the molecules turns around together with the field."
+      },
+      {
+       "id": "b",
+       "label": "Not at all",
+       "misconception": "The edge field is as uneven as before."
+      },
+      {
+       "id": "c",
+       "label": "Inward"
+      }
+     ]
+    }
+   },
+   {
+    "id": "bill",
+    "step": 4,
+    "topic": "Electricity and magnetism",
+    "q": "A battery holds the voltage. While the slab slides in slowly, the battery delivers 8 µJ. How much of it does work on the slab?",
+    "ablocks": [
+     {
+      "p": "Half, so 4 µJ. The other 4 µJ stay in the field."
+     }
+    ],
+    "instant": {
+     "type": "number",
+     "value": 4,
+     "unit": "µJ",
+     "units": [
+      {
+       "unit": "J",
+       "factor": 1000000.0
+      }
+     ],
+     "factor": 1.05
+    }
+   },
+   {
+    "id": "tell",
+    "step": 4,
+    "topic": "Electricity and magnetism",
+    "q": "A friend says: with a battery the energy of the capacitor rises as the slab goes in, so the slab must be pushed out. What is missing?",
+    "ablocks": [
+     {
+      "p": "The battery is part of the system. It gives up twice the energy that the field gains. The total energy of battery and field falls when the slab goes in, so the slab is pulled in. The force comes from the uneven field at the edge, which is the same with and without a battery."
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "The Feynman Lectures on Physics, Vol. II, Ch. 10: Dielectrics",
+    "url": "https://www.feynmanlectures.caltech.edu/II_10.html"
+   }
+  ]
+ },
+ "levels": [
+  {
+   "type": "mc",
+   "level": 1,
+   "q": "What does a capacitance of 1 farad mean?",
+   "why": "Capacitance is charge per voltage.",
+   "hint": "Look at the units of Q/V.",
+   "id": "d1230-1",
+   "topic": "em",
+   "options": [
+    {
+     "t": "One volt holds one coulomb"
+    },
+    {
+     "t": "It can store at most one coulomb",
+     "no": "More voltage stores more charge."
+    },
+    {
+     "t": "One joule at any voltage",
+     "no": "The energy depends on the voltage."
+    }
+   ],
+   "a": 0
+  },
+  {
+   "type": "mc",
+   "level": 1,
+   "q": "What happens to the electrons in plastic when it enters an electric field?",
+   "why": "They shift slightly inside their molecules.",
+   "hint": "Plastic is an insulator.",
+   "id": "d1230-2",
+   "topic": "em",
+   "options": [
+    {
+     "t": "They flow from one side to the other",
+     "no": "That would be a conductor."
+    },
+    {
+     "t": "Nothing at all",
+     "no": "Then plastic couldn't change the capacitance."
+    },
+    {
+     "t": "They shift a little but stay in their molecules"
+    }
+   ],
+   "a": 2
+  },
+  {
+   "type": "number",
+   "level": 2,
+   "q": "Plates of 100 cm² sit 1 mm apart in air. What is the capacitance in pF?",
+   "why": "$C=\\varepsilon_0A/d=8.85\\times10^{-12}\\times0.01/0.001\\approx89$ pF.",
+   "hint": "Convert to meters first: 100 cm² is 0.01 m².",
+   "id": "d1230-3",
+   "topic": "em",
+   "calc": "eps0*0.01/0.001*1e12",
+   "value": 88.54,
+   "unit": "pF",
+   "units": {
+    "nF": 1000
+   },
+   "factor": 1.05
+  },
+  {
+   "type": "number",
+   "level": 3,
+   "q": "A 100 pF capacitor is charged to 200 V. How much energy does it hold, in µJ?",
+   "why": "$\\frac12CV^2=\\frac12\\times10^{-10}\\times4\\times10^4=2$ µJ.",
+   "hint": "Use the form with the voltage.",
+   "id": "d1230-4",
+   "topic": "em",
+   "calc": "0.5*100e-12*200**2*1e6",
+   "value": 2.0,
+   "unit": "µJ",
+   "units": {
+    "nJ": 0.001
+   },
+   "factor": 1.05
+  },
+  {
+   "type": "mc",
+   "level": 3,
+   "q": "Charged plates are disconnected. You pull them farther apart. What happens to the energy in the field?",
+   "why": "You do work against the attraction, and that work goes into the field: $U=Q^2/2C$ with a smaller $C$.",
+   "hint": "The plates attract. Who does work?",
+   "id": "d1230-5",
+   "topic": "em",
+   "options": [
+    {
+     "t": "It falls",
+     "no": "The capacitance falls, and it is in the denominator."
+    },
+    {
+     "t": "It rises"
+    },
+    {
+     "t": "It stays the same",
+     "no": "Only the charge stays the same."
+    }
+   ],
+   "a": 1
+  },
+  {
+   "type": "mc",
+   "level": 3,
+   "q": "A battery stays connected while you fill the gap with κ = 4. What happens to the charge on the plates?",
+   "why": "The voltage is fixed and the capacitance grows four times, so $Q=CV$ does too.",
+   "hint": "What does the battery hold fixed?",
+   "id": "d1230-6",
+   "topic": "em",
+   "options": [
+    {
+     "t": "It becomes four times larger"
+    },
+    {
+     "t": "It becomes four times smaller",
+     "no": "That is what happens to the voltage without a battery."
+    },
+    {
+     "t": "It stays the same",
+     "no": "That holds only without the battery."
+    }
+   ],
+   "a": 0
+  },
+  {
+   "type": "number",
+   "level": 4,
+   "q": "A disconnected capacitor holds 10 µJ. A slab with κ = 5 is pulled in all the way, slowly. How much work was done on the slab, in µJ?",
+   "why": "The energy falls to $10/5=2$ µJ. The other 8 µJ did work.",
+   "hint": "The charge is fixed. What does the energy do when C grows five times?",
+   "id": "d1230-7",
+   "topic": "em",
+   "calc": "10*(1-1/5)",
+   "value": 8.0,
+   "unit": "µJ",
+   "units": {},
+   "factor": 1.04
+  },
+  {
+   "type": "number",
+   "level": 4,
+   "q": "A slab with κ = 3 is as wide as the plates, 5 cm. The gap is 0.5 mm, the battery 500 V. What is the pull in mN?",
+   "why": "$F=(\\kappa-1)\\varepsilon_0wV^2/(2d)=2\\times8.85\\times10^{-12}\\times0.05\\times2.5\\times10^5/(10^{-3})\\approx0.22$ mN.",
+   "hint": "Half of V² times the change in capacitance per length.",
+   "id": "d1230-8",
+   "topic": "em",
+   "calc": "(3-1)*eps0*0.05*500**2/(2*0.0005)*1e3",
+   "value": 0.2214,
+   "unit": "mN",
+   "units": {
+    "µN": 0.001
+   },
+   "factor": 1.06
+  },
+  {
+   "type": "mc",
+   "level": 5,
+   "q": "Half of the gap's thickness, over the whole area, is filled with a metal sheet that touches neither plate. What happens to the capacitance?",
+   "why": "There is no field in the metal. The two remaining gaps add up to half the distance, so the capacitance doubles.",
+   "hint": "Where in the gap is there still a field?",
+   "id": "d1230-9",
+   "topic": "em",
+   "options": [
+    {
+     "t": "It falls to zero, because metal conducts",
+     "no": "The sheet touches neither plate, so no charge crosses."
+    },
+    {
+     "t": "It stays the same",
+     "no": "The field now fills only half the thickness."
+    },
+    {
+     "t": "It doubles"
+    }
+   ],
+   "a": 2
+  }
+ ],
+ "quick": [
+  {
+   "topic": "Thermodynamics and statistical mechanics",
+   "q": "A stretched rubber band is heated while its length is held fixed. Does it pull harder or less hard?",
+   "a": "Harder. Rubber pulls because its long molecules have more possible shapes when it is short. That drive toward disorder grows with temperature. A steel spring gets slightly weaker instead.",
+   "instant": {
+    "type": "mc",
+    "answer": "a",
+    "options": [
+     {
+      "id": "a",
+      "label": "Harder"
+     },
+     {
+      "id": "b",
+      "label": "Less hard",
+      "misconception": "That is what steel does."
+     },
+     {
+      "id": "c",
+      "label": "The same",
+      "misconception": "The pull of rubber grows roughly in proportion to absolute temperature."
+     }
+    ]
+   }
+  },
+  {
+   "topic": "Electricity and magnetism",
+   "q": "A magnet falls through a plastic pipe and then through a copper pipe of the same size. Copper isn't magnetic. Where does it fall more slowly?",
+   "a": "In the copper pipe. The moving magnet drives currents in the copper, and these push back. Plastic carries no current. Today's deeper question works it out.",
+   "instant": {
+    "type": "mc",
+    "answer": "b",
+    "options": [
+     {
+      "id": "a",
+      "label": "In the plastic pipe",
+      "misconception": "No current can flow there, so nothing brakes it."
+     },
+     {
+      "id": "b",
+      "label": "In the copper pipe"
+     },
+     {
+      "id": "c",
+      "label": "The same in both",
+      "misconception": "Copper isn't magnetic, but it conducts."
+     }
+    ]
+   }
+  },
+  {
+   "topic": "Quantum mechanics",
+   "q": "Two identical wells share one electron, which can tunnel between them. How do the two lowest energies compare with the energy of a single well?",
+   "a": "One lies a little below, one a little above. In the lower one the wave has the same sign in both wells, in the upper one opposite signs. This splitting is the simplest picture of a chemical bond."
+  },
+  {
+   "topic": "Estimates and measurement",
+   "q": "A thin film of oil on water looks dark for one color, although it is transparent. How can that be?",
+   "a": "Light reflects from the top and from the bottom of the film. If the two reflections arrive out of step by half a wave, they cancel for that color. The light goes through instead."
+  },
+  {
+   "topic": "Thermodynamics and statistical mechanics",
+   "q": "An empty box is filled only with the glow of its hot walls. You slowly halve its volume and keep the walls at the same temperature. What happens to the pressure of the light?",
+   "a": "It stays the same. The pressure of this radiation depends only on temperature. The walls absorb the light that no longer fits.",
+   "instant": {
+    "type": "mc",
+    "answer": "c",
+    "options": [
+     {
+      "id": "a",
+      "label": "It doubles",
+      "misconception": "That is an ideal gas with a fixed number of atoms. Light can be absorbed."
+     },
+     {
+      "id": "b",
+      "label": "It halves",
+      "misconception": "Nothing lowers the energy per volume."
+     },
+     {
+      "id": "c",
+      "label": "It stays the same"
+     }
+    ]
+   }
+  }
+ ],
+ "estimates": [
+  {
+   "type": "number",
+   "id": "warm-hand",
+   "topic": "Estimates and measurement",
+   "q": "How much power does a black surface of 1 cm² at 300 K radiate, in milliwatts?",
+   "calc": "5.67e-8*300**4*1e-4*1e3",
+   "value": 45.9,
+   "unit": "mW",
+   "units": [
+    {
+     "unit": "W",
+     "factor": 1000
+    }
+   ],
+   "factor": 1.4,
+   "steps": [
+    {
+     "eq": "P=\\sigma T^4A"
+    },
+    {
+     "p": "With $\\sigma=5.67\\times10^{-8}$ W/(m²K⁴) this is about 46 mW. Its surroundings at the same temperature send the same amount back."
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "id": "copper-skin",
+   "topic": "Estimates and measurement",
+   "q": "A 10 MHz current flows only in a thin skin of a copper wire. How thick is the skin, in micrometers? (Resistivity 1.7×10⁻⁸ Ω·m.)",
+   "calc": "sqrt(1.7e-8/(pi*1e7*mu0))*1e6",
+   "value": 20.75,
+   "unit": "µm",
+   "units": [
+    {
+     "unit": "mm",
+     "factor": 1000
+    }
+   ],
+   "factor": 1.4,
+   "steps": [
+    {
+     "eq": "\\delta=\\sqrt{\\frac{\\rho}{\\pi f\\mu_0}}"
+    },
+    {
+     "p": "About 21 µm, thinner than most hairs. The changing magnetic field drives currents that push the flow out of the middle."
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "term": "Capacitance",
+   "intuition": "The width of the bucket: how much charge raises the voltage by one volt.",
+   "def": "The charge a pair of conductors holds, divided by the voltage between them.",
+   "eq": "C=Q/V"
+  },
+  {
+   "term": "Dielectric constant",
+   "intuition": "How well a material weakens a field by shifting its own charges.",
+   "def": "The factor by which an insulator that fills the gap raises the capacitance.",
+   "eq": "\\kappa=C/C_{\\rm vacuum}"
+  },
+  {
+   "term": "Polarization",
+   "intuition": "All molecules lean the same way a little.",
+   "def": "The electric dipole moment per volume of a material. In simple insulators it grows in proportion to the field.",
+   "eq": "P=\\varepsilon_0(\\kappa-1)E"
+  },
+  {
+   "term": "Eddy current",
+   "intuition": "A metal fights a changing magnetic field with whirls of current.",
+   "def": "A loop of current that a changing magnetic flux drives inside a piece of metal."
+  },
+  {
+   "term": "Shot noise",
+   "intuition": "Rain on a roof: bigger drops make a rougher sound.",
+   "def": "Fluctuations of a current because charge arrives in separate pieces. For rare, independent arrivals of charge q the noise power per hertz is 2qI.",
+   "eq": "S=2qI"
+  }
+ ],
+ "question": {
+  "topic": "A magnet falling through a copper pipe",
+  "q": "A small strong magnet falls through a vertical copper pipe without touching it. It soon drifts down at a steady speed. Why is the speed steady? What happens to it if the magnet is twice as strong but equally heavy, or if the wall is twice as thick?",
+  "scales": "In one published test, a 6 g magnet took about 23 s to fall through a copper pipe 1.7 m long. In free fall this takes about 0.6 s.",
+  "hints": [
+   "Cut the pipe into thin rings. When does the magnetic flux through one ring change?",
+   "At steady speed, where does the energy from gravity go?"
+  ],
+  "answer": [
+   [
+    "Follow one ring. ",
+    "As the magnet comes closer, the flux through the ring grows, and as it leaves, the flux shrinks. A changing flux drives a current. The current opposes the change: it pushes on the arriving magnet and pulls on the leaving one. Both slow the fall."
+   ],
+   [
+    "Find the steady speed. ",
+    "The voltage around a ring is proportional to speed $v$ and magnet strength $p$. The heat is voltage squared over resistance, so it grows as $p^2v^2$. Gravity supplies $mgv$ each second. Setting them equal gives $v\\propto mg/p^2$ times the resistance."
+   ],
+   [
+    "Change one thing at a time. ",
+    "Twice the strength at the same weight gives a quarter of the speed. A wall twice as thick halves the resistance of each ring, so half the speed. This holds while the wall is thin compared with the pipe's radius."
+   ]
+  ],
+  "field": "Some trains and roller coasters brake this way. The brake never touches anything, but it gets weaker as the speed drops. It can't hold a car still.",
+  "followups": [
+   "What changes if you cool the pipe, so that copper conducts better?",
+   "Would the magnet fall freely if the pipe had a slit along its whole length?"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Is the simple explanation right?",
+   "items": [
+    {
+     "field": "astronomy and space",
+     "url": "https://arxiv.org/abs/2612.45960",
+     "title": "One companion too many? Reassessing Albireo Ad and the radial-velocity-inferred mass of Ac",
+     "src": "Byeong-Cheol Lee et al. · Dec 30, 2026 · arXiv preprint",
+     "what": "A wobble that repeated every 371 days had suggested an extra companion of the star Albireo Aa. New observations from two sets of telescopes don't find it.",
+     "why": "A signal is only as good as its repetition by someone else, with another instrument.",
+     "tag": "useful"
+    },
+    {
+     "field": "biophysics and biology",
+     "url": "https://arxiv.org/abs/2612.47011",
+     "title": "What single-cell mechanics can constriction rheometry read? Identifiability theory and pore-geometry design",
+     "src": "Mengren Wu et al. · Dec 30, 2026 · arXiv preprint",
+     "what": "Can you tell how thick the inside of a cell is by timing it through a narrow pore? In this model study a fit matched all times to within 1% and still got the viscosity 45% too low.",
+     "why": "A good fit does not prove the number behind it. A second pore length helps to tell two effects apart.",
+     "tag": "big"
+    },
+    {
+     "field": "particles and nuclei",
+     "url": "https://doi.org/10.1103/frdg-r6p9",
+     "title": "Strong Constraints on Higgsino Dark Matter from Solar Capture",
+     "src": "Maxim Pospelov, Harikrishnan Ramani · Dec 29, 2026 · Physical Review Letters",
+     "what": "One odd event in a dark matter detector had been read as a sign of a particle called the Higgsino. The authors calculate that such particles would collect in the Sun and make neutrinos that IceCube has not seen.",
+     "why": "One idea, two very different tests. The Sun works as a second detector.",
+     "tag": "cool"
+    }
+   ]
+  },
+  {
+   "name": "What matter does under stress",
+   "items": [
+    {
+     "field": "astronomy and space",
+     "url": "https://arxiv.org/abs/2612.45667",
+     "title": "Methane Dissociation Facilitates Magnetic Field Generation in Ice Giants",
+     "src": "G. Tabak et al. · Dec 30, 2026 · arXiv preprint",
+     "what": "The team squeezed methane with shocks to the pressures inside Uranus and Neptune. It broke apart and began to conduct almost like a metal.",
+     "why": "These planets have odd magnetic fields. A conducting fluid that can flow is what such a field needs.",
+     "tag": "big"
+    },
+    {
+     "field": "fluids and plasma",
+     "url": "https://arxiv.org/abs/2612.45555",
+     "title": "Hydroelastic retardation of ultrafast impacts on soft floating films",
+     "src": "Lei Yi et al. · Dec 30, 2026 · arXiv preprint",
+     "what": "A ball hits a very soft film that floats on a liquid. The film stretches to several times its length around the impact, takes up the energy and lets the ball bounce back.",
+     "why": "The impact is over before a wave reaches the edge of the film. The film can't know how large it is.",
+     "tag": "cool"
+    },
+    {
+     "field": "chemistry",
+     "url": "https://doi.org/10.1103/543b-zvzj",
+     "title": "Direct Tracking of O–O Bond Formation via Roaming in Excited SO 2",
+     "src": "Yupeng Liu et al. · Dec 29, 2026 · Physical Review Letters",
+     "what": "Light can make a sulfur dioxide molecule fall apart so that its two oxygen atoms join. The team followed this with laser pulses. It takes about 160 femtoseconds.",
+     "why": "The atoms don't take the path of lowest energy. They roam first.",
+     "tag": "big"
+    },
+    {
+     "field": "earth and climate",
+     "url": "https://arxiv.org/abs/2612.45659",
+     "title": "Monitoring and forecasting Super El Ninos with operator-theoretic techniques",
+     "src": "Gary Froyland et al. · Dec 30, 2026 · arXiv preprint",
+     "what": "The authors test how early the three strongest El Niños of the past 40 years could be predicted. For 2026–27, ocean temperatures up to January 2026 were enough to see it coming, but not its full strength.",
+     "why": "Predicting that something happens can be easier than predicting how strong it gets.",
+     "tag": "useful"
+    }
+   ]
+  }
+ ],
+ "paper": {
+  "title": "Electromagnetic braking: a simple quantitative model",
+  "url": "https://arxiv.org/abs/physics/0603270",
+  "src": "Yan Levin, Fernando L. da Silveira, Felipe B. Rizzato · 2006",
+  "why": "The falling magnet from the deeper question, with a real pipe and a stopwatch. You can repeat it at home.",
+  "abstract": "The authors calculate the steady speed of a cylindrical magnet that falls through a long copper or aluminum pipe, and compare it with their own measurements.",
+  "guide": [
+   "Before reading, write down everything you think the speed depends on. Compare your list with their final formula.",
+   "Find where they cut the pipe into rings. Which ring carries no current at a given moment, and why?",
+   "They first treat the magnet as a point. Compare that speed with the measured one. Which way is it off?",
+   "Then they use the real length of the magnet. Which assumption about the pipe do they still keep?"
+  ]
+ },
+ "reading": [
+  {
+   "title": "Direct Observation of a Fractional Charge",
+   "url": "https://arxiv.org/abs/cond-mat/9707289",
+   "src": "R. de-Picciotto et al. · 1997",
+   "why": "Three pages. Look for the plot of noise against current and find the line for a whole electron charge."
+  },
+  {
+   "title": "Observation of the e/3 Fractionally Charged Laughlin Quasiparticles",
+   "url": "https://arxiv.org/abs/cond-mat/9706307",
+   "src": "L. Saminadayar et al. · 1997",
+   "why": "A second group, the same year, the same answer. Compare how each of them rules out ordinary heat noise."
+  }
+ ],
+ "field": {
+  "topic": "Hearing a third of an electron",
+  "part": "Condensed matter",
+  "story": [
+   "Drop rice on a tin roof, then peas, at the same weight per second. The peas are louder. The noise tells you the size of the pieces.",
+   "Electric current is noisy for the same reason. If charge arrives in separate pieces at random, the noise is proportional to the charge of one piece.",
+   "In 1983 Robert Laughlin explained a strange state of electrons in a thin layer, in a strong magnetic field and close to absolute zero. In his theory, charge moves in pieces of one third of an electron. No electron is cut. The whole crowd acts together so that the moving bump carries a third.",
+   "In 1997 two groups listened, one in Israel and one in France. They sent a small current across a narrow place in such a layer and measured its noise. Both found the noise of pieces with one third of the electron's charge."
+  ],
+  "timeline": [
+   [
+    "1983",
+    "Laughlin's theory predicts pieces with a third of the charge."
+   ],
+   [
+    "1997",
+    "Two groups measure the noise and find e/3."
+   ]
+  ],
+  "groups": [
+   {
+    "who": "Moty Heiblum, Rafael de-Picciotto and colleagues",
+    "where": "Weizmann Institute of Science, Israel",
+    "role": "Measure the noise",
+    "how": "Send a current through a narrow constriction and compare its noise with what whole electrons would make.",
+    "key": [
+     {
+      "title": "Direct Observation of a Fractional Charge",
+      "url": "https://arxiv.org/abs/cond-mat/9707289",
+      "year": 1997
+     }
+    ]
+   },
+   {
+    "who": "Christian Glattli, Laurent Saminadayar and colleagues",
+    "where": "CEA Saclay, France",
+    "role": "Measure the noise independently",
+    "how": "Also follow how heat noise turns into shot noise as the voltage grows. That crossover depends on the charge too.",
+    "key": [
+     {
+      "title": "Observation of the e/3 Fractionally Charged Laughlin Quasiparticles",
+      "url": "https://arxiv.org/abs/cond-mat/9706307",
+      "year": 1997
+     }
+    ]
+   }
+  ],
+  "open": [
+   "What would the noise look like if the pieces arrived in pairs?",
+   "Why must the sample be so cold for this measurement?"
+  ]
+ },
+ "summary": [
+  "Plastic between charged plates weakens the field, because its molecules shift their charges a little.",
+  "A capacitor pulls the plastic in, with or without a battery.",
+  "With a battery, half of its work goes into the field and half into the pull.",
+  "A magnet falling in a copper pipe reaches a steady speed when gravity's work all turns into heat.",
+  "The noise of a current tells you the size of the pieces of charge."
+ ]
+}
