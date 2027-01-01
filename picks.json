@@ -1,166 +1,91 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "by": "an AI (Claude)",
  "fields": {
   "condensed matter": [
    {
-    "title": "Tunable Luttinger liquid and correlated insulating states in one-dimensional moiré superlattices",
-    "url": "https://doi.org/10.1073/pnas.2608517124",
-    "journal": "Proceedings of the National Academy of Sciences",
-    "date": "2026-12-29",
-    "new": "Carbon nanotubes on boron nitride become insulating when a mini-band is only a quarter or half full. Half filling had been out of reach in nanotubes before."
-   }
-  ],
-  "quantum and atoms": [
-   {
-    "title": "Fundamental Limits for Thermodynamic Control with Quantum Feedback",
-    "url": "https://doi.org/10.1103/x67n-33gr",
-    "journal": "Physical Review Letters",
-    "date": "2026-12-29",
-    "new": "Works out the tightest limits on the work a Maxwell's demon can gain when its memory is itself quantum, which earlier theory left incomplete."
-   }
-  ],
-  "optics and photonics": [
-   {
-    "title": "A Dark Optical Frequency Ruler Based on Coherence de Broglie Waves",
-    "url": "https://arxiv.org/abs/2612.45927",
-    "journal": "arXiv",
+    "title": "Signatures of a Kondo insulator in a multilayer moiré Superlattice",
+    "url": "https://doi.org/10.1038/s41467-026-78687-3",
+    "journal": "Nature Communications",
     "date": "2026-12-30",
-    "new": "Theory of an optical cavity whose dark lines mark light frequencies twice as densely and four times as sharply as a standard cavity with the same mirrors."
-   }
-  ],
-  "materials and applied physics": [
-   {
-    "title": "Exploding and jumping ceramics from the perspective of wave propagation",
-    "url": "https://arxiv.org/abs/2612.45577",
-    "journal": "arXiv",
-    "date": "2026-12-30",
-    "new": "Treats ceramics that jump or explode during slow cooling as a wave problem with a moving boundary. The authors say it still needs experimental validation."
-   }
-  ],
-  "astronomy and space": [
-   {
-    "title": "Methane Dissociation Facilitates Magnetic Field Generation in Ice Giants",
-    "url": "https://arxiv.org/abs/2612.45667",
-    "journal": "arXiv",
-    "date": "2026-12-30",
-    "new": "Shock experiments show that methane breaks up and conducts almost like a metal at conditions inside Uranus and Neptune, a possible source of their magnetic fields."
-   },
-   {
-    "title": "One companion too many? Reassessing Albireo Ad and the radial-velocity-inferred mass of Ac",
-    "url": "https://arxiv.org/abs/2612.45960",
-    "journal": "arXiv",
-    "date": "2026-12-30",
-    "new": "New observations don't find the 371-day wobble that had suggested another companion in the Albireo system."
-   }
-  ],
-  "particles and nuclei": [
-   {
-    "title": "Strong Constraints on Higgsino Dark Matter from Solar Capture",
-    "url": "https://doi.org/10.1103/frdg-r6p9",
-    "journal": "Physical Review Letters",
-    "date": "2026-12-29",
-    "new": "Missing neutrinos from the Sun rule out one proposed dark matter reading of an unusual detector event."
-   },
-   {
-    "title": "Optical Spectroscopy of Cf 253, 254 Near the N = 152 Neutron Shell: Implications for Kilonova Spectra",
-    "url": "https://doi.org/10.1103/nntw-51l1",
-    "journal": "Physical Review Letters",
-    "date": "2026-12-29",
-    "new": "Laser measurements of two heavy californium isotopes, used to predict that this element could show up in the light of merging neutron stars after a few weeks."
-   }
-  ],
-  "statistical and nonlinear physics": [
-   {
-    "title": "Superstatistical dynamics of freestanding graphene membranes",
-    "url": "https://doi.org/10.1103/ys9c-95bv",
-    "journal": "Physical Review E",
-    "date": "2026-12-29",
-    "new": "Explains three odd features of jittering graphene sheets with one mechanism: ordinary random motion whose strength drifts slowly."
+    "new": "Signs of a Kondo insulator, an insulator held together by paired spins, in a stack of atom-thin layers. Until now it was known mainly from compounds with heavy elements."
    }
   ],
   "fluids and plasma": [
    {
-    "title": "Trapping particles and macromolecules with diffusiophoresis from an injected salt solution",
-    "url": "https://doi.org/10.1073/pnas.2613952124",
-    "journal": "Proceedings of the National Academy of Sciences",
-    "date": "2026-12-29",
-    "new": "Explains why injected salt water can trap particles such as DNA only within a window of flow rates."
+    "title": "Interfacial mechanisms of gas-bubble friction",
+    "url": "https://doi.org/10.1038/s41467-026-79472-y",
+    "journal": "Nature Communications",
+    "date": "2026-12-30",
+    "new": "Measures the friction of single gas bubbles on a wall directly. Its molecular origin had been unclear."
+   }
+  ],
+  "astronomy and space": [
+   {
+    "title": "Chondrule fragments in particles from the carbonaceous asteroid (101955) Bennu",
+    "url": "https://doi.org/10.1038/s41467-026-79862-2",
+    "journal": "Nature Communications",
+    "date": "2026-12-30",
+    "new": "Finds chondrule pieces in the Bennu samples, which remote measurements had not led anyone to expect."
    },
    {
-    "title": "Hydroelastic retardation of ultrafast impacts on soft floating films",
-    "url": "https://arxiv.org/abs/2612.45555",
-    "journal": "arXiv",
+    "title": "Magellan II/WINERED Detects a Strong Atmospheric Outflow on the Sub-Neptune GJ 3090b*",
+    "url": "https://doi.org/10.3847/2041-8213/aecf69",
+    "journal": "The Astrophysical Journal Letters",
     "date": "2026-12-30",
-    "new": "Impacts so fast that the floating film stretches locally by more than 600% before its edge can respond."
+    "new": "Helium shows strong gas loss from the planet GJ 3090b, and a much shorter life of its atmosphere than reported before."
+   }
+  ],
+  "statistical and nonlinear physics": [
+   {
+    "title": "Predicting nonlinear response to strong perturbations in nonequilibrium kinetic schemes",
+    "url": "https://doi.org/10.1073/pnas.2621824124",
+    "journal": "Proceedings of the National Academy of Sciences",
+    "date": "2026-12-30",
+    "new": "An exact link between the weak and the strong response of a driven system. A general theory far from equilibrium was missing."
    }
   ],
   "biophysics and biology": [
    {
-    "title": "A high-performance language neuroprosthesis using precentral gyrus activity",
-    "url": "https://arxiv.org/abs/2612.46087",
-    "journal": "arXiv",
+    "title": "Metachronal wave dynamics encode multimodal swimming in ciliated unicellular predators",
+    "url": "https://doi.org/10.1038/s41467-026-79865-z",
+    "journal": "Nature Communications",
     "date": "2026-12-30",
-    "new": "An implant in one participant decoded the meaning of sentences, not only speech sounds, from a speech-motor area."
+    "new": "Follows the waves of beating hairs while a cell swims freely and turns, and ties each pattern to a kind of motion."
    },
    {
-    "title": "What single-cell mechanics can constriction rheometry read? Identifiability theory and pore-geometry design",
-    "url": "https://arxiv.org/abs/2612.47011",
-    "journal": "arXiv",
+    "title": "Plant protoplasts display phytopodia",
+    "url": "https://doi.org/10.1038/s41467-026-79550-1",
+    "journal": "Nature Communications",
     "date": "2026-12-30",
-    "new": "Shows that timing a cell through a pore can fit well and still give the wrong viscosity, and which pore design helps."
+    "new": "Shows that bare plant cells can grow long thin arms. They were thought to be simple round balls."
    }
   ],
-  "chemistry": [
+  "materials and applied physics": [
    {
-    "title": "Direct Tracking of O–O Bond Formation via Roaming in Excited SO 2",
-    "url": "https://doi.org/10.1103/543b-zvzj",
-    "journal": "Physical Review Letters",
-    "date": "2026-12-29",
-    "new": "Follows two oxygen atoms as they join while a sulfur dioxide molecule breaks up. It takes about 160 femtoseconds and avoids the lowest-energy path."
-   }
-  ],
-  "electrical engineering": [
-   {
-    "title": "Who idles at the charger? Concentration of idle time, transitions into idling and what transfers across electric vehicle charging settings",
-    "url": "https://arxiv.org/abs/2612.45619",
-    "journal": "arXiv",
+    "title": "Hierarchical-structured metal–insulator framework with strong infrared emission for passive self-cooling electronics",
+    "url": "https://doi.org/10.1038/s41467-026-80007-8",
+    "journal": "Nature Communications",
     "date": "2026-12-30",
-    "new": "At workplace chargers, 44.8% of the connected time was idle, and a few users caused most of it."
-   }
-  ],
-  "computer science and AI": [
-   {
-    "title": "When Offline Evaluation Picks the Wrong In-Context Agent",
-    "url": "https://arxiv.org/abs/2612.45616",
-    "journal": "arXiv",
-    "date": "2026-12-30",
-    "new": "Shows when testing an AI agent on someone else's recorded data picks the wrong agent: the test can't see whether it gathers useful evidence."
-   },
-   {
-    "title": "Rootstock-1B: Training a 1B Language Model from Scratch on One Consumer GPU",
-    "url": "https://arxiv.org/abs/2612.45579",
-    "journal": "arXiv",
-    "date": "2026-12-30",
-    "new": "A full account of training a language model with a billion parameters on one consumer graphics card, including failed runs."
-   }
-  ],
-  "mathematics": [
-   {
-    "title": "A Counterexample to Competitive Exclusion in a Chemostat with Unequal Removal Rates",
-    "url": "https://arxiv.org/abs/2612.45542",
-    "journal": "arXiv",
-    "date": "2026-12-30",
-    "new": "Disproves a long-standing conjecture that the most frugal of several competing microbes always drives out the others."
+    "new": "One material that conducts electricity and also sheds heat as infrared light. In plain metals one excludes the other."
    }
   ],
   "earth and climate": [
    {
-    "title": "Monitoring and forecasting Super El Ninos with operator-theoretic techniques",
-    "url": "https://arxiv.org/abs/2612.45659",
-    "journal": "arXiv",
+    "title": "Geophysical conditions favoring precursory slip before major earthquakes",
+    "url": "https://doi.org/10.1038/s41467-026-79533-2",
+    "journal": "Nature Communications",
     "date": "2026-12-30",
-    "new": "Finds that the 2026–27 El Niño was predictable from January 2026 on, though its strength was underestimated."
+    "new": "Shows when slow slip comes before an earthquake in the laboratory, and settles why field and laboratory had disagreed."
+   }
+  ],
+  "computer science and AI": [
+   {
+    "title": "Low-rank structures make forgetting adversarial, hence catastrophic",
+    "url": "https://doi.org/10.1073/pnas.2609957124",
+    "journal": "Proceedings of the National Academy of Sciences",
+    "date": "2026-12-30",
+    "new": "Explains why deep networks forget: new learning hits the most sensitive parts of old memories. Earlier work looked mostly at shallow networks."
    }
   ]
  }

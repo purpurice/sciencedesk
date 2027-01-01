@@ -1,0 +1,905 @@
+{
+ "date": "2026-12-31",
+ "area": "quantum mechanics",
+ "takeaway": "When something stands in an exponent, a little more of it changes everything.",
+ "lesson": {
+  "id": "tunnel-through-wall",
+  "topic": "Quantum mechanics",
+  "title": "How can an electron get through a wall it can't climb?",
+  "mins": 14,
+  "goal": "By the end you can say why a thin wall leaks, why a slightly thicker one hardly does, and how this lets us feel single atoms.",
+  "steps": [
+   {
+    "h": "A ball and a hill",
+    "blocks": [
+     {
+      "p": "Roll a ball toward a hill. At the bottom it has energy of motion. Climbing costs energy. If the top costs more than the ball has, the ball stops partway and rolls back. It never appears on the other side."
+     },
+     {
+      "p": "An electron can meet a hill too. Between two pieces of metal, empty space is a wall for it: leaving the metal costs about 4 to 5 electronvolts (eV). One eV is the energy an electron gains over one volt."
+     },
+     {
+      "p": "Here is the surprise. If the gap between the metals is thinner than about a nanometer, some electrons do cross. They don't get extra energy, and they don't dig a hole. This is called tunneling."
+     },
+     {
+      "for": "basic",
+      "title": "What is an energy wall?",
+      "blocks": [
+       {
+        "p": "Think of a ball in a valley. The wall is the height of the next hill, measured in energy. A wall of 2 eV means: you need 2 eV to stand on top."
+       }
+      ]
+     },
+     {
+      "ask": "An electron with 1 eV meets a wall of 3 eV. What would an ordinary ball do in its place?",
+      "options": [
+       "Always turn back",
+       "Cross one time in three",
+       "Cross slowly"
+      ],
+      "a": "Always turn back",
+      "why": "A ball has either enough energy or not. There is no chance in between."
+     }
+    ]
+   },
+   {
+    "h": "The wave reaches into the wall",
+    "blocks": [
+     {
+      "p": "An electron is described by a wave. Where the wave is strong, you are likely to find the electron. In open space the wave goes up and down."
+     },
+     {
+      "p": "Inside a wall it can't do that. But it doesn't stop at the surface either. It dies away smoothly, by the same factor in each equal step. If the wall ends before the wave has died, a small wave goes on behind it."
+     },
+     {
+      "eq": "\\psi(x)\\propto e^{-\\kappa x},\\qquad \\kappa=\\frac{\\sqrt{2m(V-E)}}{\\hbar}"
+     },
+     {
+      "p": "$\\psi$ is the strength of the wave and $x$ the depth in the wall. $V-E$ is the energy that is missing. $m$ is the mass. More missing energy or more mass means a faster decay. $\\hbar$ is the small quantum constant: if it were zero, the wave would stop at once, as for the ball."
+     },
+     {
+      "p": "Example: with 1 eV missing, $\\kappa=5.1$ per nanometer. The wave falls to about a third in 0.2 nm, roughly the size of an atom."
+     },
+     {
+      "for": "deep",
+      "title": "Where the formula comes from",
+      "blocks": [
+       {
+        "p": "The Schrödinger equation in a flat wall says"
+       },
+       {
+        "eq": "-\\frac{\\hbar^2}{2m}\\,\\psi''=(E-V)\\,\\psi"
+       },
+       {
+        "p": "With $E<V$ this is $\\psi''=\\kappa^2\\psi$: the curve bends away from zero. Its solutions are $e^{-\\kappa x}$ and $e^{+\\kappa x}$. In a thick wall the growing one must be almost absent."
+       }
+      ]
+     },
+     {
+      "for": "basic",
+      "title": "What does \"same factor in each step\" mean?",
+      "blocks": [
+       {
+        "p": "Say the factor is one half per step. After one step a half is left, then a quarter, then an eighth. It gets small quickly but never reaches zero."
+       }
+      ]
+     },
+     {
+      "ask": "The missing energy becomes four times as large. What happens to the decay?",
+      "options": [
+       "It is twice as fast",
+       "It is four times as fast",
+       "It stays the same"
+      ],
+      "a": "It is twice as fast",
+      "why": "The energy stands under a square root, and the root of four is two."
+     }
+    ]
+   },
+   {
+    "h": "Twice as thick is much more than twice as hard",
+    "blocks": [
+     {
+      "p": "The chance to find the electron goes with the square of the wave. So behind a wall of width $L$ the chance to cross is roughly"
+     },
+     {
+      "eq": "T\\sim e^{-2\\kappa L}"
+     },
+     {
+      "p": "Each bit of extra width multiplies the chance by the same small number. Widths add, chances multiply."
+     },
+     {
+      "fig": "sim:tunnel?L=0.3&E=0.5&m=1",
+      "cap": "The wall is 1 eV high and the electron has 0.5 eV. Make it wider and watch the wave on the right. Then make the electron heavier."
+     },
+     {
+      "p": "Read it off: at 0.3 nm the chance is 0.37. At 0.6 nm it is 0.050, and at 0.9 nm 0.0059. The last step costs a factor of 8.6, and each further step of 0.3 nm costs nearly 9."
+     },
+     {
+      "p": "Mass matters in the same way. A proton is 1836 times heavier than an electron. Its wave dies about 43 times faster, so it can only tunnel over far shorter distances."
+     },
+     {
+      "for": "deep",
+      "title": "The exact result for this wall",
+      "blocks": [
+       {
+        "p": "When the electron has exactly half the energy of the wall, and the same mass everywhere, the full calculation gives"
+       },
+       {
+        "eq": "T=\\frac{1}{\\cosh^2(\\kappa L)}"
+       },
+       {
+        "p": "For a wide wall this becomes $4e^{-2\\kappa L}$. The rough formula misses the factor 4 but has the right steepness. Trust it for ratios, not for the value itself."
+       }
+      ]
+     },
+     {
+      "ask": "A wide wall lets one electron in a million through. Now it is made half as wide. About how many get through?",
+      "options": [
+       "Two in a million",
+       "One in a thousand",
+       "One in two"
+      ],
+      "a": "One in a thousand",
+      "why": "Half the width gives the square root of the chance: the root of a millionth is a thousandth. This ignores a small factor in front."
+     }
+    ]
+   },
+   {
+    "h": "Feeling atoms with a current",
+    "blocks": [
+     {
+      "p": "Bring a sharp metal needle to within 0.4 to 0.7 nm of a metal surface and apply a small voltage. They don't touch, yet a current flows, because electrons tunnel through the gap."
+     },
+     {
+      "p": "For a missing energy of 4.5 eV, $\\kappa$ is 10.9 per nanometer. Pull the needle back by 0.1 nm and the current changes by"
+     },
+     {
+      "eq": "e^{-2\\times10.9\\times0.1}\\approx0.11"
+     },
+     {
+      "p": "It drops to about a ninth. An atom sticking out by a fraction of that distance is easy to notice. A computer moves the needle up and down so that the current stays constant, and draws its path. That is a scanning tunneling microscope."
+     },
+     {
+      "p": "Tunneling also works in nature. In 1928 George Gamow explained with it how some heavy atomic nuclei throw out a particle that doesn't have the energy to climb out."
+     },
+     {
+      "for": "basic",
+      "title": "Why is the needle sharp enough?",
+      "blocks": [
+       {
+        "p": "You don't need a perfect needle. The atom that is closest by 0.1 nm carries about nine times the current of one behind it. So nearly all the current flows through the last atom."
+       }
+      ]
+     },
+     {
+      "ask": "The current suddenly rises to nine times its value while the needle stays at the same height. What is the simplest explanation?",
+      "options": [
+       "The surface is about 0.1 nm higher there",
+       "The surface is 0.9 nm higher there",
+       "The surface is colder there"
+      ],
+      "a": "The surface is about 0.1 nm higher there",
+      "why": "A factor of nine in current belongs to about 0.1 nm in distance. Another material below the needle could also change the current, so one looks at more than one voltage."
+     }
+    ]
+   }
+  ],
+  "recap": [
+   "A particle can cross a wall without having the energy to climb it, because its wave only dies away gradually inside.",
+   "Each extra bit of width multiplies the chance by the same small number.",
+   "Heavy particles and high walls make the wave die faster.",
+   "A tunneling current changes about ninefold for each 0.1 nm, so it can trace single atoms."
+  ],
+  "quiz": [
+   {
+    "id": "twice",
+    "step": 3,
+    "topic": "Quantum mechanics",
+    "q": "A thick wall lets a fraction of 0.001 through. Roughly what fraction gets through a wall twice as thick?",
+    "ablocks": [
+     {
+      "eq": "0.001\\times0.001=10^{-6}"
+     },
+     {
+      "p": "Two walls in a row: the chances multiply. This leaves out the factor in front."
+     }
+    ],
+    "instant": {
+     "type": "number",
+     "value": 1e-06,
+     "unit": "1",
+     "units": [
+      {
+       "unit": "%",
+       "factor": 0.01
+      }
+     ],
+     "factor": 4
+    }
+   },
+   {
+    "id": "colder",
+    "step": 2,
+    "topic": "Quantum mechanics",
+    "q": "Inside the wall, what does the wave of the electron do?",
+    "ablocks": [
+     {
+      "p": "It dies away smoothly. Behind a thin wall something is left over, and it goes on as a wave."
+     }
+    ],
+    "instant": {
+     "type": "mc",
+     "answer": "b",
+     "options": [
+      {
+       "id": "a",
+       "label": "It stops at the surface",
+       "misconception": "That would be the ball. The wave has no sharp end."
+      },
+      {
+       "id": "b",
+       "label": "It dies away gradually"
+      },
+      {
+       "id": "c",
+       "label": "It loses energy step by step",
+       "misconception": "An electron that gets through has the same energy as before."
+      }
+     ]
+    }
+   },
+   {
+    "id": "energy",
+    "step": 1,
+    "topic": "Quantum mechanics",
+    "q": "An electron has tunneled through a wall. How does its energy compare with before?",
+    "ablocks": [
+     {
+      "p": "It is the same. The electron didn't climb the wall. What the wall reduces is the chance to be found behind it, not the energy."
+     }
+    ],
+    "instant": {
+     "type": "mc",
+     "answer": "c",
+     "options": [
+      {
+       "id": "a",
+       "label": "Lower, because crossing costs energy",
+       "misconception": "Friction costs energy. Here the chance gets smaller."
+      },
+      {
+       "id": "b",
+       "label": "Higher, because it had to borrow some",
+       "misconception": "It never stands on top of the wall."
+      },
+      {
+       "id": "c",
+       "label": "The same"
+      }
+     ]
+    }
+   },
+   {
+    "id": "needle",
+    "step": 4,
+    "topic": "Quantum mechanics",
+    "q": "The needle moves 0.2 nm away from the surface. The current was 1 nA. About how large is it now, in pA?",
+    "ablocks": [
+     {
+      "eq": "1\\ \\text{nA}\\times0.11\\times0.11\\approx13\\ \\text{pA}"
+     }
+    ],
+    "instant": {
+     "type": "number",
+     "value": 12.9,
+     "unit": "pA",
+     "units": [
+      {
+       "unit": "nA",
+       "factor": 1000
+      }
+     ],
+     "factor": 1.25
+    }
+   },
+   {
+    "id": "chair",
+    "step": 3,
+    "topic": "Quantum mechanics",
+    "q": "Explain in your own words why you never tunnel through a closed door.",
+    "ablocks": [
+     {
+      "p": "Your mass is enormous compared with an electron, and a door is thick. Both stand in the exponent. The chance isn't exactly zero, but it is so small that it never happens in the age of the universe."
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "OpenStax University Physics, Volume 3, 7.6: The Quantum Tunneling of Particles through Potential Barriers",
+    "url": "https://openstax.org/books/university-physics-volume-3/pages/7-6-the-quantum-tunneling-of-particles-through-potential-barriers"
+   }
+  ]
+ },
+ "levels": [
+  {
+   "type": "mc",
+   "level": 1,
+   "q": "What does it mean that a particle tunnels?",
+   "why": "It is found behind a wall that it doesn't have the energy to climb.",
+   "hint": "Compare with the ball and the hill.",
+   "id": "d1231-1",
+   "topic": "qm",
+   "options": [
+    {
+     "t": "It digs a hole in the wall",
+     "no": "The wall stays as it is."
+    },
+    {
+     "t": "It gets past a wall without the energy to climb it"
+    },
+    {
+     "t": "It gains energy from the wall",
+     "no": "Its energy stays the same."
+    }
+   ],
+   "a": 1
+  },
+  {
+   "type": "mc",
+   "level": 1,
+   "q": "Which change lets more electrons through?",
+   "why": "A thinner wall leaves more of the wave.",
+   "hint": "Where has the wave died less?",
+   "id": "d1231-2",
+   "topic": "qm",
+   "options": [
+    {
+     "t": "A thinner wall"
+    },
+    {
+     "t": "A higher wall",
+     "no": "More missing energy, faster decay."
+    },
+    {
+     "t": "A heavier particle",
+     "no": "More mass, faster decay."
+    }
+   ],
+   "a": 0
+  },
+  {
+   "type": "number",
+   "level": 2,
+   "q": "One layer of a material lets a tenth of the wave strength through. How much of the strength is left after three layers?",
+   "why": "$0.1^3=0.001$.",
+   "hint": "Same factor for each layer.",
+   "id": "d1231-3",
+   "topic": "qm",
+   "calc": "0.1**3",
+   "value": 0.001,
+   "unit": "1",
+   "units": {
+    "%": 0.01
+   },
+   "factor": 1.05
+  },
+  {
+   "type": "number",
+   "level": 3,
+   "q": "The missing energy is 2 eV. What is the decay rate κ of an electron, in 1/nm?",
+   "why": "$\\kappa=\\sqrt{2m(V-E)}/\\hbar=7.2$ per nm.",
+   "hint": "At 1 eV it is 5.1. How does it grow with energy?",
+   "id": "d1231-4",
+   "topic": "qm",
+   "calc": "sqrt(2*me*2*e)/hbar*1e-9",
+   "value": 7.245,
+   "unit": "1/nm",
+   "units": {
+    "1/m": 1e-09
+   },
+   "factor": 1.08
+  },
+  {
+   "type": "mc",
+   "level": 3,
+   "q": "A thick wall is made 10% thicker. It let 1 electron in 10 billion through. What is the new chance?",
+   "why": "The exponent grows by 10%: $10^{-10}$ becomes $10^{-11}$.",
+   "hint": "What happens to the exponent?",
+   "id": "d1231-5",
+   "topic": "qm",
+   "options": [
+    {
+     "t": "10% smaller",
+     "no": "The width stands in an exponent."
+    },
+    {
+     "t": "Half as large",
+     "no": "Work with the power of ten."
+    },
+    {
+     "t": "Ten times smaller"
+    }
+   ],
+   "a": 2
+  },
+  {
+   "type": "number",
+   "level": 3,
+   "q": "For a missing energy of 4 eV, by what factor does the tunneling current fall when the gap grows by 0.1 nm? Give the fraction that is left.",
+   "why": "$e^{-2\\kappa\\cdot0.1\\,\\text{nm}}$ with $\\kappa=10.2$ per nm gives 0.13.",
+   "hint": "First κ, then the square of the wave.",
+   "id": "d1231-6",
+   "topic": "qm",
+   "calc": "exp(-2*sqrt(2*me*4*e)/hbar*1e-10)",
+   "value": 0.12885,
+   "unit": "1",
+   "units": {
+    "%": 0.01
+   },
+   "factor": 1.1
+  },
+  {
+   "type": "number",
+   "level": 4,
+   "q": "A wall is 1 eV high. An electron with 0.5 eV meets it. The wall is 0.5 nm thick. What is the exact chance to cross?",
+   "why": "At half the height $T=1/\\cosh^2(\\kappa L)$ with $\\kappa L=1.81$, so $T=0.10$.",
+   "hint": "At half the height there is a simple exact formula in the third part.",
+   "id": "d1231-7",
+   "topic": "qm",
+   "calc": "1/cosh(sqrt(2*me*0.5*e)/hbar*0.5e-9)**2",
+   "value": 0.1015,
+   "unit": "1",
+   "units": {
+    "%": 0.01
+   },
+   "factor": 1.1
+  },
+  {
+   "type": "number",
+   "level": 4,
+   "q": "A current falls to one hundredth when the gap grows by 0.2 nm. What is the missing energy, in eV?",
+   "why": "$2\\kappa\\cdot0.2\\,\\text{nm}=\\ln100$, so $\\kappa=11.5$ per nm and $V-E=\\hbar^2\\kappa^2/2m=5.0$ eV.",
+   "hint": "Solve for κ first.",
+   "id": "d1231-8",
+   "topic": "qm",
+   "calc": "(hbar*log(100)/(4e-10))**2/(2*me)/e",
+   "value": 5.05,
+   "unit": "eV",
+   "units": {
+    "J": 6.242e+18
+   },
+   "factor": 1.1
+  },
+  {
+   "type": "mc",
+   "level": 5,
+   "q": "Two thick walls stand in a row with a small space between them. At certain energies nearly every electron gets through both. Why isn't this a contradiction?",
+   "why": "Waves that bounce back and forth between the walls add up when they fit in the space. The chances of single walls may be multiplied only if the waves don't add up like this.",
+   "hint": "What do waves do between two mirrors?",
+   "id": "d1231-9",
+   "topic": "qm",
+   "options": [
+    {
+     "t": "The walls become lower",
+     "no": "They don't change."
+    },
+    {
+     "t": "Waves reflected between the walls add up"
+    },
+    {
+     "t": "The electron is heated in between",
+     "no": "Its energy stays the same."
+    }
+   ],
+   "a": 1
+  }
+ ],
+ "quick": [
+  {
+   "topic": "Thermodynamics and statistical mechanics",
+   "q": "Outside it is −10 °C and the house is at 20 °C. What is the most heat that one joule of electric work can bring into the house, in joules?",
+   "a": "About 9.8 J. The best possible machine delivers $T_h/(T_h-T_c)=293/30$. It lifts heat that is already outside. Real heat pumps reach only part of this.",
+   "instant": {
+    "type": "number",
+    "value": 9.77,
+    "unit": "J",
+    "units": [
+     {
+      "unit": "kJ",
+      "factor": 1000
+     }
+    ],
+    "factor": 1.06
+   }
+  },
+  {
+   "topic": "Electricity and magnetism",
+   "q": "Two metal sheets face each other with a voltage between them, like a charged capacitor. You swap plus and minus. What happens to the force between them?",
+   "a": "Nothing changes: they still attract. Both charges change sign, and the force depends on their product.",
+   "instant": {
+    "type": "mc",
+    "answer": "a",
+    "options": [
+     {
+      "id": "a",
+      "label": "They attract as before"
+     },
+     {
+      "id": "b",
+      "label": "They now repel",
+      "misconception": "Both charges flip, so the product keeps its sign."
+     },
+     {
+      "id": "c",
+      "label": "The force vanishes",
+      "misconception": "Opposite charges still sit on the two sheets."
+     }
+    ]
+   }
+  },
+  {
+   "topic": "Thermodynamics and statistical mechanics",
+   "q": "In early January the Earth is closest to the Sun. Why is it winter in the north anyway?",
+   "a": "The seasons come from the tilt of the Earth's axis. In January the north leans away from the Sun, so sunlight comes in low and days are short. The distance changes by only about 3% over the year.",
+   "instant": {
+    "type": "mc",
+    "answer": "c",
+    "options": [
+     {
+      "id": "a",
+      "label": "Sunlight needs months to warm the air",
+      "misconception": "The delay is weeks, and it isn't the cause."
+     },
+     {
+      "id": "b",
+      "label": "The Earth is really farthest away in January",
+      "misconception": "It is closest then."
+     },
+     {
+      "id": "c",
+      "label": "The northern half leans away from the Sun"
+     }
+    ]
+   }
+  },
+  {
+   "topic": "Quantum mechanics",
+   "q": "A gas of molecules is cooled until the molecules still fly around but hardly rotate. Why does the rotation stop first?",
+   "a": "Rotation comes in energy steps. When the typical heat energy is much smaller than the first step, collisions can't start a rotation. The steps for flying through a large box are so tiny that flying goes on.",
+   "instant": {
+    "type": "mc",
+    "answer": "b",
+    "options": [
+     {
+      "id": "a",
+      "label": "Rotation has more friction",
+      "misconception": "A free molecule has no friction."
+     },
+     {
+      "id": "b",
+      "label": "The first step of rotation costs too much energy"
+     },
+     {
+      "id": "c",
+      "label": "The molecules freeze into a solid",
+      "misconception": "Here it is still a gas."
+     }
+    ]
+   }
+  },
+  {
+   "topic": "Estimates and measurement",
+   "q": "Clocks tick faster higher up. Near the ground the rate grows by about 1.1 parts in 10¹⁶ per meter. How many microseconds does a clock on a mountain 3000 m high gain per year over one at sea level?",
+   "a": "$1.09\\times10^{-16}\\times3000\\times3.16\\times10^7\\,\\text{s}\\approx10$ µs. Today's field story is about clocks that see this over a millimeter.",
+   "instant": {
+    "type": "number",
+    "value": 10.3,
+    "unit": "µs",
+    "units": [
+     {
+      "unit": "s",
+      "factor": 1000000.0
+     },
+     {
+      "unit": "ms",
+      "factor": 1000
+     }
+    ],
+    "factor": 1.15
+   }
+  }
+ ],
+ "estimates": [
+  {
+   "type": "number",
+   "id": "heat-recoil",
+   "topic": "Estimates and measurement",
+   "q": "A space probe has a mass of 250 kg. It sends 65 W more heat forward than backward. How strongly does this slow it down?",
+   "calc": "65/c/250",
+   "value": 8.67e-10,
+   "unit": "m/s²",
+   "units": [],
+   "factor": 1.3,
+   "steps": [
+    {
+     "eq": "F=\\frac Pc=\\frac{65}{3\\times10^8}\\approx2.2\\times10^{-7}\\ \\text{N}"
+    },
+    {
+     "p": "Light and heat radiation carry momentum: power divided by the speed of light. Divide by 250 kg and you get $8.7\\times10^{-10}$ m/s². That is the size of the riddle in today's paper."
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "id": "sheet-pull",
+   "topic": "Estimates and measurement",
+   "q": "Two metal sheets are 50 nm apart with 10 V between them and nothing else. With what pressure do they pull at each other?",
+   "calc": "0.5*eps0*(10/50e-9)**2",
+   "value": 177083,
+   "unit": "Pa",
+   "units": [
+    {
+     "unit": "kPa",
+     "factor": 1000
+    },
+    {
+     "unit": "bar",
+     "factor": 100000.0
+    }
+   ],
+   "factor": 1.3,
+   "steps": [
+    {
+     "eq": "p=\\tfrac12\\varepsilon_0E^2,\\qquad E=\\frac{10\\ \\text{V}}{50\\ \\text{nm}}=2\\times10^8\\ \\text{V/m}"
+    },
+    {
+     "p": "This gives about 180,000 Pa, almost twice the pressure of the air."
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "term": "Tunneling",
+   "intuition": "The wave leaks through a wall that the particle can't climb.",
+   "def": "Crossing a region where the particle has less energy than the barrier.",
+   "eq": "T\\sim e^{-2\\kappa L}"
+  },
+  {
+   "term": "Energy barrier",
+   "intuition": "The hill between two valleys.",
+   "def": "A region where being there costs more energy than the particle has."
+  },
+  {
+   "term": "Latent heat",
+   "intuition": "Energy that changes ice into water, not its temperature.",
+   "def": "The heat taken up or given off when a substance changes its state at constant temperature.",
+   "eq": "Q=mL"
+  },
+  {
+   "term": "Gravitational redshift",
+   "intuition": "Clocks higher up tick a little faster.",
+   "def": "The change of a clock's rate with height in gravity.",
+   "eq": "\\frac{\\Delta f}{f}=\\frac{g\\,\\Delta h}{c^2}"
+  },
+  {
+   "term": "Radiation recoil",
+   "intuition": "A flashlight pushes back on your hand, just very weakly.",
+   "def": "The force on a body that sends out light or heat in one direction.",
+   "eq": "F=P/c"
+  }
+ ],
+ "question": {
+  "topic": "How thick does the ice get?",
+  "q": "A calm lake has just begun to freeze. The air stays at −10 °C. How does the thickness of the ice grow with time? Estimate it after one day and after a month. Why doesn't the whole lake freeze?",
+  "scales": "Ice: heat conductivity 2.2 W/(m·K), density 917 kg/m³, heat released on freezing 334 kJ/kg.",
+  "hints": [
+   "Freezing gives off heat. Which way must it go, and what is in its way?",
+   "Write the heat flow through ice of thickness $h$. How much new ice does this heat flow pay for?"
+  ],
+  "answer": [
+   [
+    "The ice is its own blanket. ",
+    "New ice forms at the bottom, where the water is. The heat it releases must go up through the ice that is already there. The thicker the ice, the slower it grows."
+   ],
+   [
+    "Write the balance. ",
+    "Per area, heat flowing up equals heat released: $$\\kappa\\,\\frac{\\Delta T}{h}=\\rho L\\,\\frac{dh}{dt}.$$ Here $\\kappa$ is the heat conductivity of ice, $\\Delta T$ the 10 degrees between water and air, $\\rho$ the density and $L$ the heat released per kilogram."
+   ],
+   [
+    "Solve it. ",
+    "Multiplying by $h$ gives a constant rate for $h^2$: $$h=\\sqrt{\\frac{2\\kappa\\,\\Delta T\\,t}{\\rho L}}.$$ Four times the time gives only twice the ice. One day gives 11 cm and 30 days 61 cm."
+   ],
+   [
+    "What was left out. ",
+    "Still air and snow on top also insulate, so real ice is thinner, above all in the first days. Don't use this estimate to decide whether ice is safe. The lake survives because ice floats and protects the water below."
+   ]
+  ],
+  "field": "The same square root appears when a layer of rust-like oxide grows on a hot surface: what has already formed slows what comes next.",
+  "followups": [
+   "The air is at −20 °C instead. How much thicker is the ice after the same time?",
+   "Snow conducts heat much worse than ice. What does a thin layer of it do to the growth?"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Small things that move in odd ways",
+   "items": [
+    {
+     "field": "biophysics and biology",
+     "url": "https://doi.org/10.1038/s41467-026-79865-z",
+     "title": "Metachronal wave dynamics encode multimodal swimming in ciliated unicellular predators",
+     "src": "Aikaterini Maria Kourkoulou, Maggie Liu, Arnold J. T. M. Mathijssen et al. · Nature Communications · Dec 30, 2026",
+     "what": "A one-celled hunter swims with two belts of tiny beating hairs. High-speed video shows that even waves of beating go straight, uneven ones curve, and reversed ones turn the cell around.",
+     "why": "It steers without a brain or a rudder, only by the timing of its hairs.",
+     "tag": "cool"
+    },
+    {
+     "field": "fluids and plasma",
+     "url": "https://doi.org/10.1038/s41467-026-79472-y",
+     "title": "Interfacial mechanisms of gas-bubble friction",
+     "src": "Shishuang Zhang, Huadong Tian, Jiajun Li et al. · Nature Communications · Dec 30, 2026",
+     "what": "How hard is it to push a gas bubble along a wall under water? The team measured it with a very fine force sensor. Friction sets in once the bubble attaches to the surface. Oxygen bubbles rub more than air, nitrogen or carbon dioxide.",
+     "why": "Bubbles look slippery. Look for the explanation in the thin line where gas, water and wall meet.",
+     "tag": "useful"
+    },
+    {
+     "field": "biophysics and biology",
+     "url": "https://doi.org/10.1038/s41467-026-79550-1",
+     "title": "Plant protoplasts display phytopodia",
+     "src": "Johanna E. M. Dickmann, Marjolaine Martin, Claire Lionnet et al. · Nature Communications · Dec 30, 2026",
+     "what": "Plant cells without their stiff wall were thought to be plain round balls. Here many of them grow dots or long thin arms, usually 1 to 20 µm long and up to 200 µm.",
+     "why": "A simple picture from the textbook gets an exception you can see in a microscope.",
+     "tag": "cool"
+    }
+   ]
+  },
+  {
+   "name": "Planets, stones and earthquakes",
+   "items": [
+    {
+     "field": "astronomy and space",
+     "url": "https://doi.org/10.1038/s41467-026-79862-2",
+     "title": "Chondrule fragments in particles from the carbonaceous asteroid (101955) Bennu",
+     "src": "Kathie L. Thomas-Keprta, Loan Le, Simon J. Clemett et al. · Nature Communications · Dec 30, 2026",
+     "what": "In the dust that a probe brought back from asteroid Bennu, less than 1% of the particles hold pieces of chondrules, small grains known from meteorites. Measurements from a distance had given little reason to expect them.",
+     "why": "A sample in the hand can correct a good measurement from far away.",
+     "tag": "useful"
+    },
+    {
+     "field": "astronomy and space",
+     "url": "https://doi.org/10.3847/2041-8213/aecf69",
+     "title": "Magellan II/WINERED Detects a Strong Atmospheric Outflow on the Sub-Neptune GJ 3090b*",
+     "src": "Shreyas Vissapragada, Zifan Lin, Annabella Meech et al. · The Astrophysical Journal Letters · Dec 30, 2026",
+     "what": "When this planet passes in front of its star, helium around it blocks up to 2% of the light at one color. The planet is losing its air. The authors estimate that it lasts about 300 million years.",
+     "why": "You can watch a planet evaporate by looking at the right color.",
+     "tag": "big"
+    },
+    {
+     "field": "earth and climate",
+     "url": "https://doi.org/10.1038/s41467-026-79533-2",
+     "title": "Geophysical conditions favoring precursory slip before major earthquakes",
+     "src": "Peng Dong, Kaiwen Xia, Aitaro Kato et al. · Nature Communications · Dec 30, 2026",
+     "what": "Some large earthquakes are preceded by a slow, quiet slip. In the laboratory the team finds when it is strong: on smooth faults under low pressure. At higher pressure it fades.",
+     "why": "It explains why nature and earlier laboratory tests seemed to disagree. It is not a way to predict earthquakes yet.",
+     "tag": "useful"
+    }
+   ]
+  },
+  {
+   "name": "Useful materials",
+   "items": [
+    {
+     "field": "materials and applied physics",
+     "url": "https://doi.org/10.1038/s41467-026-80007-8",
+     "title": "Hierarchical-structured metal–insulator framework with strong infrared emission for passive self-cooling electronics",
+     "src": "Feng Gao, Zhiying Yin, Jiangtao Zhu et al. · Nature Communications · Dec 30, 2026",
+     "what": "Bare metal conducts well but is bad at giving off heat as infrared light. A metal network with a rough polymer surface does both. In direct sun it stayed about 6 °C cooler than its surroundings.",
+     "why": "Two properties that usually exclude each other, split between two parts of one material.",
+     "tag": "big"
+    }
+   ]
+  }
+ ],
+ "paper": {
+  "title": "Support for the thermal origin of the Pioneer anomaly",
+  "url": "https://arxiv.org/abs/1204.2507",
+  "src": "Slava G. Turyshev, Viktor T. Toth, Gary Kinsella et al. · 2012",
+  "why": "Two space probes slowed down a tiny bit more than gravity allows. Was something wrong with our laws? This paper checks a plainer suspect first: the probes' own heat.",
+  "abstract": "The authors built a detailed computer model of how the two Pioneer probes give off heat, based on design documents and the temperatures the probes sent home. The heat leaves unevenly and pushes back on the probe. This push agrees with the observed slowing, and no unexplained part remains.",
+  "guide": [
+   "Before reading, list three ordinary things that could push a probe far from the Sun. How would each of them change over the years?",
+   "Do the first estimate of today. How much uneven heat is enough?",
+   "The authors find the push in two independent ways: from the heat model and from the radio signal. Why is it important that these don't use the same data?",
+   "What would have convinced you that new physics was needed after all?"
+  ]
+ },
+ "reading": [
+  {
+   "title": "Resolving the gravitational redshift within a millimeter atomic sample",
+   "url": "https://arxiv.org/abs/2109.12238",
+   "src": "Tobias Bothwell, Colin J. Kennedy, Alexander Aeppli et al. · 2021",
+   "why": "The newest step in the field story. Read the abstract and the first page, then find the plot of clock rate against height."
+  },
+  {
+   "title": "Optical Atomic Clocks",
+   "url": "https://arxiv.org/abs/1407.3493",
+   "src": "Andrew D. Ludlow, Martin M. Boyd, Jun Ye, Ekkehard Peik, Piet O. Schmidt · 2014",
+   "why": "A long review. The introduction explains in plain terms why a faster ticking makes a better clock."
+  }
+ ],
+ "field": {
+  "topic": "A clock that notices one millimeter",
+  "part": "Quantum and relativity",
+  "story": [
+   "A clock is something that swings, and someone who counts. A pendulum swings once a second. Since 1967 the second has been defined by cesium atoms, which swing 9,192,631,770 times in that time.",
+   "Light swings tens of thousands of times faster still. A clock that counts it divides time into much finer steps. Atoms tell the laser which color is exactly right, and the laser does the ticking.",
+   "Einstein said that clocks run faster higher up. Near the ground the effect is one part in $10^{16}$ per meter. In 2010 a group in Boulder raised one optical clock by about a third of a meter and saw it.",
+   "In 2013 another Boulder group held many strontium atoms in a grid made of light and reached an accuracy of 6 parts in $10^{18}$. In 2021 they compared the top and the bottom of one cloud of atoms only a millimeter tall. The top ticked faster, by about one part in $10^{19}$, as Einstein's theory says."
+  ],
+  "timeline": [
+   [
+    "1967",
+    "The second is defined by cesium atoms."
+   ],
+   [
+    "2010",
+    "Two clocks at different heights: a third of a meter is enough."
+   ],
+   [
+    "2013",
+    "A strontium clock reaches 6 parts in 10¹⁸."
+   ],
+   [
+    "2021",
+    "The effect appears within one millimeter."
+   ]
+  ],
+  "groups": [
+   {
+    "who": "Jun Ye, Tobias Bothwell and colleagues",
+    "where": "JILA, Boulder, Colorado",
+    "role": "Clocks with many atoms",
+    "how": "Hold many strontium atoms in a grid of light and average over all of them.",
+    "key": [
+     {
+      "title": "An Optical Lattice Clock with Accuracy and Stability at the 10⁻¹⁸ Level",
+      "url": "https://arxiv.org/abs/1309.1137",
+      "year": 2013
+     },
+     {
+      "title": "Resolving the gravitational redshift within a millimeter atomic sample",
+      "url": "https://arxiv.org/abs/2109.12238",
+      "year": 2021
+     }
+    ]
+   },
+   {
+    "who": "C. W. Chou, David Wineland and colleagues",
+    "where": "National Institute of Standards and Technology, Boulder, Colorado",
+    "role": "Clocks with one ion",
+    "how": "Compare two clocks, each with a single charged aluminum atom, and lift one of them.",
+    "key": [
+     {
+      "title": "Optical Clocks and Relativity",
+      "url": "https://doi.org/10.1126/science.1192720",
+      "year": 2010
+     }
+    ]
+   }
+  ],
+  "open": [
+   "If every clock depends on its height, what should the whole world call the same time?",
+   "Could a clock find a cave or a body of magma below the ground?"
+  ]
+ },
+ "summary": [
+  "An electron can cross a thin wall because its wave only dies away gradually inside.",
+  "Each extra bit of width multiplies the chance by the same small number.",
+  "A microscope uses this to feel single atoms.",
+  "Ice grows as the square root of time, because it is its own blanket.",
+  "Before new physics, check the plain suspects: heat alone explained the slowing space probes."
+ ]
+}
