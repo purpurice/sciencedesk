@@ -1,91 +1,138 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "by": "an AI (Claude)",
  "fields": {
   "condensed matter": [
    {
-    "title": "Signatures of a Kondo insulator in a multilayer moiré Superlattice",
-    "url": "https://doi.org/10.1038/s41467-026-78687-3",
-    "journal": "Nature Communications",
-    "date": "2026-12-30",
-    "new": "Signs of a Kondo insulator, an insulator held together by paired spins, in a stack of atom-thin layers. Until now it was known mainly from compounds with heavy elements."
+    "title": "Direct observation of nonlinear hydrodynamic electron flow in graphene",
+    "url": "https://arxiv.org/abs/2612.50093",
+    "journal": "arXiv",
+    "date": "2027-01-01",
+    "new": "Pictures of electrons flowing so fast that their inertia shows: the flow looks different before and after a narrow gap. Earlier pictures showed only slow flow."
    }
   ],
-  "fluids and plasma": [
+  "quantum and atoms": [
    {
-    "title": "Interfacial mechanisms of gas-bubble friction",
-    "url": "https://doi.org/10.1038/s41467-026-79472-y",
-    "journal": "Nature Communications",
-    "date": "2026-12-30",
-    "new": "Measures the friction of single gas bubbles on a wall directly. Its molecular origin had been unclear."
+    "title": "Fractional and Integer Thouless Pumping in $\\mathbb{Z}_N$ Lattice Gauge Theories on a Quantum Computer",
+    "url": "https://arxiv.org/abs/2612.50217",
+    "journal": "arXiv",
+    "date": "2027-01-01",
+    "new": "On a quantum computer, pairs of particles are pumped along a chain, a whole pair per cycle or exactly half a pair. The half step is a sign of several equal ground states."
    }
   ],
-  "astronomy and space": [
+  "optics and photonics": [
    {
-    "title": "Chondrule fragments in particles from the carbonaceous asteroid (101955) Bennu",
-    "url": "https://doi.org/10.1038/s41467-026-79862-2",
-    "journal": "Nature Communications",
-    "date": "2026-12-30",
-    "new": "Finds chondrule pieces in the Bennu samples, which remote measurements had not led anyone to expect."
-   },
-   {
-    "title": "Magellan II/WINERED Detects a Strong Atmospheric Outflow on the Sub-Neptune GJ 3090b*",
-    "url": "https://doi.org/10.3847/2041-8213/aecf69",
-    "journal": "The Astrophysical Journal Letters",
-    "date": "2026-12-30",
-    "new": "Helium shows strong gas loss from the planet GJ 3090b, and a much shorter life of its atmosphere than reported before."
-   }
-  ],
-  "statistical and nonlinear physics": [
-   {
-    "title": "Predicting nonlinear response to strong perturbations in nonequilibrium kinetic schemes",
-    "url": "https://doi.org/10.1073/pnas.2621824124",
-    "journal": "Proceedings of the National Academy of Sciences",
-    "date": "2026-12-30",
-    "new": "An exact link between the weak and the strong response of a driven system. A general theory far from equilibrium was missing."
-   }
-  ],
-  "biophysics and biology": [
-   {
-    "title": "Metachronal wave dynamics encode multimodal swimming in ciliated unicellular predators",
-    "url": "https://doi.org/10.1038/s41467-026-79865-z",
-    "journal": "Nature Communications",
-    "date": "2026-12-30",
-    "new": "Follows the waves of beating hairs while a cell swims freely and turns, and ties each pattern to a kind of motion."
-   },
-   {
-    "title": "Plant protoplasts display phytopodia",
-    "url": "https://doi.org/10.1038/s41467-026-79550-1",
-    "journal": "Nature Communications",
-    "date": "2026-12-30",
-    "new": "Shows that bare plant cells can grow long thin arms. They were thought to be simple round balls."
+    "title": "The Abbe limit and optical super-resolution",
+    "url": "https://arxiv.org/abs/2612.49437",
+    "journal": "arXiv",
+    "date": "2027-01-01",
+    "new": "A formula for how fine a microscope can see beyond the known limit for light. It includes the noise and how sure you want to be."
    }
   ],
   "materials and applied physics": [
    {
-    "title": "Hierarchical-structured metal–insulator framework with strong infrared emission for passive self-cooling electronics",
-    "url": "https://doi.org/10.1038/s41467-026-80007-8",
-    "journal": "Nature Communications",
+    "title": "Electrically Driven Ionic Redistribution Stabilizes Perovskite/Silicon Tandems",
+    "url": "https://doi.org/10.1002/adma.76343",
+    "journal": "Advanced Materials",
     "date": "2026-12-30",
-    "new": "One material that conducts electricity and also sheds heat as infrared light. In plain metals one excludes the other."
+    "new": "A solar cell of two stacked materials reaches 33.35% and is kept stable by moving charged atoms with a voltage."
    }
   ],
-  "earth and climate": [
+  "astronomy and space": [
    {
-    "title": "Geophysical conditions favoring precursory slip before major earthquakes",
-    "url": "https://doi.org/10.1038/s41467-026-79533-2",
-    "journal": "Nature Communications",
-    "date": "2026-12-30",
-    "new": "Shows when slow slip comes before an earthquake in the laboratory, and settles why field and laboratory had disagreed."
+    "title": "Not the Black Hole: Gaia Resolves a Flare in an Active Galaxy into a Likely Supernova beside the Nucleus",
+    "url": "https://arxiv.org/abs/2612.51160",
+    "journal": "arXiv",
+    "date": "2027-01-01",
+    "new": "A flare blamed on a black hole was most likely a star exploding next to it. Gaia's position measurement separates the two."
+   },
+   {
+    "title": "Evidence of Aqueous Alteration on the Collisionally Processed Surface of a Jupiter Trojan",
+    "url": "https://doi.org/10.3847/2041-8213/aed0b5",
+    "journal": "The Astrophysical Journal Letters",
+    "date": "2026-12-31",
+    "new": "Webb sees carbon dioxide and traces of water's work on a second broken asteroid near Jupiter's path."
+   }
+  ],
+  "particles and nuclei": [
+   {
+    "title": "Neutron magicity at N = 8 preserved in B 13",
+    "url": "https://doi.org/10.1103/1slx-q6ps",
+    "journal": "Physical Review C",
+    "date": "2026-12-31",
+    "new": "Checks in a direct way whether eight neutrons still form a closed shell in the nucleus boron-13. They do."
+   }
+  ],
+  "statistical and nonlinear physics": [
+   {
+    "title": "Switching the Mpemba Effect by Circulation Reversal",
+    "url": "https://arxiv.org/abs/2612.49399",
+    "journal": "arXiv",
+    "date": "2027-01-01",
+    "new": "Calculates that reversing a circular motion alone can switch on or off the effect that hot systems settle faster than colder ones."
+   }
+  ],
+  "fluids and plasma": [
+   {
+    "title": "The origin and growth of inertial drag in porous media",
+    "url": "https://arxiv.org/abs/2612.49286",
+    "journal": "arXiv",
+    "date": "2027-01-01",
+    "new": "Shows where in the pores of a material fast flow loses extra energy, with 4025 computer simulations."
+   }
+  ],
+  "biophysics and biology": [
+   {
+    "title": "Reinforcement learning of circling-and-wandering under information-scarce conditions",
+    "url": "https://arxiv.org/abs/2612.49282",
+    "journal": "arXiv",
+    "date": "2027-01-01",
+    "new": "A computer model learns by trial when a swimming cell should circle and when it should wander to find its target."
+   }
+  ],
+  "chemistry": [
+   {
+    "title": "Hydrodefluorination of Volatile Fluorocarbons Enabled by Silylium Cations in Methyldichlorosilane at Near‐Ambient Temperature",
+    "url": "https://doi.org/10.1002/anie.6473741",
+    "journal": "Angewandte Chemie International Edition",
+    "date": "2026-12-31",
+    "new": "A new activator breaks some of the most stubborn fluorine gases near room temperature."
+   }
+  ],
+  "electrical engineering": [
+   {
+    "title": "Microwave Inactivation of Respiratory Viruses: An Overall Assessment",
+    "url": "https://arxiv.org/abs/2612.49423",
+    "journal": "arXiv",
+    "date": "2027-01-01",
+    "new": "Recalculates an old claim that microwaves can destroy viruses in the air. The fields needed are far above what is safe for people."
    }
   ],
   "computer science and AI": [
    {
-    "title": "Low-rank structures make forgetting adversarial, hence catastrophic",
-    "url": "https://doi.org/10.1073/pnas.2609957124",
-    "journal": "Proceedings of the National Academy of Sciences",
-    "date": "2026-12-30",
-    "new": "Explains why deep networks forget: new learning hits the most sensitive parts of old memories. Earlier work looked mostly at shallow networks."
+    "title": "Derail, Then Repair: How a Chat Template Inflates Reported RL Gains in Math Language Models",
+    "url": "https://arxiv.org/abs/2612.49352",
+    "journal": "arXiv",
+    "date": "2027-01-01",
+    "new": "Shows that part of a reported training gain only repairs damage done by the test format."
+   }
+  ],
+  "mathematics": [
+   {
+    "title": "Periodic Emergence and Persistence of Localized Patterns in a Chaotic Meta-Fibonacci Sequence",
+    "url": "https://arxiv.org/abs/2612.50050",
+    "journal": "arXiv",
+    "date": "2027-01-01",
+    "new": "Proves, with a computer's help and one assumption, that a fixed pattern keeps returning in a chaotic number sequence."
+   }
+  ],
+  "earth and climate": [
+   {
+    "title": "Resolving Retained Thin Sea Ice at Kilometer Scales in Ross Sea Coastal Polynyas",
+    "url": "https://doi.org/10.1029/2026gl125877",
+    "journal": "Geophysical Research Letters",
+    "date": "2026-12-31",
+    "new": "Two satellites together measure thin sea ice near Antarctica at a scale of kilometers. It is thinner than an older data set says."
    }
   ]
  }

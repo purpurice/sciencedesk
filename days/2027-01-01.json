@@ -1,0 +1,867 @@
+{
+ "date": "2027-01-01",
+ "area": "astronomy and space",
+ "takeaway": "A star rings like a bell. The step between its notes tells you how dense it is, even if the star is only a point of light.",
+ "lesson": {
+  "id": "ringing-stars",
+  "topic": "Estimates and measurement",
+  "title": "How can you look inside a star by listening to it?",
+  "goal": "By the end you can explain why a star has notes, read its density from them, and say how this gives the size of a planet.",
+  "mins": 12,
+  "steps": [
+   {
+    "h": "Only some notes fit",
+    "blocks": [
+     {
+      "p": "Pluck a guitar string. Both ends are held still. A wave runs to the end, comes back, and meets itself. Only waves that fit between the ends survive. That is why a string has certain notes and no others."
+     },
+     {
+      "fig": "sim:string?n=3",
+      "cap": "Change the number of bumps n. Each one is a note of the string."
+     },
+     {
+      "p": "The lowest note has one bump, the next has two, and so on. If a wave runs at speed $v$ along a string of length $L$, the notes are"
+     },
+     {
+      "eq": "f_n=n\\,\\frac{v}{2L}"
+     },
+     {
+      "p": "$f_n$ is how often the string swings per second. Look at the distance between two neighboring notes. It is always $v/2L$. This is one divided by the time a wave needs to run to the far end and back."
+     },
+     {
+      "for": "basic",
+      "title": "Picture the spacing",
+      "blocks": [
+       {
+        "p": "Say a wave needs a hundredth of a second to go to the end and back. Then the notes are 100, 200, 300 swings per second. The step is always 100."
+       }
+      ]
+     },
+     {
+      "ask": "A wave needs 0.02 s to run to the end of a string and back. How far apart are neighboring notes?",
+      "options": [
+       "50 per second",
+       "100 per second",
+       "0.02 per second"
+      ],
+      "a": "50 per second",
+      "why": "The step is one divided by the round trip: 1/0.02 s = 50 per second."
+     }
+    ]
+   },
+   {
+    "h": "A star is a bell of gas",
+    "blocks": [
+     {
+      "p": "A star is a ball of hot gas, and sound runs through gas. At the surface the gas becomes so thin that sound turns back. So sound is trapped inside, and a star has notes as well."
+     },
+     {
+      "p": "Who rings the bell? The star does it itself. Below the surface of the Sun hot gas boils up and sinks again. This noise hits all notes at once, and the ones that fit keep ringing."
+     },
+     {
+      "p": "The strongest notes of the Sun swing once in about five minutes, far too slow for an ear. No sound reaches us through empty space either. We see the ringing: the surface moves up and down, and the star gets brighter and dimmer by a few parts in a million."
+     },
+     {
+      "for": "basic",
+      "title": "Why does nobody hear it?",
+      "blocks": [
+       {
+        "p": "Sound needs something to shake. Between the Sun and the Earth there is almost nothing. Light has no such problem, so we watch the surface move."
+       }
+      ]
+     },
+     {
+      "for": "deep",
+      "title": "The string is only a model",
+      "blocks": [
+       {
+        "p": "A string has two fixed ends. Sound in a star runs through the inside, where it is fast, and turns at the surface, where it is slow. The notes of a star are evenly spaced only for high notes. Waves can also run around the star at an angle. They give extra notes between the main ones."
+       }
+      ]
+     },
+     {
+      "ask": "What keeps the Sun ringing?",
+      "options": [
+       "Sound from its planets",
+       "Boiling gas below its surface",
+       "Flashes of light from its center"
+      ],
+      "a": "Boiling gas below its surface",
+      "why": "Rising and sinking gas makes noise all the time, and the fitting notes keep going."
+     }
+    ]
+   },
+   {
+    "h": "The step tells the density",
+    "blocks": [
+     {
+      "p": "For the Sun the step between main notes is 135 millionths of a swing per second, or 135 µHz. For a wave that runs straight through the star, the center plays the part of one end of the string and the surface the other. One divided by the step is the time of a round trip, from the surface to the center and back:"
+     },
+     {
+      "eq": "\\frac{1}{135\\times10^{-6}\\ \\text{per second}}\\approx7400\\ \\text s\\approx2\\ \\text{hours}"
+     },
+     {
+      "p": "So sound needs about one hour from the surface of the Sun to its center."
+     },
+     {
+      "p": "Now squeeze a star. Its gravity gets stronger, so the gas inside has to be hotter to hold it up. Sound is faster in hotter gas, and the way is shorter. Both make the step larger. The calculation gives a simple rule:"
+     },
+     {
+      "eq": "\\Delta f\\propto\\sqrt{\\rho}"
+     },
+     {
+      "p": "$\\Delta f$ is the step between notes, and $\\rho$ is the average density of the star. A star with half the step of the Sun has a quarter of its density."
+     },
+     {
+      "for": "basic",
+      "title": "Use the rule backward",
+      "blocks": [
+       {
+        "p": "Divide the step of the star by 135. Square it. That is the density compared with the Sun. Example: a step of 13.5 is one tenth, so the density is one hundredth."
+       }
+      ]
+     },
+     {
+      "for": "deep",
+      "title": "Where does the root come from?",
+      "blocks": [
+       {
+        "p": "Gravity at the surface is $g\\sim GM/R^2$. The pressure must carry the gas: $P\\sim\\rho gR\\sim G\\rho M/R$. Sound runs at $v\\sim\\sqrt{P/\\rho}\\sim\\sqrt{GM/R}$. The step is $v/R\\sim\\sqrt{GM/R^3}\\sim\\sqrt{G\\rho}$. Only the density is left."
+       }
+      ]
+     },
+     {
+      "ask": "A red giant has a step that is 10 times smaller than the Sun's. How does its average density compare?",
+      "options": [
+       "10 times smaller",
+       "100 times smaller",
+       "The same"
+      ],
+      "a": "100 times smaller",
+      "why": "The density goes with the square of the step: one tenth squared is one hundredth."
+     }
+    ]
+   },
+   {
+    "h": "From a note to a planet",
+    "blocks": [
+     {
+      "p": "When a planet passes in front of its star, the star gets a little dimmer. The dip tells you how big the planet is compared with the star. But how big is the star? From far away it is a point."
+     },
+     {
+      "p": "The notes help. They give the density. Add the temperature of the star, which you read from its color, and the pitch of the strongest notes. Together they give the star's radius and mass. Then the dip gives the planet in kilometers."
+     },
+     {
+      "p": "The space telescope Kepler did this on a large scale. In 2011 a team reported ringing in 500 stars similar to the Sun. That was enough to compare the masses of real stars with the models of our galaxy."
+     },
+     {
+      "for": "deep",
+      "title": "How a dip gives a size",
+      "blocks": [
+       {
+        "p": "The planet covers a disk of radius $R_p$ on a disk of radius $R_s$. The lost light is $(R_p/R_s)^2$. An Earth in front of the Sun takes away $(6371/696000)^2$, about 84 parts in a million. An error of 10% in the star is an error of 10% in the planet."
+       }
+      ]
+     },
+     {
+      "ask": "The star turns out to be twice as large as you thought. The dip is the same. What happens to your planet?",
+      "options": [
+       "It is also twice as large",
+       "It is half as large",
+       "Nothing, the dip is the same"
+      ],
+      "a": "It is also twice as large",
+      "why": "The dip only gives the ratio of planet to star. Double the star and you double the planet."
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "id": "rs1",
+    "step": 1,
+    "topic": "Estimates and measurement",
+    "q": "A string has notes at 220, 440 and 660 swings per second. How long does a wave need to run to the end and back, in milliseconds?",
+    "ablocks": [
+     {
+      "p": "The step is 220 per second. One divided by 220 is 0.0045 s, or 4.5 ms."
+     }
+    ],
+    "instant": {
+     "type": "number",
+     "value": 4.545,
+     "unit": "ms",
+     "units": [
+      {
+       "unit": "s",
+       "factor": 1000
+      }
+     ],
+     "factor": 1.08
+    }
+   },
+   {
+    "id": "rs2",
+    "step": 2,
+    "topic": "Estimates and measurement",
+    "q": "How do astronomers notice that a distant star is ringing?",
+    "ablocks": [
+     {
+      "p": "The light of the star goes up and down by a few parts in a million, in time with the ringing. Sound can't cross empty space."
+     }
+    ],
+    "instant": {
+     "type": "mc",
+     "answer": "c",
+     "options": [
+      {
+       "id": "a",
+       "label": "They pick up its sound with a sensitive microphone",
+       "misconception": "Sound can't cross empty space."
+      },
+      {
+       "id": "b",
+       "label": "The star changes its place in the sky",
+       "misconception": "The ringing moves the surface in and out, not the star as a whole."
+      },
+      {
+       "id": "c",
+       "label": "Its brightness goes up and down a tiny bit"
+      }
+     ]
+    }
+   },
+   {
+    "id": "rs3",
+    "step": 3,
+    "topic": "Estimates and measurement",
+    "q": "A star has a step of 67.5 µHz. The Sun has 135 µHz and an average density of 1.41 g/cm³. What is the density of the star, in g/cm³?",
+    "ablocks": [
+     {
+      "p": "Half the step means a quarter of the density: $1.41/4=0.35$ g/cm³. This star would float on water."
+     }
+    ],
+    "instant": {
+     "type": "number",
+     "value": 0.3525,
+     "unit": "g/cm³",
+     "units": [
+      {
+       "unit": "kg/m³",
+       "factor": 0.001
+      }
+     ],
+     "factor": 1.08
+    }
+   },
+   {
+    "id": "rs4",
+    "step": 4,
+    "topic": "Estimates and measurement",
+    "q": "Explain in two or three sentences: why does listening to a star help to measure its planet?",
+    "ablocks": [
+     {
+      "p": "The dip in the light gives only the ratio of planet to star. The notes of the star give its density, and with its temperature and the pitch of the strongest notes you get its size. Multiply the ratio by the size, and you have the planet."
+     }
+    ]
+   }
+  ],
+  "recap": [
+   "Trapped waves make notes. The step between notes is one divided by the time of a round trip.",
+   "A star rings because boiling gas shakes it. We see it as tiny changes of brightness.",
+   "The step grows with the square root of the average density.",
+   "Knowing the star's size turns a dip in the light into the size of a planet."
+  ],
+  "sources": [
+   {
+    "title": "Asteroseismology of Solar-Type and Red-Giant Stars (Chaplin and Miglio, 2013)",
+    "url": "https://arxiv.org/abs/1303.1957"
+   },
+   {
+    "title": "Ensemble Asteroseismology of Solar-Type Stars with the NASA Kepler Mission (Chaplin et al., 2011)",
+    "url": "https://arxiv.org/abs/1109.4723"
+   }
+  ]
+ },
+ "levels": [
+  {
+   "topic": "lab",
+   "level": 1,
+   "type": "mc",
+   "q": "Why does a guitar string have only certain notes?",
+   "why": "Both ends are held, so only waves that fit between them survive.",
+   "hint": "What happens to the wave at the ends?",
+   "options": [
+    {
+     "t": "Only some waves fit between its ends"
+    },
+    {
+     "t": "The player's finger is always equally fast",
+     "no": "The finger sets how loud it is, not the note."
+    },
+    {
+     "t": "The ear hears only some sounds",
+     "no": "A microphone finds the same notes."
+    }
+   ],
+   "a": 0,
+   "id": "d0101-1"
+  },
+  {
+   "topic": "lab",
+   "level": 1,
+   "type": "number",
+   "q": "The Sun's strongest notes swing once in about 5 minutes. How many swings is that per hour?",
+   "why": "60 minutes divided by 5 is 12.",
+   "hint": "How many times does 5 minutes fit into an hour?",
+   "calc": "60/5",
+   "value": 12,
+   "unit": "",
+   "units": {},
+   "factor": 1.02,
+   "id": "d0101-2"
+  },
+  {
+   "topic": "lab",
+   "level": 2,
+   "type": "number",
+   "q": "Waves run along a string at 200 m/s. The string is 0.5 m long. What is its lowest note, in swings per second (Hz)?",
+   "why": "$v/2L=200/1=200$ Hz.",
+   "hint": "The wave has to go to the end and back.",
+   "calc": "200/(2*0.5)",
+   "value": 200,
+   "unit": "Hz",
+   "units": {
+    "kHz": 1000
+   },
+   "factor": 1.03,
+   "id": "d0101-3"
+  },
+  {
+   "topic": "lab",
+   "level": 3,
+   "type": "number",
+   "q": "The radius of the Sun is 696,000 km. Sound needs about 7400 s from the surface to the center and back. What is its average speed, in km/s?",
+   "why": "There and back is two radii: $2\\times696000/7400=188$ km/s. In air it is 0.34 km/s.",
+   "hint": "How long is the way to the center and back?",
+   "calc": "2*696000/7400",
+   "value": 188.1,
+   "unit": "km/s",
+   "units": {
+    "m/s": 0.001
+   },
+   "factor": 1.05,
+   "id": "d0101-4"
+  },
+  {
+   "topic": "lab",
+   "level": 3,
+   "type": "number",
+   "q": "A star's notes are 40 µHz apart. The Sun has 135 µHz. What is the density of the star, as a percentage of the Sun's?",
+   "why": "$(40/135)^2=0.088$, so about 9%.",
+   "hint": "Density goes with the square of the step.",
+   "calc": "100*(40/135)**2",
+   "value": 8.78,
+   "unit": "%",
+   "units": {},
+   "factor": 1.06,
+   "id": "d0101-5"
+  },
+  {
+   "topic": "thermo",
+   "level": 3,
+   "type": "mc",
+   "q": "Two gas clouds are the same gas at the same temperature. One is twice as dense. In which one is sound faster?",
+   "why": "In a gas the speed depends on temperature and on the kind of molecule. Pressure and density grow together and cancel.",
+   "hint": "The speed is $\\sqrt{\\gamma P/\\rho}$. What does the pressure do when the density doubles?",
+   "options": [
+    {
+     "t": "In the dense one",
+     "no": "The pressure is higher, but so is the density."
+    },
+    {
+     "t": "In the thin one",
+     "no": "The density is lower, but so is the pressure."
+    },
+    {
+     "t": "It is equally fast in both"
+    }
+   ],
+   "a": 2,
+   "id": "d0101-6"
+  },
+  {
+   "topic": "lab",
+   "level": 4,
+   "type": "number",
+   "q": "A planet takes away 0.1% of the light of its star. The star's radius is 696,000 km. What is the radius of the planet, in km?",
+   "why": "The ratio of the radii is $\\sqrt{0.001}=0.0316$. That gives 22,000 km, a bit smaller than Neptune.",
+   "hint": "Light is lost in proportion to the area.",
+   "calc": "696000*sqrt(0.001)",
+   "value": 22010,
+   "unit": "km",
+   "units": {
+    "m": 0.001
+   },
+   "factor": 1.05,
+   "id": "d0101-7"
+  },
+  {
+   "topic": "lab",
+   "level": 4,
+   "type": "number",
+   "q": "Two stars have the same mass. The second has 4 times the radius of the first. By what factor is its step between notes smaller?",
+   "why": "The density is $4^3=64$ times smaller, and the root of 64 is 8.",
+   "hint": "First find the density, then take the root.",
+   "calc": "sqrt(4**3)",
+   "value": 8,
+   "unit": "",
+   "units": {},
+   "factor": 1.03,
+   "id": "d0101-8"
+  },
+  {
+   "topic": "lab",
+   "level": 5,
+   "type": "mc",
+   "q": "You overestimate a star's step between notes by 2%. You know its radius exactly. How wrong is the mass you get?",
+   "why": "The mass is density times volume. Density goes with the square of the step, so 2% becomes about 4%.",
+   "hint": "Mass = density × volume. Which of them contains the step?",
+   "options": [
+    {
+     "t": "About 1%",
+     "no": "That would be a square root."
+    },
+    {
+     "t": "About 4%"
+    },
+    {
+     "t": "About 2%",
+     "no": "The density goes with the square."
+    }
+   ],
+   "a": 1,
+   "id": "d0101-9"
+  }
+ ],
+ "quick": [
+  {
+   "topic": "Thermodynamics and statistical mechanics",
+   "q": "On a high mountain the air presses only 60% as hard as at sea level. What does this do to boiling water?",
+   "a": "It boils at about 86 °C. Water boils when its vapor can push the air away. Less air pressure means that less heat is enough. Pasta takes longer there.",
+   "instant": {
+    "type": "mc",
+    "answer": "b",
+    "options": [
+     {
+      "id": "a",
+      "label": "It still boils at 100 °C",
+      "misconception": "That number holds only for sea-level pressure."
+     },
+     {
+      "id": "b",
+      "label": "It boils below 100 °C"
+     },
+     {
+      "id": "c",
+      "label": "It boils above 100 °C",
+      "misconception": "That happens in a pressure cooker, where the pressure is higher."
+     }
+    ]
+   }
+  },
+  {
+   "topic": "Thermodynamics and statistical mechanics",
+   "q": "Gravity pulls on every air molecule. Why doesn't all the air lie on the floor?",
+   "a": "The molecules move. Heat kicks them up again and again, and gravity brings them back. On average they reach several kilometers. At 8 km about a third of the air density is left.",
+   "instant": {
+    "type": "mc",
+    "answer": "a",
+    "options": [
+     {
+      "id": "a",
+      "label": "Heat keeps kicking the molecules up"
+     },
+     {
+      "id": "b",
+      "label": "Air has no weight",
+      "misconception": "A cubic meter of air weighs about 1.2 kg."
+     },
+     {
+      "id": "c",
+      "label": "The wind holds it up",
+      "misconception": "Air stays up in a closed, calm room as well."
+     }
+    ]
+   }
+  },
+  {
+   "topic": "Quantum mechanics",
+   "q": "Atoms act like tiny magnets. A filter lets only those pass that point up. A second filter lets only those pass that point right. Now you ask again: up or down?",
+   "a": "Half and half. The second filter asked a new question, and the old answer is gone. An atom can't have a definite answer to both questions at once.",
+   "instant": {
+    "type": "mc",
+    "answer": "c",
+    "options": [
+     {
+      "id": "a",
+      "label": "All up, they were chosen that way",
+      "misconception": "The second filter replaced the first answer."
+     },
+     {
+      "id": "b",
+      "label": "All down",
+      "misconception": "Nothing prefers down."
+     },
+     {
+      "id": "c",
+      "label": "Half up and half down"
+     }
+    ]
+   }
+  },
+  {
+   "topic": "Estimates and measurement",
+   "q": "You can blow out a candle from half a meter away. Why can't you suck it out from there?",
+   "a": "Blown air leaves your mouth as a narrow jet and keeps going straight. Sucked air comes from all sides at once, so near the candle it hardly moves.",
+   "instant": {
+    "type": "mc",
+    "answer": "b",
+    "options": [
+     {
+      "id": "a",
+      "label": "You can't breathe in as strongly as you breathe out",
+      "misconception": "Even with the same amount of air the difference stays."
+     },
+     {
+      "id": "b",
+      "label": "Blown air makes a jet, sucked air comes from all sides"
+     },
+     {
+      "id": "c",
+      "label": "The flame pushes the air away",
+      "misconception": "Hot air rises. It doesn't stop a jet."
+     }
+    ]
+   }
+  },
+  {
+   "topic": "Electricity and magnetism",
+   "q": "A long wire carries a steady current. You move from 1 cm to 2 cm away from it. What happens to its magnetic field?",
+   "a": "It drops to half. The field lines are circles around the wire. Twice the distance gives a circle twice as long, and the same current has to serve it.",
+   "instant": {
+    "type": "mc",
+    "answer": "a",
+    "options": [
+     {
+      "id": "a",
+      "label": "It drops to half"
+     },
+     {
+      "id": "b",
+      "label": "It drops to a quarter",
+      "misconception": "That is the rule for a point, such as a small charge. A wire is a line."
+     },
+     {
+      "id": "c",
+      "label": "It stays the same",
+      "misconception": "That would be true close to a wide sheet of current."
+     }
+    ]
+   }
+  }
+ ],
+ "estimates": [
+  {
+   "id": "champagne-gas",
+   "type": "number",
+   "topic": "Thermodynamics and statistical mechanics",
+   "q": "A bottle of champagne holds 0.75 L with about 12 g of carbon dioxide in each liter. How many liters of gas is that at 20 °C and normal pressure?",
+   "value": 4.98,
+   "unit": "L",
+   "units": [
+    {
+     "unit": "mL",
+     "factor": 0.001
+    }
+   ],
+   "factor": 1.3,
+   "calc": "0.75*12/44*8.314*293/100000*1000",
+   "steps": [
+    {
+     "p": "The gas weighs $0.75\\times12=9$ g. A mole of it weighs 44 g, so this is 0.2 mol."
+    },
+    {
+     "eq": "V=\\frac{nRT}{P}=\\frac{0.205\\times8.31\\times293}{10^5}\\approx0.005\\ \\text m^3=5\\ \\text L"
+    },
+    {
+     "p": "The gas would fill more than six such bottles. Most of it hides in the wine."
+    }
+   ]
+  },
+  {
+   "id": "earth-dip",
+   "type": "number",
+   "topic": "Estimates and measurement",
+   "q": "The Earth has a radius of 6371 km, the Sun 696,000 km. Someone far away sees the Earth pass in front of the Sun. How many parts in a million of the light are missing?",
+   "value": 83.8,
+   "unit": "ppm",
+   "units": [
+    {
+     "unit": "%",
+     "factor": 10000
+    }
+   ],
+   "factor": 1.2,
+   "calc": "1e6*(6371/696000)**2",
+   "steps": [
+    {
+     "eq": "\\left(\\frac{6371}{696000}\\right)^2=8.4\\times10^{-5}"
+    },
+    {
+     "p": "That is 84 parts in a million. It is like taking 84 grains out of a million grains of sand."
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "term": "Standing wave",
+   "intuition": "A wave that runs back and forth and seems to swing in place.",
+   "def": "The sum of two equal waves that run in opposite directions. Some places stay still, others swing the most.",
+   "eq": "f_n=n\\,\\frac{v}{2L}"
+  },
+  {
+   "term": "Asteroseismology",
+   "intuition": "Listening to the bell to learn what it is made of.",
+   "def": "The study of the inside of stars through their natural vibrations.",
+   "eq": "\\Delta f\\propto\\sqrt{\\rho}"
+  },
+  {
+   "term": "Adiabatic expansion",
+   "intuition": "A gas that spreads quickly pays with its own warmth.",
+   "def": "An expansion without heat flowing in or out. A gas that pushes its surroundings away in this way gets colder.",
+   "eq": "T_2=T_1\\left(\\frac{P_2}{P_1}\\right)^{(\\gamma-1)/\\gamma}"
+  },
+  {
+   "term": "Scale height",
+   "intuition": "How high the air reaches before it gets clearly thinner.",
+   "def": "The height over which the density of an atmosphere drops to 37% if its temperature stays the same.",
+   "eq": "H=\\frac{k_BT}{mg}"
+  }
+ ],
+ "question": {
+  "topic": "How fast does a champagne cork fly?",
+  "q": "A warm bottle of champagne is opened and nobody holds the cork. Estimate how fast the cork flies. Then say why the gas gets so cold.",
+  "scales": "25 mL of carbon dioxide at 7.5 bar and 20 °C. The air outside has 1 bar. Cork: 10 g, 18 mm wide. It slides 20 mm before it is free.",
+  "hints": [
+   "The gas is a pressed spring. How hard does it push on the cork?",
+   "Work is force times distance. What does this work turn into?"
+  ],
+  "answer": [
+   [
+    "The push",
+    "The end of the cork has an area of 2.5 cm². The pressure inside is 6.5 bar higher than outside. That makes a force of about 165 N, the weight of 17 kg. So hold the cork when you open a bottle, and point it away from people."
+   ],
+   [
+    "The speed",
+    "The push gets a little weaker while the gas spreads. On average it is about 143 N over 20 mm. The work is $143\\times0.020\\approx2.9$ J. If all of it goes into motion: $$v=\\sqrt{\\frac{2W}{m}}=\\sqrt{\\frac{2\\times2.9}{0.010}}\\approx24\\ \\text{m/s}.$$ $W$ is the work and $m$ the mass of the cork. Real corks are slower, because they rub against the glass."
+   ],
+   [
+    "The cold",
+    "The rest of the gas rushes out within about a thousandth of a second. No heat can come in that quickly. The gas pushes the air away and pays with its own warmth. In the ideal case it falls from 20 °C to about −89 °C. That is colder than dry ice."
+   ],
+   [
+    "What you can see",
+    "In 2017 researchers filmed this. Cold bottles make the usual gray-white fog, which is water from the air. Bottles at 20 °C made a blue plume instead. The authors suggest that some of the carbon dioxide freezes into tiny crystals."
+   ]
+  ],
+  "field": "Refrigerators and machines that make liquid air use the same idea: a gas that spreads gets cold.",
+  "followups": [
+   "A bottle from the fridge has a lower pressure, about 4.7 bar. How much slower is the cork?",
+   "Why does a bicycle pump get warm when you use it?"
+  ]
+ },
+ "sections": [
+  {
+   "name": "Far away",
+   "items": [
+    {
+     "field": "astronomy and space",
+     "url": "https://arxiv.org/abs/2612.51160",
+     "title": "Not the Black Hole: Gaia Resolves a Flare in an Active Galaxy into a Likely Supernova beside the Nucleus",
+     "src": "Alexander Plavin · arXiv · Jan 1, 2027",
+     "what": "In 2019 a galaxy suddenly got brighter. People blamed the black hole in its center. The Gaia satellite shows that the light came from a spot beside the center. It was most likely an exploding star.",
+     "why": "Two explanations predict the same flash. Only the exact place tells them apart.",
+     "tag": "big"
+    },
+    {
+     "field": "astronomy and space",
+     "url": "https://doi.org/10.3847/2041-8213/aed0b5",
+     "title": "Evidence of Aqueous Alteration on the Collisionally Processed Surface of a Jupiter Trojan",
+     "src": "Ian Wong, Matthew Belyakov, Joshua P. Emery et al. · The Astrophysical Journal Letters · Dec 31, 2026",
+     "what": "Asteroids share the path of Jupiter around the Sun. The Webb telescope looked at one that is a piece of a larger body broken in a collision. It finds carbon dioxide and carbonates, minerals that form with the help of water.",
+     "why": "A collision opens a body up. So its pieces show what used to be inside.",
+     "tag": "cool"
+    }
+   ]
+  },
+  {
+   "name": "Waves and heat",
+   "items": [
+    {
+     "field": "fluids and plasma",
+     "url": "https://doi.org/10.1103/1bwq-hlfm",
+     "title": "Twisted multilayer moiré water waves topologically robust to disorder",
+     "src": "Physical Review Research · Dec 31, 2026",
+     "what": "Lay two nets on top of each other and turn one a little. A larger pattern appears. This team makes such patterns with real water waves in a round tank. With three layers the pattern holds up better against disturbance than with two.",
+     "why": "Physicists study these patterns in layers one atom thick. Here you could watch them from the edge of a pool.",
+     "tag": "cool"
+    },
+    {
+     "field": "statistical and nonlinear physics",
+     "url": "https://arxiv.org/abs/2612.49399",
+     "title": "Switching the Mpemba Effect by Circulation Reversal",
+     "src": "Miraç Kerem Maden, Özgür E. Müstecaplıoğlu, Mauro Paternostro · arXiv · Jan 1, 2027",
+     "what": "Sometimes the hotter of two systems settles down first. This is called the Mpemba effect. A calculation shows that a sideways push, which makes particles go around in circles, can switch it on or off.",
+     "why": "Nothing else changes, only the direction of the circles.",
+     "tag": "cool"
+    }
+   ]
+  },
+  {
+   "name": "Life and technology",
+   "items": [
+    {
+     "field": "biophysics and biology",
+     "url": "https://doi.org/10.1038/s41467-026-80304-2",
+     "title": "Catalytic Function of an Intrinsically Disordered Protein",
+     "src": "Nature Communications · Dec 30, 2026",
+     "what": "Proteins that speed up reactions were thought to need a fixed shape. This piece of a protein has none. It still speeds up both the building and the breaking of tiny tubes that hold a cell in shape.",
+     "why": "A rule from the textbook gets an exception.",
+     "tag": "big"
+    },
+    {
+     "field": "chemistry",
+     "url": "https://doi.org/10.1002/anie.6473741",
+     "title": "Hydrodefluorination of Volatile Fluorocarbons Enabled by Silylium Cations in Methyldichlorosilane at Near‐Ambient Temperature",
+     "src": "Joshua H. Daum, Derek W. Leong, Nattamai S. P. Bhuvanesh et al. · Angewandte Chemie International Edition · Dec 31, 2026",
+     "what": "Some gases made of carbon and fluorine heat the climate strongly and hardly ever break down. The team found a new helper that breaks several of the toughest ones near room temperature.",
+     "why": "The bond between carbon and fluorine is very strong. That is why these substances last so long.",
+     "tag": "useful"
+    },
+    {
+     "field": "computer science and AI",
+     "url": "https://arxiv.org/abs/2612.49352",
+     "title": "Derail, Then Repair: How a Chat Template Inflates Reported RL Gains in Math Language Models",
+     "src": "Tusher Bhomik, Soumik Bhattacharjee · arXiv · Jan 1, 2027",
+     "what": "A language model is trained on math and gets much better. But part of the gain is an illusion: the test was written in a format that had confused the untrained model. For one model that alone costs 27 points.",
+     "why": "Before you believe in progress, ask what it is compared with.",
+     "tag": "useful"
+    }
+   ]
+  }
+ ],
+ "paper": {
+  "title": "Unveiling CO2 heterogeneous freezing plumes during champagne cork popping",
+  "url": "https://doi.org/10.1038/s41598-017-10702-6",
+  "src": "Gérard Liger-Belair, Daniel Cordier, Jacques Honvault et al. · Scientific Reports · 2017",
+  "why": "Everyone has seen the small cloud over a freshly opened bottle. This team filmed it with a high-speed camera and found a surprise: from warm bottles it is blue. The paper is free to read.",
+  "abstract": "The authors open clear bottles kept at 6, 12 and 20 °C and film the first moments. Cold bottles make the known gray-white fog. At 20 °C the fog is missing and a blue plume appears. They suggest that a small part of the carbon dioxide freezes on tiny pieces of ice, and that this stops the water in the air from forming fog.",
+  "guide": [
+   "Before reading, guess: which bottle has the higher pressure, a warm one or a cold one? In which one does the gas get colder?",
+   "Look at the picture series for the three temperatures. At which one does the color change?",
+   "Small particles scatter blue light more than red. Where else do you see this? What does it tell you about the size of the crystals?",
+   "The authors write \"we suggest\". What would you measure to be sure that it is frozen carbon dioxide?"
+  ]
+ },
+ "reading": [
+  {
+   "title": "Asteroseismology of Solar-Type and Red-Giant Stars",
+   "url": "https://arxiv.org/abs/1303.1957",
+   "src": "William J. Chaplin, Andrea Miglio · 2013",
+   "why": "A review of what the notes of stars have taught us. Read the introduction and look for the picture with the evenly spaced peaks."
+  },
+  {
+   "title": "Visualizing Poiseuille flow of hydrodynamic electrons",
+   "url": "https://arxiv.org/abs/1905.11662",
+   "src": "Joseph A. Sulpizio, Lior Ella, Asaf Rozen et al. · 2019",
+   "why": "For the field story. Find the curved profile and compare it with water in a pipe."
+  }
+ ],
+ "field": {
+  "topic": "Electrons that flow like a liquid",
+  "part": "Materials",
+  "story": [
+   "In a copper wire electrons bump into dirt and shaking atoms all the time. They hardly notice each other. Water in a pipe is different: its molecules push each other along.",
+   "Could electrons do that as well? They would need a very clean material, where they meet each other more often than anything else. Graphene, a single layer of carbon atoms, is clean enough.",
+   "In 2016 a group in Manchester saw a voltage with the wrong sign next to the place where current entered. They explained it with tiny whirlpools of electrons. They found that this liquid is about ten times thicker than honey, if you compare how it flows for its weight.",
+   "In 2019 a group in Israel made a picture of the flow. In a narrow channel the electrons were fastest in the middle, like water in a pipe.",
+   "Today a team from Zurich reports the next step. They send the electrons through a narrow gap so fast that the flow comes out differently from how it goes in. It is the same difference as between blowing and sucking in the candle question."
+  ],
+  "timeline": [
+   [
+    "2016",
+    "A voltage with the wrong sign points to whirlpools of electrons."
+   ],
+   [
+    "2019",
+    "A picture shows electrons flowing fastest in the middle of a channel."
+   ],
+   [
+    "2027",
+    "A fast flow looks different on its way in and on its way out."
+   ]
+  ],
+  "groups": [
+   {
+    "who": "Denis Bandurin, Andre Geim and colleagues",
+    "where": "University of Manchester",
+    "role": "First signs",
+    "how": "Measure the voltage close to the contact where the current enters.",
+    "key": [
+     {
+      "title": "Negative local resistance caused by viscous electron backflow in graphene",
+      "url": "https://arxiv.org/abs/1509.04165",
+      "year": 2016
+     }
+    ]
+   },
+   {
+    "who": "Joseph Sulpizio, Shahal Ilani and colleagues",
+    "where": "Weizmann Institute of Science",
+    "role": "Pictures of the flow",
+    "how": "Move a tiny voltage sensor across the channel.",
+    "key": [
+     {
+      "title": "Visualizing Poiseuille flow of hydrodynamic electrons",
+      "url": "https://arxiv.org/abs/1905.11662",
+      "year": 2019
+     }
+    ]
+   },
+   {
+    "who": "Christian Degen and colleagues",
+    "where": "ETH Zurich",
+    "role": "Fast flow",
+    "how": "A diamond tip with one tiny magnet maps the magnetic field of the current.",
+    "key": [
+     {
+      "title": "Direct observation of nonlinear hydrodynamic electron flow in graphene",
+      "url": "https://arxiv.org/abs/2612.50093",
+      "year": 2027
+     }
+    ]
+   }
+  ],
+  "open": [
+   "Can electrons become truly turbulent, like a mountain stream?",
+   "Is there a use for a wire in which electrons help each other along?"
+  ]
+ },
+ "summary": [
+  "Waves that are trapped make notes. The step between the notes is one divided by the round-trip time.",
+  "Half the step means a quarter of the density. This works for stars.",
+  "A gas that spreads quickly gets cold, in a champagne bottle down to about −90 °C."
+ ]
+}
