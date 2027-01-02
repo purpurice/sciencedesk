@@ -1,0 +1,861 @@
+{
+ "date": "2027-01-02",
+ "area": "light",
+ "takeaway": "A ruler, a snack and the label on a microwave oven are enough to find the speed of light.",
+ "lesson": {
+  "id": "light-in-the-kitchen",
+  "topic": "Electricity and magnetism",
+  "title": "How can a plate of marshmallows measure the speed of light?",
+  "mins": 12,
+  "goal": "By the end you can explain why a microwave oven has hot and cold spots, use their distance to find the speed of light, and say why the waves don't come out through the window.",
+  "steps": [
+   {
+    "h": "Light you can't see",
+    "blocks": [
+     {
+      "p": "A microwave oven is a lamp. Its light has such a long wave that our eyes don't notice it. Everything else is the same: it runs as fast as the light of the Sun, and metal reflects it like a mirror."
+     },
+     {
+      "p": "Every wave has a length $\\lambda$ from one crest to the next. It also has a frequency $f$, which says how many crests pass by each second. Multiply them, and you get the speed:"
+     },
+     {
+      "eq": "c=\\lambda f"
+     },
+     {
+      "p": "$c$ is the speed of light. Think of a train: the length of a car times the number of cars that pass each second is the speed of the train."
+     },
+     {
+      "p": "The oven tells you one of the two. A label on the back says 2450 MHz. So 2.45 billion crests pass each second. If you could measure the length of the wave, you would have the speed of light."
+     },
+     {
+      "for": "basic",
+      "title": "Try the formula with water",
+      "blocks": [
+       {
+        "p": "Waves on a lake are 2 m long, and one passes you every 2 seconds. That is half a wave per second. So they run at $2\\times0.5=1$ m per second."
+       }
+      ]
+     },
+     {
+      "ask": "Radio waves have a lower frequency than microwaves and run at the same speed. What about their length?",
+      "options": [
+       "They are longer",
+       "They are shorter",
+       "They have the same length"
+      ],
+      "a": "They are longer",
+      "why": "Length times frequency is always the speed of light. If one goes down, the other goes up."
+     }
+    ]
+   },
+   {
+    "h": "A wave that stands still",
+    "blocks": [
+     {
+      "p": "The walls of the oven are metal. The wave hits a wall, turns back, and meets itself. Two equal waves now run in opposite directions. Where their crests always meet, the swing is strong. Where a crest always meets a valley, nothing moves at all."
+     },
+     {
+      "p": "The sum seems to swing in place. That is why it's called a standing wave. A guitar string does the same, and there you can see it:"
+     },
+     {
+      "fig": "sim:string?n=4",
+      "cap": "Raise the number n. The orange dots never move. Between two dots the string swings. Count the quiet points, and look at how far apart they are."
+     },
+     {
+      "p": "From one strong place to the next is half a wavelength, not a whole one:"
+     },
+     {
+      "eq": "d=\\frac{\\lambda}{2}"
+     },
+     {
+      "p": "Why half? One full wave has a crest and a valley. A moment later they swap. Both swing strongly, so both are strong places."
+     },
+     {
+      "for": "basic",
+      "title": "Count on a drawing",
+      "blocks": [
+       {
+        "p": "Draw one full wave: up, down, back to the middle. Mark the top and the bottom. They are half of the length apart. Both are places of strong swing."
+       }
+      ]
+     },
+     {
+      "for": "deep",
+      "title": "Write it as a sum",
+      "blocks": [
+       {
+        "p": "Add a wave to the right and one to the left: $\\sin(kx-\\omega t)+\\sin(kx+\\omega t)=2\\sin kx\\,\\cos\\omega t$. Place and time have come apart. The strong places are where $|\\sin kx|=1$. With $k=2\\pi/\\lambda$ they are $\\lambda/2$ apart."
+       }
+      ]
+     },
+     {
+      "ask": "Two strong places of a standing wave are 10 cm apart. How long is the wave?",
+      "options": [
+       "5 cm",
+       "10 cm",
+       "20 cm"
+      ],
+      "a": "20 cm",
+      "why": "Neighboring strong places are half a wave apart. So the full wave is twice as long."
+     }
+    ]
+   },
+   {
+    "h": "Measure it with something sweet",
+    "blocks": [
+     {
+      "p": "Food gets hot where the wave swings strongly. That is why an oven has a turntable: it carries the food through strong and weak places."
+     },
+     {
+      "p": "Now take the turntable out. Put in a dish covered with one layer of marshmallows, and heat it gently. They melt in a few spots first. A teacher in Las Vegas described this for schools in 1997. The spots are about 6 cm apart."
+     },
+     {
+      "p": "So the wave is about 12 cm long. Together with the frequency on the label:"
+     },
+     {
+      "eq": "c=2df=2\\times0.061\\ \\text m\\times2.45\\times10^9\\ \\frac1{\\text s}\\approx3.0\\times10^8\\ \\frac{\\text m}{\\text s}"
+     },
+     {
+      "p": "That is 300,000 km per second, measured with a ruler and a snack. The same article says that school classes are often less than 5% off."
+     },
+     {
+      "for": "basic",
+      "title": "If you try it",
+      "blocks": [
+       {
+        "p": "Use a microwave-safe dish and low power, and stop when the first spots melt. Let it cool, because melted sugar burns. Cheese or chocolate works as well. Never run the oven empty."
+       }
+      ]
+     },
+     {
+      "for": "deep",
+      "title": "Why the spots aren't a neat row",
+      "blocks": [
+       {
+        "p": "The oven is a box, and the wave bounces in three directions. The pattern is a sum of several standing waves. Some neighboring spots are then not exactly half a wave apart. Measure many distances, and use the ones that appear again and again."
+       }
+      ]
+     },
+     {
+      "ask": "You measure spots 6.5 cm apart instead of 6.1 cm. What happens to your speed of light?",
+      "options": [
+       "It comes out too large",
+       "It comes out too small",
+       "It stays the same"
+      ],
+      "a": "It comes out too large",
+      "why": "Speed is two times distance times frequency. A distance that is too long gives a speed that is too high."
+     }
+    ]
+   },
+   {
+    "h": "Why you can look in, and the waves can't get out",
+    "blocks": [
+     {
+      "p": "The window has a metal sheet full of small holes, each about 1 mm wide. You can see your soup through it. So why do the microwaves stay inside?"
+     },
+     {
+      "p": "A wave gets through a hole only if the hole isn't much smaller than the wave. Visible light is about half a thousandth of a millimeter long. To light, each hole is a wide open gate. The microwave is 12 cm long, more than a hundred times the hole. To this wave the sheet looks like solid metal, and it reflects."
+     },
+     {
+      "p": "So the share of open area doesn't matter. What matters is the size of the hole compared with the wave."
+     },
+     {
+      "for": "basic",
+      "title": "A fence and a ball",
+      "blocks": [
+       {
+        "p": "A football doesn't pass through a fence, but a marble does. It doesn't help that the fence is mostly air. Waves aren't balls, but the comparison of sizes works in the same way."
+       }
+      ]
+     },
+     {
+      "for": "deep",
+      "title": "How fast does it die out?",
+      "blocks": [
+       {
+        "p": "Inside a slot of width $w$ the field needs half a wavelength to fit. If it doesn't fit, it fades as $e^{-\\pi z/w}$ with the depth $z$. In a slot as deep as it is wide, 4% of the field is left. In power that is two parts in a thousand, and little enters the slot in the first place."
+       }
+      ]
+     },
+     {
+      "ask": "Your phone uses waves about 12 cm long. You put it into a cage of wire mesh with openings of 1 cm. What do you expect?",
+      "options": [
+       "The signal gets much weaker",
+       "Nothing changes, because the mesh is mostly air",
+       "The signal gets stronger"
+      ],
+      "a": "The signal gets much weaker",
+      "why": "The openings are much smaller than the wave, so the mesh acts almost like a closed metal box."
+     }
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "id": "mk1",
+    "step": 1,
+    "topic": "Electricity and magnetism",
+    "q": "A radio station sends at 100 MHz, which is 100 million crests per second. How long is its wave, in meters? Light runs at 300 million meters per second.",
+    "ablocks": [
+     {
+      "p": "Divide the speed by the frequency: $300/100=3$ m. That is why old radio antennas are about a meter long, and not a centimeter."
+     }
+    ],
+    "instant": {
+     "type": "number",
+     "value": 3.0,
+     "unit": "m",
+     "units": [
+      {
+       "unit": "cm",
+       "factor": 0.01
+      }
+     ],
+     "factor": 1.03
+    }
+   },
+   {
+    "id": "mk2",
+    "step": 2,
+    "topic": "Electricity and magnetism",
+    "q": "What is special about the quiet points of a standing wave?",
+    "ablocks": [
+     {
+      "p": "There the two waves cancel at every moment. So these points stay still all the time, while their neighbors swing."
+     }
+    ],
+    "instant": {
+     "type": "mc",
+     "answer": "b",
+     "options": [
+      {
+       "id": "a",
+       "label": "They move along with the wave",
+       "misconception": "In a standing wave nothing moves along. The pattern stays in place."
+      },
+      {
+       "id": "b",
+       "label": "The two waves cancel there all the time"
+      },
+      {
+       "id": "c",
+       "label": "The wave is strongest there",
+       "misconception": "The strong places lie halfway between the quiet ones."
+      }
+     ]
+    }
+   },
+   {
+    "id": "mk3",
+    "step": 3,
+    "topic": "Electricity and magnetism",
+    "q": "An oven works at 915 MHz. How far apart are the hot spots, in cm?",
+    "ablocks": [
+     {
+      "p": "The wave is $3\\times10^8/915\\times10^6=0.328$ m long. The spots are half of that apart: 16.4 cm."
+     },
+     {
+      "p": "Large ovens in factories use this frequency. The longer wave also reaches deeper into the food."
+     }
+    ],
+    "instant": {
+     "type": "number",
+     "value": 16.4,
+     "unit": "cm",
+     "units": [
+      {
+       "unit": "m",
+       "factor": 100
+      },
+      {
+       "unit": "mm",
+       "factor": 0.1
+      }
+     ],
+     "factor": 1.05
+    }
+   },
+   {
+    "id": "mk4",
+    "step": 4,
+    "topic": "Electricity and magnetism",
+    "q": "Explain in two or three sentences: why does light get through the window of a microwave oven, and the microwaves don't?",
+    "ablocks": [
+     {
+      "p": "The holes are about 1 mm wide. Visible light has a wave two thousand times shorter and passes as through an open gate. The microwave is 12 cm long, so the sheet acts on it like solid metal and sends it back."
+     }
+    ]
+   }
+  ],
+  "recap": [
+   "Length of a wave times its frequency is its speed. For light this is always about 300,000 km per second in empty space.",
+   "A wave between mirrors stands still. Strong places are half a wavelength apart.",
+   "In a microwave oven that is about 6 cm. With the frequency on the label you get the speed of light.",
+   "A hole much smaller than the wave is closed for it."
+  ],
+  "sources": [
+   {
+    "title": "Finding the Speed of Light with Marshmallows: A Take-Home Lab (Stauffer, 1997)",
+    "url": "https://physics.umd.edu/icpe/newsletters/n34/marshmal.htm"
+   }
+  ]
+ },
+ "levels": [
+  {
+   "id": "d0102-1",
+   "topic": "em",
+   "level": 1,
+   "type": "mc",
+   "q": "Why does a microwave oven have a turntable?",
+   "why": "The wave has strong and weak places that stay where they are. Turning carries the food through both.",
+   "hint": "What would happen to food that never moves?",
+   "options": [
+    {
+     "t": "It makes the waves",
+     "no": "A separate part makes the waves."
+    },
+    {
+     "t": "So that no part of the food stays in a weak place"
+    },
+    {
+     "t": "It keeps the waves inside",
+     "no": "The metal walls do that."
+    }
+   ],
+   "a": 1
+  },
+  {
+   "id": "d0102-2",
+   "topic": "em",
+   "level": 2,
+   "type": "number",
+   "q": "Hot spots in an oven are 6 cm apart. How long is the wave, in cm?",
+   "why": "Neighboring strong places are half a wave apart, so the wave is 12 cm long.",
+   "hint": "Half a wave or a whole one?",
+   "calc": "2*6",
+   "value": 12,
+   "unit": "cm",
+   "units": {
+    "m": 100
+   },
+   "factor": 1.03
+  },
+  {
+   "id": "d0102-3",
+   "topic": "em",
+   "level": 2,
+   "type": "mc",
+   "q": "Which of these waves is the longest?",
+   "why": "Same speed for all. The one with the fewest crests per second has the most room between them.",
+   "hint": "Length times frequency is the same number for all of them.",
+   "options": [
+    {
+     "t": "FM radio at 100 MHz"
+    },
+    {
+     "t": "Microwaves at 2450 MHz",
+     "no": "They have 24 times more crests per second than FM radio."
+    },
+    {
+     "t": "Green light",
+     "no": "Its wave is shorter than a thousandth of a millimeter."
+    }
+   ],
+   "a": 0
+  },
+  {
+   "id": "d0102-4",
+   "topic": "em",
+   "level": 3,
+   "type": "number",
+   "q": "Wi-Fi also works at 5.0 GHz. How far apart are the strong places near a metal wall, in cm?",
+   "why": "The wave is $c/f=6.0$ cm long. Half of it is 3.0 cm. Sometimes it helps to move a laptop by a few centimeters.",
+   "hint": "First the wavelength, then the standing wave.",
+   "calc": "c/(2*5e9)*100",
+   "value": 3.0,
+   "unit": "cm",
+   "units": {
+    "mm": 0.1,
+    "m": 100
+   },
+   "factor": 1.04
+  },
+  {
+   "id": "d0102-5",
+   "topic": "em",
+   "level": 3,
+   "type": "mc",
+   "q": "A student finds 2.7×10⁸ m/s with marshmallows. The frequency on the label is right. What is the likely reason?",
+   "why": "Speed is two times distance times frequency. A result 10% too small comes from a distance 10% too small.",
+   "hint": "Which of the two numbers did the student measure?",
+   "options": [
+    {
+     "t": "The oven was too weak",
+     "no": "Power changes how fast things melt, not where."
+    },
+    {
+     "t": "Light is slower in an oven",
+     "no": "The oven is full of air, and there light is only 0.03% slower."
+    },
+    {
+     "t": "The distance between the spots was measured 10% too short"
+    }
+   ],
+   "a": 2
+  },
+  {
+   "id": "d0102-6",
+   "topic": "em",
+   "level": 3,
+   "type": "mc",
+   "q": "A mesh should stop waves of 12 cm. Which one is the best choice?",
+   "why": "The opening has to be much smaller than the wave. The share of open area hardly counts.",
+   "hint": "Compare each opening with the wave.",
+   "options": [
+    {
+     "t": "10 cm openings with very thick bars",
+     "no": "These openings are nearly as big as the wave."
+    },
+    {
+     "t": "5 mm openings with thin wire"
+    },
+    {
+     "t": "20 cm openings, but only a few",
+     "no": "A wave of 12 cm passes through these easily."
+    }
+   ],
+   "a": 1
+  },
+  {
+   "id": "d0102-7",
+   "topic": "em",
+   "level": 4,
+   "type": "number",
+   "q": "A laser cavity is 30 cm long and has a mirror at each end. Its light is 600 nm long. How many half waves fit between the mirrors, in millions?",
+   "why": "Each half wave is 300 nm. $0.30/300\\times10^{-9}=1.0$ million.",
+   "hint": "The same picture as the string, with a very large n.",
+   "calc": "0.30/(600e-9/2)/1e6",
+   "value": 1.0,
+   "unit": "million",
+   "units": {},
+   "factor": 1.03
+  },
+  {
+   "id": "d0102-8",
+   "topic": "em",
+   "level": 4,
+   "type": "number",
+   "q": "The same laser can also hold one half wave more or less. How far apart are these notes in frequency, in MHz?",
+   "why": "The notes are $f_n=n\\,c/2L$. Their step is $c/2L=500$ MHz, one divided by the time of a round trip.",
+   "hint": "How long does light need to the far mirror and back?",
+   "calc": "c/(2*0.30)/1e6",
+   "value": 499.7,
+   "unit": "MHz",
+   "units": {
+    "GHz": 1000
+   },
+   "factor": 1.04
+  },
+  {
+   "id": "d0102-9",
+   "topic": "em",
+   "level": 5,
+   "type": "number",
+   "q": "A field fades inside a slot as exp(−πz/w). The slot is 1 mm wide. How deep must it be so that the field drops to one thousandth, in mm?",
+   "why": "$\\pi z/w=\\ln1000=6.9$, so $z=2.2$ mm. The power is then down by a factor of a million.",
+   "hint": "Take the logarithm of 1000.",
+   "calc": "log(1000)/pi",
+   "value": 2.199,
+   "unit": "mm",
+   "units": {
+    "cm": 10
+   },
+   "factor": 1.05
+  }
+ ],
+ "quick": [
+  {
+   "topic": "Thermodynamics and statistical mechanics",
+   "q": "You have a cup of cold and a cup of hot water. Without mixing them, can you make the cold water warmer than the hot water ends up?",
+   "a": "Yes. Split each into two small cups. Let the first cold cup touch a used hot cup and then a fresh one. With 20 °C and 80 °C the cold water reaches 57.5 °C on average, and the hot water ends at 42.5 °C. Heat still flows from hot to cold at every touch. Heat exchangers work like this, with two flows in opposite directions.",
+   "instant": {
+    "type": "mc",
+    "answer": "a",
+    "options": [
+     {
+      "id": "a",
+      "label": "Yes, if you split them and let the parts touch one after another"
+     },
+     {
+      "id": "b",
+      "label": "No, both must end at the same temperature",
+      "misconception": "That is true if everything touches at once."
+     },
+     {
+      "id": "c",
+      "label": "No, heat would have to flow from cold to hot",
+      "misconception": "At every single touch the heat flows from the hotter cup to the colder one."
+     }
+    ]
+   }
+  },
+  {
+   "topic": "Electricity and magnetism",
+   "q": "Two electrons circle in the same magnetic field. One is twice as fast. Which one finishes a circle first?",
+   "a": "They finish together. The fast one runs on a circle twice as big, and it's twice as fast. An early particle accelerator, the cyclotron, uses this: one steady rhythm pushes slow and fast particles alike, as long as they stay well below the speed of light.",
+   "instant": {
+    "type": "mc",
+    "answer": "c",
+    "options": [
+     {
+      "id": "a",
+      "label": "The fast one",
+      "misconception": "Its circle is also twice as long."
+     },
+     {
+      "id": "b",
+      "label": "The slow one",
+      "misconception": "Its circle is shorter, but it's also slower."
+     },
+     {
+      "id": "c",
+      "label": "Both at the same time"
+     }
+    ]
+   }
+  },
+  {
+   "topic": "Quantum mechanics",
+   "q": "You hold an electron in a very small space and then let it go. What happens if you had held it even tighter?",
+   "a": "It spreads faster. The uncertainty relation says that a tighter space means a wider range of speeds. An electron held within 1 nm is about 58 nm wide after a millionth of a millionth of a second. Held within 10 nm, it is still only about 12 nm wide.",
+   "instant": {
+    "type": "mc",
+    "answer": "b",
+    "options": [
+     {
+      "id": "a",
+      "label": "It stays small for longer",
+      "misconception": "That would be true for a small heap of sand, but not for a wave."
+     },
+     {
+      "id": "b",
+      "label": "It spreads faster"
+     },
+     {
+      "id": "c",
+      "label": "Nothing changes",
+      "misconception": "The range of speeds depends on how tightly it was held."
+     }
+    ]
+   }
+  },
+  {
+   "topic": "Estimates and measurement",
+   "q": "After 12,000 hands of poker you know a player's average win with an error of 38 points. How many hands do you need in all to bring the error down to 19?",
+   "ablocks": [
+    {
+     "p": "The error of an average shrinks with the square root of the number of tries. Half the error needs four times as many: 48,000 hands."
+    }
+   ],
+   "instant": {
+    "type": "number",
+    "value": 48000,
+    "unit": "hands",
+    "units": [],
+    "factor": 1.03
+   }
+  },
+  {
+   "topic": "Thermodynamics and statistical mechanics",
+   "q": "Three friends each vote yes or no. Each one wants to vote differently from the other two. Can all be happy?",
+   "a": "No. Two can differ, but the third then agrees with one of them. Of the 8 ways to vote, 6 are equally good, with one unhappy pair each. Tiny magnets on a triangle have the same problem. It is called frustration, and it keeps such magnets restless even when they are very cold."
+  }
+ ],
+ "estimates": [
+  {
+   "id": "raindrop-speed-public",
+   "type": "number",
+   "topic": "Estimates and measurement",
+   "q": "How fast does a raindrop of 2 mm diameter hit the ground, in m/s? It stops speeding up when the drag of the air equals its weight. Use a drag coefficient of 0.5 and air of 1.2 kg/m³.",
+   "value": 6.6,
+   "unit": "m/s",
+   "units": [
+    {
+     "unit": "km/h",
+     "factor": 0.2778
+    }
+   ],
+   "factor": 1.25,
+   "calc": "sqrt(8*0.001*1000*g/(3*0.5*1.2))",
+   "steps": [
+    {
+     "p": "Drag: $\\tfrac12C\\rho_a\\pi r^2v^2$. Weight: $\\tfrac43\\pi r^3\\rho_wg$. Here $\\rho_a$ is the density of air and $\\rho_w$ that of water."
+    },
+    {
+     "eq": "v=\\sqrt{\\frac{8r\\rho_wg}{3C\\rho_a}}\\approx6.6\\ \\text{m/s}"
+    },
+    {
+     "p": "That is 24 km/h. Without air, a drop from 1 km up would arrive at 500 km/h."
+    }
+   ]
+  },
+  {
+   "id": "microwave-photons",
+   "type": "number",
+   "topic": "Electricity and magnetism",
+   "q": "Light comes in small packets of energy, called photons. Each has the energy hf. How many does an 800 W microwave oven send out per second, in units of 10²⁶?",
+   "value": 4.93,
+   "unit": "10²⁶",
+   "units": [],
+   "factor": 1.15,
+   "calc": "800/(h*2.45e9)/1e26",
+   "steps": [
+    {
+     "eq": "hf=6.6\\times10^{-34}\\times2.45\\times10^9\\approx1.6\\times10^{-24}\\ \\text J"
+    },
+    {
+     "p": "800 joules per second divided by this gives about $5\\times10^{26}$ photons per second."
+    },
+    {
+     "p": "One photon is far too weak to break a molecule. Only their huge number makes the soup warm."
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "term": "Wavelength",
+   "intuition": "The distance from one crest to the next.",
+   "def": "The length after which a wave repeats itself. It is the speed of the wave divided by its frequency.",
+   "eq": "\\lambda=\\frac{c}{f}"
+  },
+  {
+   "term": "Antinode",
+   "intuition": "A place where a standing wave swings the most.",
+   "def": "A point halfway between two quiet points of a standing wave. Neighboring antinodes are half a wavelength apart."
+  },
+  {
+   "term": "Counterflow",
+   "intuition": "Two flows pass each other in opposite directions and trade heat on the way.",
+   "def": "An arrangement in which each part of the cold flow meets hotter and hotter parts of the warm flow. It can pass on almost all of the heat."
+  },
+  {
+   "term": "Standard error",
+   "intuition": "How far an average may be off by chance.",
+   "def": "The spread of single results divided by the square root of their number.",
+   "eq": "\\frac{\\sigma}{\\sqrt N}"
+  }
+ ],
+ "question": {
+  "topic": "Why does a flat stone skip?",
+  "q": "You throw a flat stone at a lake. Why does it bounce off water at all? How many skips can you expect at 8 m/s, and what limits the number?",
+  "scales": "The stone weighs 0.1 kg. It hits the water almost flat and falls at 0.44 m/s when it lands, as after a drop from 1 cm. Guess that the water pushes back 1.4 times as hard as it pushes up.",
+  "hints": [
+   "Put your flat hand out of a car window and tilt it a little. What do you feel?",
+   "Each landing has to turn the falling motion around. What does the water do to the forward motion at the same time?"
+  ],
+  "answer": [
+   [
+    "The bounce",
+    "The stone is tilted a little. It pushes water down and forward, so the water pushes the stone up and back. The deeper the edge dips in, the more of the stone is wet, and the stronger the push. So the water acts like a spring and throws the stone up again."
+   ],
+   [
+    "What one skip costs",
+    "The stone falls at 0.44 m/s and leaves upward at about the same speed. So its up-and-down speed changes by 0.88 m/s. The water also pushes back 1.4 times as hard. So the forward speed drops by about $$1.4\\times0.88\\approx1.2\\ \\text{m/s}$$ at each skip, however fast the stone is. Carrying the weight during the short contact adds a little."
+   ],
+   [
+    "How many?",
+    "$$N\\approx\\frac{8}{1.2}\\approx6\\text{ to }7.$$ A step-by-step calculation of the same model gives 5, because the stone sinks before it has lost all its speed. The hops get shorter and shorter, as you can see at a lake."
+   ],
+   [
+    "What limits it",
+    "Land flatter, and each skip costs less. Smooth stones also help: if the water pushed back only 0.3 times as hard as up, the same model would give about 30 skips. And the stone must spin. Without spin the push at its back edge would tip it over."
+   ],
+   [
+    "Check",
+    "The friction of 1.4 is a rough guess, and the result depends strongly on it. So the answer isn't \"5\". It is: a handful for a beginner's throw, and many more with a flat landing and little friction."
+   ]
+  ],
+  "followups": [
+   "You throw twice as fast at the same angle. Does the number of skips double?",
+   "Why does a round ball skip so badly?"
+  ],
+  "field": "Seaplanes and space capsules that land on water face the same push, which grows with speed squared and with the wet area."
+ },
+ "sections": [
+  {
+   "name": "Water, clouds and soap",
+   "items": [
+    {
+     "field": "fluids and plasma",
+     "url": "https://doi.org/10.1126/sciadv.aeh2657",
+     "title": "Quantum fluid wave patterns in soap-film flows",
+     "src": "Yu Zhao, Haitao Xu · Science Advances · Jan 1, 2027",
+     "what": "The team disturbs a flowing soap film with a laser. The film answers with wave patterns very similar to those in a quantum fluid, a gas so cold that all its atoms move as one.",
+     "why": "A kitchen material can show what otherwise needs some of the coldest gases in the world.",
+     "tag": "big"
+    },
+    {
+     "field": "earth and climate",
+     "url": "https://arxiv.org/abs/2612.51016",
+     "title": "Escaping the haze state: droplet activation by fluctuation-driven barrier crossing in weakly forced clouds",
+     "src": "Hamed Fahandezh Sadi, Fan Yang, Jesse Anderson et al. · arXiv · Jan 1, 2027",
+     "what": "Some clouds hold air that is, on average, a bit too dry for droplets to grow. Experiments in a cloud chamber and simulations show how random swings in humidity still push some haze particles over the edge.",
+     "why": "The same mathematics describes how atoms escape from a trap with the help of heat.",
+     "tag": "cool"
+    },
+    {
+     "field": "fluids and plasma",
+     "url": "https://arxiv.org/abs/2612.51074",
+     "title": "Dry or Wet? A Model Study of the Effect of a Water Film on a Skipping Stone",
+     "src": "Dawid Hanrahan, Marcin Waryszak · arXiv · Jan 1, 2027",
+     "what": "Does a wet stone skip better than a dry one? In a computer model it makes almost no difference, about a hundredth of a skip out of 11. The model gives too few skips and hasn't been compared closely with real throws.",
+     "why": "Nobody seems to have asked before. It goes with today's deep question.",
+     "tag": "useful"
+    }
+   ]
+  },
+  {
+   "name": "Far away and very small",
+   "items": [
+    {
+     "field": "astronomy and space",
+     "url": "https://doi.org/10.3847/2041-8213/aed002",
+     "title": "JADES: Dynamical Measurements of Dark Matter Halo Masses at z ≈ 7 Using Galaxy Pairs",
+     "src": "Zihao Wu, Daniel J. Eisenstein, Benjamin D. Johnson et al. · The Astrophysical Journal Letters · Dec 31, 2026",
+     "what": "Ten pairs of young galaxies, seen by the Webb telescope, fall toward each other. Their speeds tell how much invisible dark matter surrounds them. The galaxies turned about 5% of their ordinary matter into stars, roughly twice what a simulation predicts.",
+     "why": "Early galaxies look brighter than expected. This may be part of the reason, but ten pairs are still few, as the authors say.",
+     "tag": "useful"
+    },
+    {
+     "field": "materials and applied physics",
+     "url": "https://arxiv.org/abs/2612.49935",
+     "title": "Harmonic control of anharmonic thermal transport in cubic boron arsenide",
+     "src": "Shouhang Li, Junlei Zhao · arXiv · Jan 1, 2027",
+     "what": "Boron arsenide carries heat extremely well. Measured values were higher than theory allowed for a perfect crystal. A more accurate calculation of how the atoms swing now agrees with the measurements.",
+     "why": "Real crystals have faults, so they should be worse than perfect ones. When they seem better, the theory has a gap.",
+     "tag": "useful"
+    }
+   ]
+  },
+  {
+   "name": "Minds and machines",
+   "items": [
+    {
+     "field": "biophysics and biology",
+     "url": "https://arxiv.org/abs/2612.50854",
+     "title": "How far the wiring goes: added connections carry most of the inborn behavior in a 302-neuron model of C. elegans",
+     "src": "Frank E. Bobe III · arXiv · Jan 1, 2027",
+     "what": "The worm C. elegans has 302 nerve cells, and the map of their connections is known. A simple simulated worm with only this map does almost nothing. It needs 42 more connections, added by hand, to pass the tests the author set.",
+     "why": "A wiring map isn't yet a working brain.",
+     "tag": "cool"
+    },
+    {
+     "field": "computer science and AI",
+     "url": "https://arxiv.org/abs/2612.50198",
+     "title": "Superhuman AI for real-world multiplayer poker",
+     "src": "Boning Li, Longbo Huang · arXiv · Jan 1, 2027",
+     "what": "A computer program learned poker only by playing against itself. The authors report that it beat two top professionals at tables with several players, over 12,000 hands.",
+     "why": "In poker you never see all the cards. Many real decisions are like that.",
+     "tag": "big"
+    }
+   ]
+  }
+ ],
+ "paper": {
+  "title": "The physics of stone skipping",
+  "url": "https://arxiv.org/abs/physics/0210015",
+  "src": "Lydéric Bocquet · American Journal of Physics · 2003",
+  "why": "Everyone has tried it at a lake. This short paper needs only school mechanics and asks the right questions: how fast, at what angle, and why the stone has to spin. It is free to read.",
+  "abstract": "The author describes in a simple way how a stone hits the water. He estimates the largest number of bounces from two effects: the stone slows down, and it starts to wobble. Then he discusses what makes a good throw.",
+  "guide": [
+   "Before reading, guess: which matters more for many skips, speed or spin?",
+   "Find the force in the second section. Why does it grow with the speed squared and with the wet area?",
+   "The paper sets the average push of the water equal to the weight of the stone. Do you agree if the stone falls from some height? Compare with today's deep question.",
+   "Look for the estimate with the spin. How many turns per second does the stone need at least?"
+  ]
+ },
+ "reading": [
+  {
+   "title": "Finding the Speed of Light with Marshmallows: A Take-Home Lab",
+   "url": "https://physics.umd.edu/icpe/newsletters/n34/marshmal.htm",
+   "src": "Robert H. Stauffer, Jr. · The Physics Teacher · 1997",
+   "why": "The experiment of the lesson, on one page, with the steps and a worked example."
+  },
+  {
+   "title": "July 1849: Fizeau publishes results of speed of light experiment",
+   "url": "https://www.aps.org/apsnews/2010/07/fizeau-speed-of-light-experiment",
+   "src": "American Physical Society, APS News · 2010",
+   "why": "How people measured light before there were ovens, with moons, a cogwheel and a mirror."
+  }
+ ],
+ "field": {
+  "topic": "How people caught light",
+  "part": "Light",
+  "story": [
+   "Galileo tried it with two lamps on two hills. One person uncovers a lamp, the other answers. He could only say that light is extremely fast.",
+   "The sky gave the first number. In 1676 Ole Rømer timed the moons of Jupiter. They seemed to run late when Jupiter was farther away, because their light needed longer. This led to about 240,000 km per second. In 1728 James Bradley used a tiny shift in the positions of stars and got 301,000.",
+   "In 1849 Hippolyte Fizeau did it on Earth. He sent light through the gaps of a spinning cogwheel to a mirror 8 km away. If the wheel turns fast enough, the next tooth blocks the light on its way back. He found 313,300 km per second, about 5% too much.",
+   "Later came spinning mirrors and then standing waves, as in today's lesson. In the end the ruler became the weak point. So in 1983 the question was turned around. The speed of light is now fixed at exactly 299,792.458 km per second, and it defines the meter.",
+   "So strictly speaking, the marshmallows no longer measure the speed of light. They check your ruler."
+  ],
+  "groups": [
+   {
+    "who": "Ole Rømer and James Bradley",
+    "where": "Sky watchers of the 17th and 18th century",
+    "role": "The first numbers",
+    "how": "Eclipses of Jupiter's moons, and a tiny shift in the positions of stars.",
+    "key": [
+     {
+      "title": "July 1849: Fizeau publishes results of speed of light experiment (APS News)",
+      "url": "https://www.aps.org/apsnews/2010/07/fizeau-speed-of-light-experiment",
+      "year": 2010
+     }
+    ]
+   },
+   {
+    "who": "Robert Stauffer and his classes",
+    "where": "Cimarron-Memorial High School, Las Vegas",
+    "role": "The kitchen version",
+    "how": "Marshmallows in a microwave oven without a turntable.",
+    "key": [
+     {
+      "title": "Finding the Speed of Light with Marshmallows: A Take-Home Lab",
+      "url": "https://physics.umd.edu/icpe/newsletters/n34/marshmal.htm",
+      "year": 1997
+     }
+    ]
+   }
+  ],
+  "timeline": [
+   [
+    "1676",
+    "Jupiter's moons give about 240,000 km per second."
+   ],
+   [
+    "1728",
+    "The shift of the stars gives 301,000 km per second."
+   ],
+   [
+    "1849",
+    "A spinning cogwheel gives 313,300 km per second."
+   ],
+   [
+    "1983",
+    "The speed of light is fixed and defines the meter."
+   ]
+  ],
+  "open": [
+   "Is the speed of light really the same everywhere and at all times? Experiments keep testing this.",
+   "Which other units can we tie to a constant of nature instead of an object?"
+  ]
+ },
+ "summary": [
+  "Wavelength times frequency is the speed of light. An oven at 2450 MHz makes waves of about 12 cm.",
+  "Between mirrors a wave stands still. Its strong places are half a wavelength apart, so the hot spots are about 6 cm apart.",
+  "Holes much smaller than the wave are closed for it. That is why you can look in and the microwaves stay in.",
+  "Each skip of a stone costs a fixed slice of speed. Land flat, and it costs less.",
+  "Half the error needs four times as many tries."
+ ]
+}

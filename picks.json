@@ -1,138 +1,118 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "by": "an AI (Claude)",
  "fields": {
   "condensed matter": [
    {
-    "title": "Direct observation of nonlinear hydrodynamic electron flow in graphene",
-    "url": "https://arxiv.org/abs/2612.50093",
+    "title": "Disorder-Induced Magnetization Plateaus in a Triangular Bilayer Quantum Magnet",
+    "url": "https://arxiv.org/abs/2612.49207",
     "journal": "arXiv",
     "date": "2027-01-01",
-    "new": "Pictures of electrons flowing so fast that their inertia shows: the flow looks different before and after a narrow gap. Earlier pictures showed only slow flow."
+    "new": "A magnet whose magnetization climbs in steps. Two of the four steps come from atoms frozen in random places, which usually blur such steps."
    }
   ],
   "quantum and atoms": [
    {
-    "title": "Fractional and Integer Thouless Pumping in $\\mathbb{Z}_N$ Lattice Gauge Theories on a Quantum Computer",
-    "url": "https://arxiv.org/abs/2612.50217",
+    "title": "Why 2D topological phases are classified by anyons, up to invertible states",
+    "url": "https://arxiv.org/abs/2612.49215",
     "journal": "arXiv",
     "date": "2027-01-01",
-    "new": "On a quantum computer, pairs of particles are pumped along a chain, a whole pair per cycle or exactly half a pair. The half step is a sign of several equal ground states."
+    "new": "The authors argue that flat topological states of matter with the same kinds of particle-like excitations, called anyons, are the same phase, up to a simple extra layer."
    }
   ],
   "optics and photonics": [
    {
-    "title": "The Abbe limit and optical super-resolution",
-    "url": "https://arxiv.org/abs/2612.49437",
+    "title": "Inverse-Designed Single-Layer Freeform Bullseye Microlens for Multiwavelength Achromatic Focusing",
+    "url": "https://doi.org/10.1021/acsphotonics.6c02910",
+    "journal": "ACS Photonics",
+    "date": "2026-12-31",
+    "new": "A lens of rings in a metal film 100 nm thin. It focuses violet, green and red light at nearly the same distance, within 0.17 µm."
+   },
+   {
+    "title": "Capabilities and limits of AI agents in optical research",
+    "url": "https://arxiv.org/abs/2612.50918",
     "journal": "arXiv",
     "date": "2027-01-01",
-    "new": "A formula for how fine a microscope can see beyond the known limit for light. It includes the noise and how sure you want to be."
+    "new": "A test of AI systems on 40 optics problems. The best solves 60%. Nearly half of the results that seemed to reach their goal failed an independent check."
    }
   ],
   "materials and applied physics": [
    {
-    "title": "Electrically Driven Ionic Redistribution Stabilizes Perovskite/Silicon Tandems",
-    "url": "https://doi.org/10.1002/adma.76343",
-    "journal": "Advanced Materials",
-    "date": "2026-12-30",
-    "new": "A solar cell of two stacked materials reaches 33.35% and is kept stable by moving charged atoms with a voltage."
+    "title": "Harmonic control of anharmonic thermal transport in cubic boron arsenide",
+    "url": "https://arxiv.org/abs/2612.49935",
+    "journal": "arXiv",
+    "date": "2027-01-01",
+    "new": "Explains why boron arsenide carries more heat than theory allowed: the earlier model had the springs between atoms too soft."
    }
   ],
   "astronomy and space": [
    {
-    "title": "Not the Black Hole: Gaia Resolves a Flare in an Active Galaxy into a Likely Supernova beside the Nucleus",
-    "url": "https://arxiv.org/abs/2612.51160",
-    "journal": "arXiv",
-    "date": "2027-01-01",
-    "new": "A flare blamed on a black hole was most likely a star exploding next to it. Gaia's position measurement separates the two."
-   },
-   {
-    "title": "Evidence of Aqueous Alteration on the Collisionally Processed Surface of a Jupiter Trojan",
-    "url": "https://doi.org/10.3847/2041-8213/aed0b5",
+    "title": "JADES: Dynamical Measurements of Dark Matter Halo Masses at z ≈ 7 Using Galaxy Pairs",
+    "url": "https://doi.org/10.3847/2041-8213/aed002",
     "journal": "The Astrophysical Journal Letters",
     "date": "2026-12-31",
-    "new": "Webb sees carbon dioxide and traces of water's work on a second broken asteroid near Jupiter's path."
-   }
-  ],
-  "particles and nuclei": [
-   {
-    "title": "Neutron magicity at N = 8 preserved in B 13",
-    "url": "https://doi.org/10.1103/1slx-q6ps",
-    "journal": "Physical Review C",
-    "date": "2026-12-31",
-    "new": "Checks in a direct way whether eight neutrons still form a closed shell in the nucleus boron-13. They do."
+    "new": "Weighs the dark matter around ten pairs of very early galaxies by their motion. They seem to make stars about twice as efficiently as a simulation predicts. The sample is still small."
    }
   ],
   "statistical and nonlinear physics": [
    {
-    "title": "Switching the Mpemba Effect by Circulation Reversal",
-    "url": "https://arxiv.org/abs/2612.49399",
+    "title": "Estimating the equation of state of supercooled liquid water from the scattering intensity of nanodroplets",
+    "url": "https://arxiv.org/abs/2612.49317",
     "journal": "arXiv",
     "date": "2027-01-01",
-    "new": "Calculates that reversing a circular motion alone can switch on or off the effect that hot systems settle faster than colder ones."
+    "new": "Simulations show that the way tiny water droplets scatter X-rays or neutrons is enough to find their density and pressure, even far below freezing."
    }
   ],
   "fluids and plasma": [
    {
-    "title": "The origin and growth of inertial drag in porous media",
-    "url": "https://arxiv.org/abs/2612.49286",
+    "title": "Quantum fluid wave patterns in soap-film flows",
+    "url": "https://doi.org/10.1126/sciadv.aeh2657",
+    "journal": "Science Advances",
+    "date": "2027-01-01",
+    "new": "Flowing soap films show wave patterns very similar to those of ultracold quantum fluids."
+   },
+   {
+    "title": "A proof of spectral stability of plane Couette and pipe Poiseuille flows at all Reynolds numbers",
+    "url": "https://arxiv.org/abs/2612.49478",
     "journal": "arXiv",
     "date": "2027-01-01",
-    "new": "Shows where in the pores of a material fast flow loses extra energy, with 4025 computer simulations."
+    "new": "A proof that very small disturbances of smooth flow in a pipe, or between sliding plates, die out at every speed."
    }
   ],
   "biophysics and biology": [
    {
-    "title": "Reinforcement learning of circling-and-wandering under information-scarce conditions",
-    "url": "https://arxiv.org/abs/2612.49282",
+    "title": "How far the wiring goes: added connections carry most of the inborn behavior in a 302-neuron model of C. elegans",
+    "url": "https://arxiv.org/abs/2612.50854",
     "journal": "arXiv",
     "date": "2027-01-01",
-    "new": "A computer model learns by trial when a swimming cell should circle and when it should wander to find its target."
+    "new": "Simulates a worm from the known map of its 302 nerve cells. The map alone gives almost no behavior. 42 connections added by hand do most of it."
    }
   ],
   "chemistry": [
    {
-    "title": "Hydrodefluorination of Volatile Fluorocarbons Enabled by Silylium Cations in Methyldichlorosilane at Near‐Ambient Temperature",
-    "url": "https://doi.org/10.1002/anie.6473741",
-    "journal": "Angewandte Chemie International Edition",
-    "date": "2026-12-31",
-    "new": "A new activator breaks some of the most stubborn fluorine gases near room temperature."
-   }
-  ],
-  "electrical engineering": [
-   {
-    "title": "Microwave Inactivation of Respiratory Viruses: An Overall Assessment",
-    "url": "https://arxiv.org/abs/2612.49423",
-    "journal": "arXiv",
+    "title": "Finite-particle thermodynamics predicts molecular crystal polymorphism",
+    "url": "https://doi.org/10.1126/sciadv.ael6952",
+    "journal": "Science Advances",
     "date": "2027-01-01",
-    "new": "Recalculates an old claim that microwaves can destroy viruses in the air. The fields needed are far above what is safe for people."
+    "new": "Predicts which crystal form of a molecule is stable from the size of the grains. Two kinds of predictions were confirmed by experiments."
    }
   ],
   "computer science and AI": [
    {
-    "title": "Derail, Then Repair: How a Chat Template Inflates Reported RL Gains in Math Language Models",
-    "url": "https://arxiv.org/abs/2612.49352",
+    "title": "Superhuman AI for real-world multiplayer poker",
+    "url": "https://arxiv.org/abs/2612.50198",
     "journal": "arXiv",
     "date": "2027-01-01",
-    "new": "Shows that part of a reported training gain only repairs damage done by the test format."
-   }
-  ],
-  "mathematics": [
-   {
-    "title": "Periodic Emergence and Persistence of Localized Patterns in a Chaotic Meta-Fibonacci Sequence",
-    "url": "https://arxiv.org/abs/2612.50050",
-    "journal": "arXiv",
-    "date": "2027-01-01",
-    "new": "Proves, with a computer's help and one assumption, that a fixed pattern keeps returning in a chaotic number sequence."
+    "new": "The authors report the first program that beats top professionals at poker tables with several players and changing stakes and rules."
    }
   ],
   "earth and climate": [
    {
-    "title": "Resolving Retained Thin Sea Ice at Kilometer Scales in Ross Sea Coastal Polynyas",
-    "url": "https://doi.org/10.1029/2026gl125877",
-    "journal": "Geophysical Research Letters",
-    "date": "2026-12-31",
-    "new": "Two satellites together measure thin sea ice near Antarctica at a scale of kilometers. It is thinner than an older data set says."
+    "title": "Escaping the haze state: droplet activation by fluctuation-driven barrier crossing in weakly forced clouds",
+    "url": "https://arxiv.org/abs/2612.51016",
+    "journal": "arXiv",
+    "date": "2027-01-01",
+    "new": "Describes the birth of cloud droplets in air that is too dry on average as an escape over a barrier, pushed by random swings in humidity."
    }
   ]
  }
